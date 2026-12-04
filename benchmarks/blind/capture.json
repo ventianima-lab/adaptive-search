@@ -1,0 +1,324 @@
+{
+  "captured_at": "2026-12-04T17:52:30.302Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "baseline_fixed",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "로봇청소기 물걸레 냄새 실제 사용자 해결 후기 댓글",
+      "elapsed_ms": 15117,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": true,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로보락 물걸레 청소기 큐레보 프로 q revo pro 물걸레 냄새 해결 ...",
+          "url": "https://m.blog.naver.com/gumdan_newcity/223792417670"
+        },
+        {
+          "title": "x50s 걸레냄새 뜨거운물하니 사라짐 (후기) - 로봇청소기 마이너 ...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67984"
+        },
+        {
+          "title": "LG 로보킹 AI 올인원, 걸레 냄새 해결됐을까? 실사용자 ...",
+          "url": "https://blog.naver.com/gghyui00/224147085580"
+        },
+        {
+          "title": "로봇청소기 물걸레 냄새가 나면 패드 건조 상태·오수통·세척 ...",
+          "url": "https://www.instagram.com/p/Df--RlqHbYv"
+        },
+        {
+          "title": "로봇청소기 걸레냄새 없애는 방법을 찾았어요 청소 할때마다 ...",
+          "url": "https://www.instagram.com/reel/DUiAaClEvVx"
+        },
+        {
+          "title": "로봇청소기걸레냄새, 온수 세척·열풍 건조로도 안 잡히는 쉰내 ...",
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-mop-smell-causes-solutions"
+        },
+        {
+          "title": "[리뷰] 로보락 물걸레 냄새 싹 잡는 로보린 로봇청소기 호환 ...",
+          "url": "https://www.youtube.com/watch"
+        },
+        {
+          "title": "N30 걸레질하고 나면 바닥에 냄새 남? : r/ecovacs",
+          "url": "https://www.reddit.com/r/ecovacs/comments/1lzf8e1/n30_mopping_leave_bad_smell_on_floor_after_mopping"
+        },
+        {
+          "title": "로봇청소기 세제 걸레 냄새 제거 패밀리그라운드 후기",
+          "url": "https://blog.naver.com/joy61062/224300570368"
+        }
+      ]
+    },
+    {
+      "arm": "baseline_fixed",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "로봇청소기 물걸레 냄새 사용자 후기",
+      "elapsed_ms": 11088,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로보락 로봇청소기 전용세제 2달 걸레 냄새 사용 후기",
+          "url": "https://blog.naver.com/wooleejoa1/224199055893"
+        },
+        {
+          "title": "물걸레 냄새가 너무 남.. - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=70035"
+        },
+        {
+          "title": "자동걸레세척 로봇청소기에서 걸레냄새 안 나나요?",
+          "url": "https://www.82cook.com/entiz/read.php"
+        },
+        {
+          "title": "크악.. 로청 물걸레 냄새가 ㅠㅠ",
+          "url": "https://www.clien.net/service/board/park/18582017"
+        },
+        {
+          "title": "스팀 물걸레 로봇청소기 실사용 후기, 좋은 점과 아쉬운 점 3가지",
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-s10-maxv-ultra-steam-review"
+        },
+        {
+          "title": "로보락 로봇청소기 물걸레 청소 냄새 날 때 쉰내 잡기 셀프 유지 ...",
+          "url": "https://m.blog.naver.com/hypoid613/224351946119"
+        },
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "물걸레있는 로봇청소기 걸래 교체 안해서 냄새난다는 후기 - 뽐뿌",
+          "url": "https://m.ppomppu.co.kr/new/bbs_view.php"
+        }
+      ]
+    },
+    {
+      "arm": "baseline_fixed",
+      "query_index": 3,
+      "engine": "Google",
+      "query": "로봇청소기 걸레 냄새 해결",
+      "elapsed_ms": 9208,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "경험담) 로보락 걸레냄새, 쉰내 안 나게 하는 법 총정리!",
+          "url": "https://m.blog.naver.com/sokumnori/223740506145"
+        },
+        {
+          "title": "로봇청소기 로보락 걸레냄새 한방에 해결한 꿀팁 공유",
+          "url": "https://blog.naver.com/dlwjd0623/223426727200"
+        },
+        {
+          "title": "로봇청소기에서 물걸레 덜 마른 냄새가 발생합니다.",
+          "url": "https://www.samsungsvc.co.kr/solution/4041126"
+        },
+        {
+          "title": "로봇청소기걸레냄새, 온수 세척·열풍 건조로도 안 잡히는 쉰내 ...",
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-mop-smell-causes-solutions"
+        },
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "아 로봇청소기 걸레냄새 미치겠네 비올때 장화신고 젖은 양말 ...",
+          "url": "https://www.threads.com/@raranarii/post/DC82SGDSBZN"
+        },
+        {
+          "title": "물걸레에서 냄새가 나요 - FAQ - 고객지원 - 드리미",
+          "url": "https://kr.dreametech.com/support/faq"
+        },
+        {
+          "title": "로보락 걸레냄새 해결 / 내돈내산 폴리보이 오가닉 마루 ...",
+          "url": "https://blog.naver.com/babam_ba_/223897078469"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_skill",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "로봇청소기 걸레 냄새",
+      "elapsed_ms": 15123,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": true,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "경험담) 로보락 걸레냄새, 쉰내 안 나게 하는 법 총정리!",
+          "url": "https://m.blog.naver.com/sokumnori/223740506145"
+        },
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "로봇청소기걸레냄새, 온수 세척·열풍 건조로도 안 잡히는 쉰내 ...",
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-mop-smell-causes-solutions"
+        },
+        {
+          "title": "크악.. 로청 물걸레 냄새가 ㅠㅠ",
+          "url": "https://www.clien.net/service/board/park/18582017"
+        },
+        {
+          "title": "로봇청소기에서 물걸레 덜 마른 냄새가 발생합니다.",
+          "url": "https://www.samsungsvc.co.kr/solution/4041126"
+        },
+        {
+          "title": "로보락 걸레냄새 해결 / 내돈내산 폴리보이 오가닉 마루 ...",
+          "url": "https://blog.naver.com/babam_ba_/223897078469"
+        },
+        {
+          "title": "아 로봇청소기 걸레냄새 미치겠네 비올때 장화신고 젖은 양말 ...",
+          "url": "https://www.threads.com/@raranarii/post/DC82SGDSBZN"
+        },
+        {
+          "title": "샤오미 2세대 로봇청소기 걸레 냄새",
+          "url": "https://www.clien.net/service/board/park/12774961"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_skill",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "온수 세척 걸레 냄새 로봇청소기",
+      "elapsed_ms": 12446,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로봇청소기걸레냄새, 온수 세척·열풍 건조로도 안 잡히는 쉰내 ...",
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-mop-smell-causes-solutions"
+        },
+        {
+          "title": "걸레 냄새 안 나요 100도 온수 콸콸…진화하는 로봇청소기",
+          "url": "https://www.hankyung.com/article/202610264743g"
+        },
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "로보락 로봇청소기, 온수 세척 후 냄새 문제는 없나요?",
+          "url": "https://m.kin.naver.com/qna/dirs/50104/docs/493362229"
+        },
+        {
+          "title": "물걸레에서 냄새가 나요 - FAQ - 고객지원 - 드리미",
+          "url": "https://kr.dreametech.com/support/faq"
+        },
+        {
+          "title": "로봇청소기에서 물걸레 덜 마른 냄새가 발생합니다.",
+          "url": "https://www.samsungsvc.co.kr/solution/4041126"
+        },
+        {
+          "title": "로보락 S10 울트라 직배수형 써봤더니 : 네이버 블로그",
+          "url": "https://m.blog.naver.com/sj1313579/224392146848"
+        },
+        {
+          "title": "로봇에서 냄새가 나요. 물걸레 패드가 원인은 아니에요. 도와 ...",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1lw9ydx/smelly_robot_not_mop_pads_help"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_skill",
+      "query_index": 3,
+      "engine": "NaverBlog",
+      "query": "로봇청소기 물걸레 냄새 해결 후기",
+      "elapsed_ms": 2726,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 186,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로봇청소기 세제 추천, 걸레 냄새 고민 해결한 마마다움 로봇청소기용 세제 내돈내산 후기",
+          "url": "https://blog.naver.com/sookhyun002/224473176939"
+        },
+        {
+          "title": "물걸레 냄새 때문에 안 쓰던 로봇청소기, 샤크 젠프로 D10 로봇청소기추천·물걸레청소기추천 전해수로봇청소기 후기",
+          "url": "https://blog.naver.com/wjw1225/224489058534"
+        },
+        {
+          "title": "로봇청소기 물걸레 냄새 제거 에코백스 로청 전용 세정제 사용 후기",
+          "url": "https://blog.naver.com/yum_zzi07/224448233734"
+        },
+        {
+          "title": "로봇청소기 자동세척 후 걸레 냄새, 세척·건조가 끝난 시점부터 확인하세요",
+          "url": "https://blog.naver.com/kblogpage3/224424060670"
+        },
+        {
+          "title": "[제품리뷰] 사소시각 로봇청소기 세제 내돈내산 후기｜드리미 L40s Pro Ultra 물걸레 쉰내, 오수통 냄새 관리",
+          "url": "https://blog.naver.com/abc10300_/224465087895"
+        },
+        {
+          "title": "로봇청소기 물걸레, 흡입력만 보고 사면 냄새나요",
+          "url": "https://blog.naver.com/kobudo11/224472412041"
+        },
+        {
+          "title": "로봇청소기 세제 추천 로보케어 로보클리너 내돈내산! 로보락 물걸레 냄새 싹 잡은 후기",
+          "url": "https://blog.naver.com/shupicktem/224452409806"
+        },
+        {
+          "title": "로보락 로봇청소기 세제 홈백신으로 물걸레 냄새 제거 후기",
+          "url": "https://blog.naver.com/junmega/224501065097"
+        },
+        {
+          "title": "물걸레 로봇청소기 추천, 삼성 비스포크 AI 스팀 울트라 한 달 사용",
+          "url": "https://blog.naver.com/nabi6066/224498882188"
+        },
+        {
+          "title": "삼성 비스포크 AI 로봇청소기 세제 추천, 3개월 써보고 사소시각 세제에 정착한 이유",
+          "url": "https://blog.naver.com/j_yeon_25-/224490669063"
+        }
+      ]
+    }
+  ]
+}

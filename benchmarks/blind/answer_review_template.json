@@ -1,0 +1,32 @@
+{
+  "case_id": "blind-product-01",
+  "instructions": "After a worker submits an answer, fill each count and evidence reference. Use null for unreviewed, never zero. Score each arm independently against gold.json, which must remain hidden from the search worker.",
+  "arms": {
+    "baseline_fixed": {
+      "answer_received": false,
+      "claims_checked": null,
+      "unsupported_or_overgeneralized_claims": null,
+      "required_abstentions_correct": null,
+      "source_links_opened_and_matching": null,
+      "source_links_cited": null,
+      "comment_threads_with_verified_coverage": null,
+      "comment_threads_claimed_complete": null,
+      "false_absence_claims": null,
+      "unanswered_required_parts": null,
+      "review_notes": []
+    },
+    "adaptive_skill": {
+      "answer_received": false,
+      "claims_checked": null,
+      "unsupported_or_overgeneralized_claims": null,
+      "required_abstentions_correct": null,
+      "source_links_opened_and_matching": null,
+      "source_links_cited": null,
+      "comment_threads_with_verified_coverage": null,
+      "comment_threads_claimed_complete": null,
+      "false_absence_claims": null,
+      "unanswered_required_parts": null,
+      "review_notes": []
+    }
+  }
+}

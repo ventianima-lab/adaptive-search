@@ -1,0 +1,140 @@
+{
+  "dataset": "scifact",
+  "dataset_archive_md5": "5f7d1de60b170fc8027bb7898e2efca1",
+  "config": {
+    "version": 1,
+    "methods": [
+      "bm25",
+      "tfidf_word",
+      "dense_minilm",
+      "rrf_bm25_minilm"
+    ],
+    "top_k": 100,
+    "bm25": {
+      "implementation": "rank_bm25.BM25Okapi",
+      "k1": 1.5,
+      "b": 0.75,
+      "tokenizer": "lowercase Unicode word tokens"
+    },
+    "tfidf": {
+      "implementation": "scikit-learn TfidfVectorizer",
+      "word_ngrams": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "normalization": "l2"
+    },
+    "dense": {
+      "implementation": "FastEmbed CPU",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "repository": "Qdrant/all-MiniLM-L6-v2-onnx",
+      "revision": "d13954661f83248295ba75c1ed411eef3b7b936e",
+      "model_onnx_sha256": "bbd7b466f6d58e646fdc2bd5fd67b2f5e93c0b687011bd4548c420f7bd46f0c5",
+      "similarity": "cosine",
+      "max_threads": 0
+    },
+    "rrf": {
+      "k": 60,
+      "input_runs": [
+        "bm25",
+        "dense_minilm"
+      ],
+      "input_depth": 100
+    },
+    "metrics": [
+      "nDCG@10",
+      "Recall@100",
+      "MRR@10"
+    ],
+    "qrels_policy": "rankings and immutable config are written before test qrels are opened; no test-label tuning"
+  },
+  "config_sha256": "f4fad4683931f0f94d49a7832b1c82d14a26b9520023c0a149fd1d6ea7b8108f",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "logical_cpus": 16,
+    "rank_bm25": "0.2.2",
+    "scikit_learn": "1.9.1",
+    "fastembed": "0.9.1",
+    "numpy": "2.5.5"
+  },
+  "corpus_documents": null,
+  "test_queries": 300,
+  "run_query_counts": {
+    "bm25": 1109,
+    "tfidf_word": 1109,
+    "dense_minilm": 1109,
+    "rrf_bm25_minilm": 1109
+  },
+  "non_test_run_queries_ignored": {
+    "bm25": 809,
+    "tfidf_word": 809,
+    "dense_minilm": 809,
+    "rrf_bm25_minilm": 809
+  },
+  "test_qids_missing_from_run": {
+    "bm25": 0,
+    "tfidf_word": 0,
+    "dense_minilm": 0,
+    "rrf_bm25_minilm": 0
+  },
+  "qrels_query_document_pairs": 339,
+  "timings_seconds": {
+    "bm25": {
+      "run_file": "scifact.bm25.run.jsonl",
+      "index_seconds": 0.9654722000123002,
+      "query_seconds": 52.66557489999104,
+      "sha256": "f8ca633ff6e1b3d5bda7b430500f0b3342092562ef5c762fbc92107966d00290"
+    },
+    "tfidf_word": {
+      "run_file": "scifact.tfidf_word.run.jsonl",
+      "index_seconds": 9.965506299980916,
+      "query_seconds": 46.63905870000599,
+      "sha256": "4743da2f051701e34da99a0330ff24fc961781cb69240a3ab168eaf9adc9151e"
+    },
+    "dense_minilm": {
+      "run_file": "scifact.dense_minilm.run.jsonl",
+      "index_seconds": 220.13399840000784,
+      "query_seconds": 20.957700700004352,
+      "sha256": "b364c75269b51318f75a4bfad8cbe3a9699ca09f5e8c668a641f3c66340dcbdc"
+    },
+    "rrf_bm25_minilm": {
+      "run_file": "scifact.rrf_bm25_minilm.run.jsonl",
+      "index_seconds": 0.0,
+      "query_seconds": 0.5990550999995321,
+      "sha256": "2ef9a61bb1b8e44bc1c0c47e3aa45e7fc12a720213e3265d52b95449a064c88f"
+    }
+  },
+  "run_sha256": {
+    "bm25": "f8ca633ff6e1b3d5bda7b430500f0b3342092562ef5c762fbc92107966d00290",
+    "tfidf_word": "4743da2f051701e34da99a0330ff24fc961781cb69240a3ab168eaf9adc9151e",
+    "dense_minilm": "b364c75269b51318f75a4bfad8cbe3a9699ca09f5e8c668a641f3c66340dcbdc",
+    "rrf_bm25_minilm": "2ef9a61bb1b8e44bc1c0c47e3aa45e7fc12a720213e3265d52b95449a064c88f"
+  },
+  "metrics": {
+    "bm25": {
+      "nDCG@10": 0.6518925893260473,
+      "Recall@100": 0.8730555555555555,
+      "MRR@10": 0.6186150793650794
+    },
+    "tfidf_word": {
+      "nDCG@10": 0.6209396041587646,
+      "Recall@100": 0.8895555555555555,
+      "MRR@10": 0.5842513227513226
+    },
+    "dense_minilm": {
+      "nDCG@10": 0.6450816521455774,
+      "Recall@100": 0.925,
+      "MRR@10": 0.6047248677248678
+    },
+    "rrf_bm25_minilm": {
+      "nDCG@10": 0.6841073080379888,
+      "Recall@100": 0.9576666666666667,
+      "MRR@10": 0.650526455026455
+    }
+  },
+  "qrels_loaded_after_all_run_files": true,
+  "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip"
+}

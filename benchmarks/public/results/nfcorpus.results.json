@@ -1,0 +1,140 @@
+{
+  "dataset": "nfcorpus",
+  "dataset_archive_md5": "a89dba18a62ef92f7d323ec890a0d38d",
+  "config": {
+    "version": 1,
+    "methods": [
+      "bm25",
+      "tfidf_word",
+      "dense_minilm",
+      "rrf_bm25_minilm"
+    ],
+    "top_k": 100,
+    "bm25": {
+      "implementation": "rank_bm25.BM25Okapi",
+      "k1": 1.5,
+      "b": 0.75,
+      "tokenizer": "lowercase Unicode word tokens"
+    },
+    "tfidf": {
+      "implementation": "scikit-learn TfidfVectorizer",
+      "word_ngrams": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "normalization": "l2"
+    },
+    "dense": {
+      "implementation": "FastEmbed CPU",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "repository": "Qdrant/all-MiniLM-L6-v2-onnx",
+      "revision": "d13954661f83248295ba75c1ed411eef3b7b936e",
+      "model_onnx_sha256": "bbd7b466f6d58e646fdc2bd5fd67b2f5e93c0b687011bd4548c420f7bd46f0c5",
+      "similarity": "cosine",
+      "max_threads": 0
+    },
+    "rrf": {
+      "k": 60,
+      "input_runs": [
+        "bm25",
+        "dense_minilm"
+      ],
+      "input_depth": 100
+    },
+    "metrics": [
+      "nDCG@10",
+      "Recall@100",
+      "MRR@10"
+    ],
+    "qrels_policy": "rankings and immutable config are written before test qrels are opened; no test-label tuning"
+  },
+  "config_sha256": "f4fad4683931f0f94d49a7832b1c82d14a26b9520023c0a149fd1d6ea7b8108f",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "logical_cpus": 16,
+    "rank_bm25": "0.2.2",
+    "scikit_learn": "1.9.1",
+    "fastembed": "0.9.1",
+    "numpy": "2.5.5"
+  },
+  "corpus_documents": null,
+  "test_queries": 323,
+  "run_query_counts": {
+    "bm25": 3237,
+    "tfidf_word": 3237,
+    "dense_minilm": 3237,
+    "rrf_bm25_minilm": 3237
+  },
+  "non_test_run_queries_ignored": {
+    "bm25": 2914,
+    "tfidf_word": 2914,
+    "dense_minilm": 2914,
+    "rrf_bm25_minilm": 2914
+  },
+  "test_qids_missing_from_run": {
+    "bm25": 0,
+    "tfidf_word": 0,
+    "dense_minilm": 0,
+    "rrf_bm25_minilm": 0
+  },
+  "qrels_query_document_pairs": 12334,
+  "timings_seconds": {
+    "bm25": {
+      "run_file": "nfcorpus.bm25.run.jsonl",
+      "index_seconds": 1.0793388000165578,
+      "query_seconds": 32.36453900000197,
+      "sha256": "8642660c32ccb7ebb123c6fea6cbecf78e1f078796d1e441c99d7aa1efdf678d"
+    },
+    "tfidf_word": {
+      "run_file": "nfcorpus.tfidf_word.run.jsonl",
+      "index_seconds": 7.301111499982653,
+      "query_seconds": 58.05030750000151,
+      "sha256": "db875ab0c5a73c9eb1523818741ad0bd9b6e07d7d2cc5a1fa3b995b5914065fe"
+    },
+    "dense_minilm": {
+      "run_file": "nfcorpus.dense_minilm.run.jsonl",
+      "index_seconds": 135.77448930000537,
+      "query_seconds": 36.967763900000136,
+      "sha256": "3446443bbfd1a81582f3afb456089bb0a0f3a10c140641679cd7d7ffa966f6c8"
+    },
+    "rrf_bm25_minilm": {
+      "run_file": "nfcorpus.rrf_bm25_minilm.run.jsonl",
+      "index_seconds": 0.0,
+      "query_seconds": 1.5838592000072822,
+      "sha256": "36fde1204df9f6abc1ff66528bff57e455b78d7b762e7c8064313bfecc0d1f18"
+    }
+  },
+  "run_sha256": {
+    "bm25": "8642660c32ccb7ebb123c6fea6cbecf78e1f078796d1e441c99d7aa1efdf678d",
+    "tfidf_word": "db875ab0c5a73c9eb1523818741ad0bd9b6e07d7d2cc5a1fa3b995b5914065fe",
+    "dense_minilm": "3446443bbfd1a81582f3afb456089bb0a0f3a10c140641679cd7d7ffa966f6c8",
+    "rrf_bm25_minilm": "36fde1204df9f6abc1ff66528bff57e455b78d7b762e7c8064313bfecc0d1f18"
+  },
+  "metrics": {
+    "bm25": {
+      "nDCG@10": 0.3075589741972569,
+      "Recall@100": 0.23677152454365397,
+      "MRR@10": 0.5097449506118237
+    },
+    "tfidf_word": {
+      "nDCG@10": 0.29357430245032845,
+      "Recall@100": 0.24269728926406212,
+      "MRR@10": 0.4830249643717136
+    },
+    "dense_minilm": {
+      "nDCG@10": 0.31727151366759654,
+      "Recall@100": 0.3114503860264585,
+      "MRR@10": 0.5076539387684896
+    },
+    "rrf_bm25_minilm": {
+      "nDCG@10": 0.33292875974985275,
+      "Recall@100": 0.315160391759577,
+      "MRR@10": 0.5410093862106242
+    }
+  },
+  "qrels_loaded_after_all_run_files": true,
+  "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip"
+}

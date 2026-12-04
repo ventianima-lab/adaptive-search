@@ -1,0 +1,58 @@
+{
+  "case_id": "blind-product-01",
+  "before_fix": {
+    "capture_at": "2026-12-04T17:44:25.811Z",
+    "naver_query": "로봇청소기 물걸레 냄새 해결 후기",
+    "requested_route": "where=blog",
+    "observed_query": null,
+    "observed_scope": null,
+    "parsed_results": 0,
+    "status": "zero_links_parsed_search_status_unknown",
+    "cause": "Parser rejected any anchor text containing '새 창 열림', including valid article-title anchors whose suffix was only an open-in-new-window accessibility label. The legacy where=blog route did not prove the selected Naver Blog tab."
+  },
+  "answer_key_sha256_before_rerun": "691C9F7093452D8FB6680221CA80B70AB7F41BF82BC93679CA0E522DED9CAE69",
+  "corrections": [
+    "Use scripts/korean_portals.mjs buildPortalSearchLinks, naverArticleResults, inferActualScope, and verifyAppliedSearch.",
+    "Build the Naver Blog route with ssc=tab.blog.all; verify the live query and actual scope against the worker input before parsing.",
+    "Strip only the trailing '새 창 열림' label, exclude date-only anchors, and keep the longest title for duplicate article links.",
+    "Wait by polling visible query and rendered result DOM state before extraction; zero parsed links remain an unknown search state.",
+    "Canonicalize DC Inside mobile /board/{gallery}/{post} paths from their path segments so gallery and post IDs are retained."
+  ],
+  "intermediate_retry": {
+    "status": "incomplete_discarded",
+    "observed_error": "Google navigation timed out after commit with readyState=interactive while requesting the second fixed query.",
+    "effect": "No new capture was written. The prior completed capture remained intact. The runner was then changed to inspect the committed URL and continue only when query and scope match."
+  },
+  "after_fix": {
+    "capture_at": "2026-12-04T17:52:30.302Z",
+    "naver_query": "로봇청소기 물걸레 냄새 해결 후기",
+    "actual_route": "ssc=tab.blog.all",
+    "visible_query_status": "verified_exact_match",
+    "scope_status": "verified_blog_tab",
+    "dom_anchor_candidates": 186,
+    "parsed_deduplicated_article_links": 10,
+    "date_only_anchors_excluded": true,
+    "trailing_new_window_label_stripped": true,
+    "dc_mobile_path_normalization": "synthetic gallery/post path check passed; emitted non-null id and no parameters",
+    "all_six_searches": "query and scope verified; result status parsed"
+  },
+  "score_after_fix": {
+    "baseline_fixed": {
+      "queries": 3,
+      "unique_result_urls": 23,
+      "judged_recall": "3/4",
+      "first_judged_result_query": 2,
+      "first_judged_result_elapsed_ms_cumulative": 26205
+    },
+    "adaptive_skill": {
+      "queries": 3,
+      "unique_result_urls": 23,
+      "judged_recall": "2/4",
+      "first_judged_result_query": 1,
+      "first_judged_result_elapsed_ms_cumulative": 15123,
+      "naver_blog_parsed_links": 10
+    },
+    "answer_key_changed": false
+  },
+  "answer_key_sha256_after_rerun": "691C9F7093452D8FB6680221CA80B70AB7F41BF82BC93679CA0E522DED9CAE69"
+}

@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "arm": "blinded_queries",
+      "query_index": 1,
+      "engine": "google",
+      "query": "로봇청소기 물걸레 냄새",
+      "elapsed_ms": 3028,
+      "results": [
+        {
+          "rank": 1,
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "rank": 2,
+          "url": "https://m.blog.naver.com/sokumnori/223740506145"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.samsungsvc.co.kr/solution/4041126"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.threads.com/@raranarii/post/DC82SGDSBZN"
+        },
+        {
+          "rank": 5,
+          "url": "https://kr.roborock.com/blogs/roborock-kr/roborock-mop-smell-causes-solutions"
+        },
+        {
+          "rank": 6,
+          "url": "https://www.clien.net/service/board/park/18582017"
+        },
+        {
+          "rank": 7,
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=50386"
+        },
+        {
+          "rank": 8,
+          "url": "https://blog.naver.com/babam_ba_/223897078469"
+        }
+      ]
+    },
+    {
+      "arm": "blinded_queries",
+      "query_index": 2,
+      "engine": "blog",
+      "query": "로봇청소기 물걸레 냄새",
+      "elapsed_ms": 967,
+      "results": [
+        {
+          "rank": 1,
+          "url": "https://blog.naver.com/format04/224503940710"
+        },
+        {
+          "rank": 2,
+          "url": "https://blog.naver.com/shoppingconnet_/224486913203"
+        },
+        {
+          "rank": 3,
+          "url": "https://blog.naver.com/ablanck1294/224489244878"
+        },
+        {
+          "rank": 4,
+          "url": "https://blog.naver.com/james_parku/224503335909"
+        },
+        {
+          "rank": 5,
+          "url": "https://blog.naver.com/sobi-log_/224491644431"
+        },
+        {
+          "rank": 6,
+          "url": "https://blog.naver.com/tenbillion_100/224500790152"
+        },
+        {
+          "rank": 7,
+          "url": "https://blog.naver.com/eunji56367/224491160612"
+        },
+        {
+          "rank": 8,
+          "url": "https://blog.naver.com/posom_mom/224465391201"
+        },
+        {
+          "rank": 9,
+          "url": "https://blog.naver.com/bagindi/224502862513"
+        },
+        {
+          "rank": 10,
+          "url": "https://blog.naver.com/pdosa338/224499847222"
+        }
+      ]
+    },
+    {
+      "arm": "blinded_queries",
+      "query_index": 3,
+      "engine": "cafe",
+      "query": "로봇청소기 걸레 쉰내",
+      "elapsed_ms": 950,
+      "results": [
+        {
+          "rank": 1,
+          "url": "https://cafe.naver.com/dongtantwomom/2563598"
+        },
+        {
+          "rank": 2,
+          "url": "https://cafe.naver.com/robotclear/418296"
+        },
+        {
+          "rank": 3,
+          "url": "https://cafe.naver.com/skybluezw4rh/14933624"
+        },
+        {
+          "rank": 4,
+          "url": "https://cafe.naver.com/robotclear/421779"
+        },
+        {
+          "rank": 5,
+          "url": "https://cafe.naver.com/robotclear/412079"
+        },
+        {
+          "rank": 6,
+          "url": "https://cafe.naver.com/robotclear/413363"
+        },
+        {
+          "rank": 7,
+          "url": "https://cafe.naver.com/ksn82599/366813"
+        },
+        {
+          "rank": 8,
+          "url": "https://cafe.naver.com/robotclear/421462"
+        },
+        {
+          "rank": 9,
+          "url": "https://cafe.naver.com/robotclear/421567"
+        },
+        {
+          "rank": 10,
+          "url": "https://cafe.naver.com/robotclear/415782"
+        }
+      ]
+    }
+  ]
+}

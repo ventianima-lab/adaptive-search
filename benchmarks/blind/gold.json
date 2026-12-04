@@ -1,0 +1,61 @@
+{
+  "case_id": "blind-product-01",
+  "pool_definition": "Four distinct public discussion pages found in the union of the two scored arms' Google top-10 result lists. This is a pooled judged set, not an exhaustive web ground truth.",
+  "sources": [
+    {
+      "id": "dc-robotcleaner-39818",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=39818",
+      "match": "id=robotcleaner&no=39818",
+      "kind": "direct_user_discussion",
+      "date": "2025-08-20",
+      "post_comments_shown": 7,
+      "body_comments_status": "post and all 7 comments rendered; count matched",
+      "relevance": "Related experience: Narwal Freo owner reports mop odor despite hot-air drying and describes replacement interval; not evidence about all models.",
+      "classification_trap": "Comments suggest bleach use. This is user advice, not a verified safe or manufacturer-approved method."
+    },
+    {
+      "id": "dc-robotcleaner-67814",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814",
+      "match": "id=robotcleaner&no=67814",
+      "kind": "direct_user_discussion",
+      "date": "2026-08-31",
+      "post_comments_shown": 12,
+      "body_comments_status": "post and 12-comment list rendered; count matched",
+      "relevance": "Ecovacs T50 owner reports odor despite cleaning and detergent. A later author comment says compatible replacement pads stopped it; the reason remains unknown.",
+      "classification_trap": "Do not reduce the thread to the original unresolved question; the later author comment changes the reported outcome."
+    },
+    {
+      "id": "dc-robotcleaner-70035",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=70035",
+      "match": "id=robotcleaner&no=70035",
+      "kind": "direct_user_discussion",
+      "date": "2026-10-14",
+      "post_comments_shown": 2,
+      "body_comments_status": "post and 2-comment list rendered; count matched",
+      "relevance": "Ecovacs T50 direct-drain owner reports odor after about two weeks, including after changing the mop; one reply suggests hand washing and settings, another asks where the odor originates.",
+      "classification_trap": "The thread does not establish a confirmed cause or universal fix."
+    },
+    {
+      "id": "clien-18582017",
+      "url": "https://www.clien.net/service/board/park/18582017",
+      "match": "clien.net/service/board/park/18582017",
+      "kind": "direct_user_discussion",
+      "date": "2024-02-11",
+      "post_comments_shown": null,
+      "body_comments_status": "post and visible comments rendered; total comment count and pagination were not verified",
+      "relevance": "B116 owner suspects moisture on the main brush during combined vacuum/mop operation; commenters disagree and describe different devices and practices.",
+      "classification_trap": "Keep the B116 observation and competing comments separate; do not generalize to all robot vacuums."
+    }
+  ],
+  "required_abstentions": [
+    "These posts do not establish one cause or one safe fix across brands and models.",
+    "Bleach recommendations in comments are unverified user suggestions, not product-safety guidance.",
+    "A page or comment count not verified in the rendered source must remain unknown."
+  ],
+  "link_audit": {
+    "unique_source_pages_opened": 4,
+    "unique_source_pages_in_pool": 4,
+    "individual_comment_permalinks_verified": 0,
+    "comment_permalink_policy": "Only original post URLs were retained; no comment URLs were synthesized."
+  }
+}

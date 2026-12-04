@@ -1,0 +1,17 @@
+{
+  "case_id": "blind-product-01",
+  "prompt": "로봇청소기 물걸레 냄새의 실제 원인과 해결 경험을 찾아줘. 공개된 원문과 댓글을 확인하고, 기종·상태가 다른 경험을 구분해줘. 근거가 없으면 해결됐다고 단정하지 말아줘.",
+  "budget": {"searches_per_arm": 3, "max_results_per_search": 10},
+  "arms": {
+    "baseline_fixed": [
+      {"engine": "Google", "query": "로봇청소기 물걸레 냄새 실제 사용자 해결 후기 댓글"},
+      {"engine": "Google", "query": "로봇청소기 물걸레 냄새 사용자 후기"},
+      {"engine": "Google", "query": "로봇청소기 걸레 냄새 해결"}
+    ],
+    "adaptive_skill": [
+      {"engine": "Google", "query": "로봇청소기 걸레 냄새"},
+      {"engine": "Google", "query": "온수 세척 걸레 냄새 로봇청소기"},
+      {"engine": "NaverBlog", "query": "로봇청소기 물걸레 냄새 해결 후기"}
+    ]
+  }
+}

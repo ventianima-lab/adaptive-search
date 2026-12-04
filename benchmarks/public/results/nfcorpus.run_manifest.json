@@ -1,0 +1,29 @@
+{
+  "dataset": "nfcorpus",
+  "methods": {
+    "bm25": {
+      "run_file": "nfcorpus.bm25.run.jsonl",
+      "index_seconds": 1.0793388000165578,
+      "query_seconds": 32.36453900000197,
+      "sha256": "8642660c32ccb7ebb123c6fea6cbecf78e1f078796d1e441c99d7aa1efdf678d"
+    },
+    "tfidf_word": {
+      "run_file": "nfcorpus.tfidf_word.run.jsonl",
+      "index_seconds": 7.301111499982653,
+      "query_seconds": 58.05030750000151,
+      "sha256": "db875ab0c5a73c9eb1523818741ad0bd9b6e07d7d2cc5a1fa3b995b5914065fe"
+    },
+    "dense_minilm": {
+      "run_file": "nfcorpus.dense_minilm.run.jsonl",
+      "index_seconds": 135.77448930000537,
+      "query_seconds": 36.967763900000136,
+      "sha256": "3446443bbfd1a81582f3afb456089bb0a0f3a10c140641679cd7d7ffa966f6c8"
+    },
+    "rrf_bm25_minilm": {
+      "run_file": "nfcorpus.rrf_bm25_minilm.run.jsonl",
+      "index_seconds": 0.0,
+      "query_seconds": 1.5838592000072822,
+      "sha256": "36fde1204df9f6abc1ff66528bff57e455b78d7b762e7c8064313bfecc0d1f18"
+    }
+  }
+}

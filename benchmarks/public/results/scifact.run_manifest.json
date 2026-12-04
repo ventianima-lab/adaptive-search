@@ -1,0 +1,29 @@
+{
+  "dataset": "scifact",
+  "methods": {
+    "bm25": {
+      "run_file": "scifact.bm25.run.jsonl",
+      "index_seconds": 0.9654722000123002,
+      "query_seconds": 52.66557489999104,
+      "sha256": "f8ca633ff6e1b3d5bda7b430500f0b3342092562ef5c762fbc92107966d00290"
+    },
+    "tfidf_word": {
+      "run_file": "scifact.tfidf_word.run.jsonl",
+      "index_seconds": 9.965506299980916,
+      "query_seconds": 46.63905870000599,
+      "sha256": "4743da2f051701e34da99a0330ff24fc961781cb69240a3ab168eaf9adc9151e"
+    },
+    "dense_minilm": {
+      "run_file": "scifact.dense_minilm.run.jsonl",
+      "index_seconds": 220.13399840000784,
+      "query_seconds": 20.957700700004352,
+      "sha256": "b364c75269b51318f75a4bfad8cbe3a9699ca09f5e8c668a641f3c66340dcbdc"
+    },
+    "rrf_bm25_minilm": {
+      "run_file": "scifact.rrf_bm25_minilm.run.jsonl",
+      "index_seconds": 0.0,
+      "query_seconds": 0.5990550999995321,
+      "sha256": "2ef9a61bb1b8e44bc1c0c47e3aa45e7fc12a720213e3265d52b95449a064c88f"
+    }
+  }
+}
