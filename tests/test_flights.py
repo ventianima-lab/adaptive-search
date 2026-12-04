@@ -123,8 +123,10 @@ class FlightComparisonTests(unittest.TestCase):
     def test_round_trip_deep_link_keeps_return_date(self):
         links = flights._search_links(search())
         naver = next(link for link in links["public_search_links"] if link["source"] == "네이버 항공권")
+        self.assertTrue(naver["url"].startswith("https://flight.naver.com/flights/international/"))
         self.assertIn("KIX:airport-ICN:airport-20270418", naver["url"])
-        self.assertIn("child/infant counts and ages", " ".join(naver["unsupported_conditions"]))
+        self.assertIn("return_date", naver["applied_conditions"])
+        self.assertIn("Codex search agent must apply", " ".join(naver["unsupported_conditions"]))
 
     def test_displayed_prices_rank_separately_from_confirmed_totals(self):
         quick = {"origin": "ICN", "destination": "KIX", "departure_date": "2026-12-10", "passengers": [{"type": "adult"}]}

@@ -291,9 +291,9 @@ def _search_links(raw: dict[str, Any]) -> dict[str, Any]:
         "payment method and card eligibility/fees",
     ]
     if passenger_counts["child"] or passenger_counts["infant"]:
-        naver_unsupported.append("child/infant counts and ages; enter these manually")
+        naver_unsupported.append("child/infant counts and ages; Codex search agent must apply and verify them in the public UI")
     if not exact_airports:
-        naver_unsupported.append("nearby-airport set; enter airports manually")
+        naver_unsupported.append("nearby-airport set; Codex search agent must apply and verify it in the public UI")
     if search["cabin"] != "economy":
         naver_unsupported.append("requested cabin class")
     return {
