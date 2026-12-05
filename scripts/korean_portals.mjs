@@ -119,6 +119,21 @@ export function naverArticleResults(anchors, channel, limit = 10) {
   return [...found.values()];
 }
 
+/** Match a public article to its live result anchor; use the href only for navigation. */
+export function findNaverCafeReadHref(anchors, publicUrl) {
+  let target;
+  try { target = canonicalizeNaverCafePostUrl(publicUrl).identity; } catch { return null; }
+  for (const {href} of anchors) {
+    try {
+      const url = new URL(href);
+      if (url.protocol !== "https:" || url.username || url.password ||
+          !["m.cafe.naver.com", "cafe.naver.com"].includes(url.hostname)) continue;
+      if (canonicalizeNaverCafePostUrl(url).identity === target) return href;
+    } catch { continue; }
+  }
+  return null;
+}
+
 /** Distinguish Naver Cafe's outer shell from its embedded article document. */
 export function classifyNaverCafeFrame({ id = "", name = "", src = "", title = "" } = {}) {
   if (id === "cafe_main" || /ArticleRead\.nhn/iu.test(src)) return "article-frame";
