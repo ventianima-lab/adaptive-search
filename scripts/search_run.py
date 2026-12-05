@@ -47,10 +47,13 @@ def source_key(url):
 
 # Title cues choose which public document to open. Only its contents can establish authorship.
 PERSONAL = re.compile(
-    r"했더니|해봤|해보니|했는데|됐어요|되더라|(?:일|주|달|개월|년)\s*만에\s*(?:다시|또)|더라구|더라고|같더니|겪은|겪었|"
+    r"했더니|해봤|해보니|했는데|됐어요|갔어요|졌어요|졌는데요|겪었습니다|되더라|(?:일|주|달|개월|년)\s*만에\s*(?:다시|또)|더라구|더라고|같더니|겪은|겪었|"
     r"경험담|실사용기|사용기|내돈내산|나만.{0,12}(?:그런|이런)|"
     r"\b(?:my|I (?:had|tried|fixed|replaced))\b", re.I)
-EVENT_REVIEW = re.compile(r"(?:교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청).{0,12}(?:후기|경험|기록)")
+EVENT_REVIEW = re.compile(r"(?:교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청|이용|수령|대여|대출|체험).{0,12}(?:후기|경험|기록)")
+
+
+SERVICE_GUIDE = re.compile(r"(?:신청|접수|이용|서비스)\s*안내|필요한 경우|주의사항|자주 묻는 질문")
 
 
 def firsthand_priority(path, topic_terms, subject_terms):
@@ -67,6 +70,8 @@ def firsthand_priority(path, topic_terms, subject_terms):
         return prior + 1.4, "reported_event"
     if PERSONAL.search(title):
         return prior + 0.95, "personal_wording"
+    if SERVICE_GUIDE.search(title):
+        return prior - 0.65, "service_guidance"
     return prior, "subject_match" if subject_terms else "source_rank"
 
 

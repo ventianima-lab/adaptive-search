@@ -105,7 +105,7 @@ export function naverArticleResults(anchors, channel, limit = 10) {
     try { url = new URL(anchor.href); } catch { continue; }
     if (url.protocol !== "https:" || ![channel + ".naver.com", "m." + channel + ".naver.com"].includes(url.hostname)) continue;
     const title = String(anchor.text ?? "").replace(/새\s*창\s*열림\s*$/u, "").trim();
-    if (!title || /^(?:\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\.?|\d+\s*(?:분|시간|일|주|개월|년)\s*전)$/u.test(title)) continue;
+    if ((!anchor.isTitle && /^\d[\d,]*$/u.test(title)) || !title || /^(?:\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\.?|\d+\s*(?:분|시간|일|주|개월|년)\s*전)$/u.test(title)) continue;
     let canonical;
     if (channel === "cafe") {
       try { canonical = canonicalizeNaverCafePostUrl(url).url; } catch { continue; }
