@@ -49,3 +49,5 @@ $comments | Select-Object html_url, created_at, body | ConvertTo-Json -Depth 4
 - GitHub는 저장소 내 Issues/Discussions와 닫힌 이슈까지 검색한다. 중복 처리된 이슈에서 원 이슈를 따라간다. 이슈 대화는 `GET https://api.github.com/repos/{owner}/{repo}/issues/{number}/comments?per_page=100`의 Link 헤더에서 rel=next를 따라간다. html_url로 인용하고 인용문·멘션으로 답변 대상을 확인한다. PR 인라인 리뷰와 Discussions 답글은 별도 열람한다. [공식 문서](https://docs.github.com/en/rest/issues/comments)
 - Hacker News는 `https://hn.algolia.com/api/v1/search?tags=comment&query={URL인코딩한검색어}`로 댓글을 찾는다. objectID를 `https://hacker-news.firebaseio.com/v0/item/{id}.json`에서 확인한다. parent로 문맥을 복원하고 kids를 따라 해당 분기를 읽는다. deleted/dead/null을 구분한다. `https://news.ycombinator.com/item?id={id}`로 인용한다. [공식 API](https://github.com/HackerNews/API)
 - 쇼핑몰·앱스토어는 제품 옵션·국가·버전·작성일·업데이트 후 수정·판매자 답변을 대조한다. 낮은 평점과 최신순에서도 같은 조건을 찾는다. 표본의 빈도를 전체 발생률로 환산하지 않는다.
+
+네이버 블로그 PC 주소를 읽은 결과가 `method=article-frame`이면 반환된 프레임 이름으로 실제 문서를 열어 본문을 다시 확인한다. 공개 후기 224473176939에서 바깥 HTML은 2,808자이고 본문 추출은 0자였다. 같은 글의 모바일 HTML에서는 본문 2,015자가 추출됐다. 프레임이나 모바일 페이지가 로그인 화면을 반환하면 해당 경로는 미열람으로 남긴다.

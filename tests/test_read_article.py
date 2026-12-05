@@ -9,3 +9,14 @@ class ReadArticleTest(unittest.TestCase):
         result = extract(article)
         self.assertEqual("상품 A\n본문 & 후기", result["text"])
         self.assertEqual("unread", result["comments"])
+
+    def test_shell_identifies_frame_without_using_navigation_text(self):
+        for frame in ("mainFrame", "cafe_main"):
+            html = f'<nav>게시물 목록</nav><iframe name="{frame}" src="/article"></iframe>'
+            result = extract(html)
+            self.assertEqual(("unverified", "article-frame", frame, ""),
+                             (result["status"], result["method"], result["frame"], result["text"]))
+
+    def test_body_wins_over_frame_hint(self):
+        html = '<iframe id="mainFrame" src="/article"></iframe><div class="write_div">본문</div>'
+        self.assertEqual("본문", extract(html)["text"])

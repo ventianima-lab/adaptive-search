@@ -1,5 +1,7 @@
 import fs from "node:fs/promises";
 
+import { articleKey } from "./article_url.mjs";
+
 const [capturePath, goldPath] = process.argv.slice(2);
 if (!capturePath || !goldPath) {
   console.error("Usage: node score.mjs <capture.json> <gold.json>");
@@ -7,6 +9,8 @@ if (!capturePath || !goldPath) {
 }
 const capture = JSON.parse(await fs.readFile(capturePath, "utf8"));
 const gold = JSON.parse(await fs.readFile(goldPath, "utf8"));
+const targets = new Map(gold.sources.map(source => [articleKey(source.url), source]));
+if (targets.has(null) || targets.size !== gold.sources.length) throw new Error("Invalid or duplicate gold URL");
 const arms = [...new Set(capture.results.map((row) => row.arm))];
 const report = { case_id: gold.case_id, pool_size: gold.sources.length, arms: {} };
 
@@ -15,16 +19,18 @@ for (const arm of arms) {
   const found = new Map();
   let cumulativeMs = 0;
   let firstRelevant = null;
-  let uniqueResults = new Set();
+  const uniqueResults = new Set();
   for (const row of rows) {
     cumulativeMs += row.elapsed_ms ?? 0;
     for (let i = 0; i < row.results.length; i++) {
       const result = row.results[i];
+      const key = articleKey(result.url);
+      if (!key) continue;
       uniqueResults.add(result.url);
-      const target = gold.sources.find((source) => result.url.includes(source.match));
+      const target = targets.get(key);
       if (target && !found.has(target.id)) {
-        found.set(target.id, { query_index: row.query_index, rank: i + 1, elapsed_ms_cumulative: cumulativeMs });
-        if (!firstRelevant) firstRelevant = { source_id: target.id, query_index: row.query_index, rank: i + 1, elapsed_ms_cumulative: cumulativeMs };
+        found.set(target.id, { query_index: row.query_index, rank: result.rank ?? i + 1, elapsed_ms_cumulative: cumulativeMs });
+        if (!firstRelevant) firstRelevant = { source_id: target.id, query_index: row.query_index, rank: result.rank ?? i + 1, elapsed_ms_cumulative: cumulativeMs };
       }
     }
   }

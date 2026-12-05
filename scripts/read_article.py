@@ -16,7 +16,7 @@ class ArticleParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.stack = []
         self.pieces = []
-        self.matched = False
+        self.article_frame = None
 
     def handle_starttag(self, tag, attrs):
         attr = dict(attrs)
@@ -24,8 +24,11 @@ class ArticleParser(HTMLParser):
         active = bool(BODY_CLASSES.intersection(classes)) or (self.stack and self.stack[-1][1])
         hidden = ("hidden" in attr or tag in HIDDEN or attr.get("aria-hidden") == "true"
                   or (self.stack and self.stack[-1][2]))
+        if tag == "iframe" and not hidden and attr.get("src"):
+            for identifier in ("mainFrame", "cafe_main"):
+                if identifier in (attr.get("id"), attr.get("name")):
+                    self.article_frame = identifier
         if active and not hidden:
-            self.matched = True
             if tag in {"br", "p", "div", "li", "tr"}:
                 self.pieces.append("\n")
         if tag not in VOID:
@@ -54,6 +57,9 @@ def extract(html):
     lines = (re.sub(r"\s+", " ", line).strip() for line in "".join(parser.pieces).splitlines())
     text = "\n".join(line for line in lines if line)
     method = "site-body"
+    if not text and parser.article_frame:
+        return dict(status="unverified", method="article-frame", frame=parser.article_frame,
+                    text="", comments="unread")
     if not text:
         try:
             import trafilatura

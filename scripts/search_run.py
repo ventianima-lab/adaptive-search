@@ -32,6 +32,11 @@ def source_key(url):
         match = re.fullmatch(r"/([\w.-]+)/(\d+)/?", u.path)
         if match:
             return "naver-blog:" + ":".join(match.groups())
+        if u.path.lower() in ("/postview.nhn", "/postview.naver"):
+            blog = query.get("blogId", [""])[0]
+            post = query.get("logNo", [""])[0]
+            if re.fullmatch(r"[\w.-]+", blog) and re.fullmatch(r"[0-9]+", post):
+                return f"naver-blog:{blog}:{post}"
     if host in ("cafe.naver.com", "m.cafe.naver.com"):
         match = re.fullmatch(r"/(?:ca-fe/web/|f-e/)?cafes/(\d+)/articles/(\d+)/?", u.path)
         if match:

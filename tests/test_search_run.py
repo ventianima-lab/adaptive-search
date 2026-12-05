@@ -41,3 +41,7 @@ class SearchRunTest(unittest.TestCase):
         self.assertNotEqual(source_key(MOBILE), source_key(MOBILE.replace("example","else")))
         self.assertNotEqual(source_key("https://example.org/products?variant=1"),
                             source_key("https://example.org/products?variant=2"))
+
+    def test_legacy_blog_route_matches_the_same_public_post(self):
+        self.assertEqual(source_key("https://blog.naver.com/PostView.naver?blogId=ax&logNo=15"),
+                         source_key("https://m.blog.naver.com/ax/15"))

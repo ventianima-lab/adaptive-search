@@ -83,6 +83,19 @@ export function canonicalizeNaverCafePostUrl(input) {
   };
 }
 
+/** Recognize article paths and the desktop PostView route used in search results. */
+export function naverBlogPostUrl(url) {
+  if (!["https:", "http:"].includes(url.protocol) ||
+      !["blog.naver.com", "m.blog.naver.com"].includes(url.hostname)) return null;
+  const match = url.pathname.match(/^\/([\w.-]+)\/(\d+)\/?$/u);
+  if (match) return `https://blog.naver.com/${match[1]}/${match[2]}`;
+  if (!/^\/PostView\.(?:nhn|naver)$/iu.test(url.pathname)) return null;
+  const blog = url.searchParams.get("blogId");
+  const post = url.searchParams.get("logNo");
+  if (!blog || !/^[\w.-]+$/u.test(blog) || !post || !/^\d+$/u.test(post)) return null;
+  return `https://blog.naver.com/${blog}/${post}`;
+}
+
 /** Parse visible anchors in page order. Use the live DOM for navigation; log only clean links. */
 export function naverArticleResults(anchors, channel, limit = 10) {
   if (!["blog", "cafe"].includes(channel)) throw new TypeError("expected blog or cafe");
@@ -97,8 +110,8 @@ export function naverArticleResults(anchors, channel, limit = 10) {
     if (channel === "cafe") {
       try { canonical = canonicalizeNaverCafePostUrl(url).url; } catch { continue; }
     } else {
-      if (!/^\/[\w.-]+\/\d+\/?$/u.test(url.pathname)) continue;
-      canonical = "https://blog.naver.com" + url.pathname.replace(/\/$/u, "");
+      canonical = naverBlogPostUrl(url);
+      if (!canonical) continue;
     }
     if (!found.has(canonical)) found.set(canonical, {rank: found.size + 1, title, url: canonical});
     if (found.size >= limit) break;

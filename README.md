@@ -42,6 +42,8 @@ Codex에서 질문의 필수 조건을 유지하면서 검색어를 바꾸고, �
 | 실제 국내 후기 | 질의 3회씩 비교. 사전 판정한 관련 글 4건 중 고정 질의 3건, 후속 질의 활용 2건 발견 | [실검색 비교](benchmarks/blind/README.md) |
 | 독립 검색자 | 정답을 제공하지 않은 담당자가 만든 질의 3개 재생. 고유 URL 28개 중 사전 등록 목표 2/4 | [독립 실행 기록](benchmarks/independent/README.md) |
 
+국내 후속 실검색에서 두 번째 질의를 넓게 유지하자 로봇청소기 사례는 2/4에서 3/4로 고정 검색어와 같아졌다. 새 이어폰 사례에서 각 검색 1위의 당사자 경험담은 고정 검색어 3/3, 개선 방식 1/3이었다. 실제 질의·원문·추출 실패 원인은 [국내 후속 검증](benchmarks/followup/README.md)에 기록했다.
+
 한국어 본문 후보 재정렬은 `python scripts/korean_rank.py candidates.json "검색어"`로 실행한다. 기본 문자 2~4그램 방식은 [KorQuAD 검증 기록](benchmarks/korean/README.md)의 개발 세트와 중복 제거 표본에서 단어 기준선보다 높은 점수를 기록했다. 상품·중고차 검색 링크는 `python scripts/commerce.py --category vehicle --query "그랜저 IG 3.0"`, 활성 매물의 관측 가격 범위는 `python scripts/commerce.py --range offers.json --identity model trim year`로 확인한다. 가격 범위는 입력 매물의 호가 기준이다.
 
-저장소 루트에서 Python 단위 테스트는 `python -m unittest discover -s tests`, Node 테스트는 `node --test tests/portals.test.mjs`로 실행한다. 검색 기록과 사용자 API 키는 공개 저장소 밖에서 관리한다.
+저장소 루트에서 Python 단위 테스트는 `python -m unittest discover -s tests`, Node 테스트는 `node --test`로 실행한다. 검색 기록과 사용자 API 키는 공개 저장소 밖에서 관리한다.

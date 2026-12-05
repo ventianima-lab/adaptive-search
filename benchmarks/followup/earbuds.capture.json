@@ -1,0 +1,340 @@
+{
+  "captured_at": "2026-12-05T03:05:54.951Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "baseline_fixed",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "무선 이어폰 한쪽 배터리 먼저 닳는 실제 사용자 해결 후기",
+      "elapsed_ms": 1202,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 10,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "갤럭시 버즈2 프로 오른쪽 이어버드 배터리가 빨리 닳나요? ...",
+          "url": "https://www.reddit.com/r/galaxybuds/comments/1rpuqux/galaxy_buds2_pro_right_earbud_draining_fast_how_i/?tl=ko"
+        },
+        {
+          "title": "무선 블루투스 이어폰 '한쪽만 배터리가 유독 빨리 닳을 때 ...",
+          "url": "https://www.a-ha.io/questions/4705efe45830aeeea768395d55db14cd"
+        },
+        {
+          "title": "🎧 블루투스 이어폰 배터리 한쪽만 빨리 닳을 때 해결 방법",
+          "url": "https://behappy0302.tistory.com/34"
+        },
+        {
+          "title": "무선이어폰 배터리 빨리 닳는 이유, 한쪽만 먼저 꺼질 때 ...",
+          "url": "https://m.blog.naver.com/kc1028/224469250780"
+        },
+        {
+          "title": "내 블루투스 헤드셋 중 한쪽 배터리가 다른 쪽보다 더 빨리 ...",
+          "url": "https://www.quora.com/Why-does-my-One-of-my-Bluetooth-headset-battery-drains-more-than-the-other"
+        },
+        {
+          "title": "Why does my One of my Bluetooth headset battery drains ...",
+          "url": "https://www.quora.com/Why-does-my-One-of-my-Bluetooth-headset-battery-drains-more-than-the-other"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리가 빨리 닳는 이유는",
+          "url": "https://teachmeenglish.tistory.com/225"
+        },
+        {
+          "title": "무선이어폰 한쪽만 빨리 닳는 이유 총정리, 배터리 불균형 원인 ...",
+          "url": "https://tonesgogo.com/41"
+        },
+        {
+          "title": "블루투스 이어폰 한쪽만 빨리 닳는 현상...",
+          "url": "https://www.clien.net/service/board/kin/16902202"
+        },
+        {
+          "title": "이어폰 한쪽이 다른 쪽보다 빨리 닳으면, 이거 해봐. : r/anker",
+          "url": "https://www.reddit.com/r/anker/comments/enyu5w/if_your_earbuds_drain_one_side_faster_than_the/?tl=ko"
+        }
+      ]
+    },
+    {
+      "arm": "baseline_fixed",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "무선 이어폰 한쪽 배터리 빨리 닳음 후기",
+      "elapsed_ms": 1774,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "이상하게 오른쪽 이어폰만 배터리가 빨리 닳는거 같더니",
+          "url": "https://www.clien.net/service/board/park/17518355"
+        },
+        {
+          "title": "에어팟 또! 한 쪽만 배터리 닳음 두번째 무상 교체 후기",
+          "url": "https://m.blog.naver.com/qkrdms5god/221548917426"
+        },
+        {
+          "title": "갤럭시 버즈2 프로 오른쪽 이어버드 배터리가 빨리 닳나요? ...",
+          "url": "https://www.reddit.com/r/galaxybuds/comments/1rpuqux/galaxy_buds2_pro_right_earbud_draining_fast_how_i/?tl=ko"
+        },
+        {
+          "title": "무선 이어폰(에어팟, 버즈 등)을 오래 쓰다 보니 한쪽만 ...",
+          "url": "https://www.a-ha.io/questions/4852c72ec502b77cbc49a94bdcd0bda6"
+        },
+        {
+          "title": "갤럭시버즈 한쪽 이어폰 배터리가...",
+          "url": "https://r1.community.samsung.com/t5/%EC%9B%A8%EC%96%B4%EB%9F%AC%EB%B8%94-%EC%9B%8C%EC%B9%98-%EB%B2%84%EC%A6%88-%EA%B8%B0%ED%83%80/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B2%84%EC%A6%88-%ED%95%9C%EC%AA%BD-%EC%9D%B4%EC%96%B4%ED%8F%B0-%EB%B0%B0%ED%84%B0%EB%A6%AC%EA%B0%80/td-p/3224534"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리 빨리 닳는 거 나만 그런건가 ㅋ 난 ...",
+          "url": "https://www.threads.com/@momo_select_/post/DbBDvbCmGgL/%EB%AC%B4%EC%84%A0-%EC%9D%B4%EC%96%B4%ED%8F%B0-%ED%95%9C%EC%AA%BD%EB%A7%8C-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EB%B9%A8%EB%A6%AC-%EB%8B%B3%EB%8A%94-%EA%B1%B0-%EB%82%98%EB%A7%8C-%EA%B7%B8%EB%9F%B0%EA%B1%B4%EA%B0%80-%E3%85%8B-%EB%82%9C-%EA%BC%AD-%EC%99%BC%EC%AA%BD%EB%A7%8C-%EC%93%B0%EB%8A%94%EB%93%AF/"
+        },
+        {
+          "title": "무선이어폰 배터리 빨리 닳는 이유, 한쪽만 먼저 꺼질 때 ...",
+          "url": "https://m.blog.naver.com/kc1028/224469250780"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리가 빨리 닳는 이유는",
+          "url": "https://teachmeenglish.tistory.com/225"
+        },
+        {
+          "title": "무선 이어폰의 평균 수명은? 한쪽만 배터리가 빨리 닳는 ...",
+          "url": "https://note.com/large_macaw8016/n/n367cff8ddb3a?hl=ko"
+        }
+      ]
+    },
+    {
+      "arm": "baseline_fixed",
+      "query_index": 3,
+      "engine": "Google",
+      "query": "무선 이어폰 배터리 좌우 차이 해결",
+      "elapsed_ms": 1467,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "무선 이어폰(에어팟, 버즈 등)을 오래 쓰다 보니 한쪽만 ...",
+          "url": "https://www.a-ha.io/questions/4852c72ec502b77cbc49a94bdcd0bda6"
+        },
+        {
+          "title": "🎧 블루투스 이어폰 배터리 한쪽만 빨리 닳을 때 해결 방법",
+          "url": "https://behappy0302.tistory.com/34"
+        },
+        {
+          "title": "“한쪽만 먼저 꺼져요”…무선 이어폰 배터리 차이 원인",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=385187"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리가 빨리 닳는 이유는",
+          "url": "https://teachmeenglish.tistory.com/225"
+        },
+        {
+          "title": "버즈플러스 배터리 불균형",
+          "url": "https://r1.community.samsung.com/t5/%EC%9B%A8%EC%96%B4%EB%9F%AC%EB%B8%94-%EC%9B%8C%EC%B9%98-%EB%B2%84%EC%A6%88-%EA%B8%B0%ED%83%80/%EB%B2%84%EC%A6%88%ED%94%8C%EB%9F%AC%EC%8A%A4-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EB%B6%88%EA%B7%A0%ED%98%95/td-p/14977185"
+        },
+        {
+          "title": "무선 이어폰 한쪽 안 들릴 때, 양쪽 페어링 초기화 방법",
+          "url": "https://m.blog.naver.com/poohlike49/224382775820"
+        },
+        {
+          "title": "무선이어폰 한쪽만 빨리 닳는 이유 총정리, 배터리 불균형 원인 ...",
+          "url": "https://tonesgogo.com/41"
+        },
+        {
+          "title": "이어폰 한쪽이 다른 쪽보다 빨리 닳으면, 이거 해봐. : r/anker",
+          "url": "https://www.reddit.com/r/anker/comments/enyu5w/if_your_earbuds_drain_one_side_faster_than_the/?tl=ko"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_breadth",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "이어폰 한쪽 배터리 빨리 닳음",
+      "elapsed_ms": 2696,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "에어팟 한쪽 배터리 빨리 닳음, 소리 작음 해결하는 법",
+          "url": "https://m.blog.naver.com/dangble/222126143257"
+        },
+        {
+          "title": "이상하게 오른쪽 이어폰만 배터리가 빨리 닳는거 같더니",
+          "url": "https://www.clien.net/service/board/park/17518355"
+        },
+        {
+          "title": "무선이어폰 한 쪽만 배터리가 빨리 닳는데 왜 그런가요?",
+          "url": "https://www.a-ha.io/questions/43487ab90b0f7b76a8d93b4dcf33a0d7"
+        },
+        {
+          "title": "이어폰 한쪽이 다른 쪽보다 빨리 닳으면, 이거 해봐. : r/anker",
+          "url": "https://www.reddit.com/r/anker/comments/enyu5w/if_your_earbuds_drain_one_side_faster_than_the/?tl=ko"
+        },
+        {
+          "title": "삼성 갤럭시 버즈1 왼쪽 배터리가 빨리 닳는 이유가 뭔가요?",
+          "url": "https://community.samsung.com/kr/conversations/fd2ca7/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B2%84%EC%A6%881-%EC%99%BC%EC%AA%BD-%EB%B0%B0%ED%84%B0%EB%A6%AC%EA%B0%80-%EB%B9%A8%EB%A6%AC-%EB%8B%B3%EB%8A%94-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EB%AD%94%EA%B0%80%EC%9A%94/r1_30882892"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리가 빨리 닳는 이유는",
+          "url": "https://teachmeenglish.tistory.com/225"
+        },
+        {
+          "title": "무선 이어폰의 평균 수명은? 한쪽만 배터리가 빨리 닳는 원인 ...",
+          "url": "https://note.com/large_macaw8016/n/n367cff8ddb3a?hl=ko"
+        },
+        {
+          "title": "에어팟 한쪽 배터리만 더 빨리 닳는 이유와 해결 방법(좌우 방 ...",
+          "url": "https://thinkingarchive.com/entry/%EC%97%90%EC%96%B4%ED%8C%9F-%ED%95%9C%EC%AA%BD-%EB%B0%B0%ED%84%B0%EB%A6%AC%EB%A7%8C-%EB%8D%94-%EB%B9%A8%EB%A6%AC-%EB%8B%B3%EB%8A%94-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95%EC%A2%8C%EC%9A%B0-%EB%B0%A9%EC%A0%84%EB%9F%89-%EC%B0%A8%EC%9D%B4"
+        },
+        {
+          "title": "에어팟이 한 쪽 배터리만 빨리 닳는 이유",
+          "url": "https://www.youtube.com/watch?v=VFCheqwPEs8"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_breadth",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "무선 이어폰 한쪽 배터리 빨리 닳음 후기",
+      "elapsed_ms": 1029,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "이상하게 오른쪽 이어폰만 배터리가 빨리 닳는거 같더니",
+          "url": "https://www.clien.net/service/board/park/17518355"
+        },
+        {
+          "title": "에어팟 또! 한 쪽만 배터리 닳음 두번째 무상 교체 후기",
+          "url": "https://m.blog.naver.com/qkrdms5god/221548917426"
+        },
+        {
+          "title": "갤럭시 버즈2 프로 오른쪽 이어버드 배터리가 빨리 닳나요? ...",
+          "url": "https://www.reddit.com/r/galaxybuds/comments/1rpuqux/galaxy_buds2_pro_right_earbud_draining_fast_how_i/?tl=ko"
+        },
+        {
+          "title": "무선 이어폰(에어팟, 버즈 등)을 오래 쓰다 보니 한쪽만 ...",
+          "url": "https://www.a-ha.io/questions/4852c72ec502b77cbc49a94bdcd0bda6"
+        },
+        {
+          "title": "갤럭시버즈 한쪽 이어폰 배터리가...",
+          "url": "https://r1.community.samsung.com/t5/%EC%9B%A8%EC%96%B4%EB%9F%AC%EB%B8%94-%EC%9B%8C%EC%B9%98-%EB%B2%84%EC%A6%88-%EA%B8%B0%ED%83%80/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B2%84%EC%A6%88-%ED%95%9C%EC%AA%BD-%EC%9D%B4%EC%96%B4%ED%8F%B0-%EB%B0%B0%ED%84%B0%EB%A6%AC%EA%B0%80/td-p/3224534"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리 빨리 닳는 거 나만 그런건가 ㅋ 난 ...",
+          "url": "https://www.threads.com/@momo_select_/post/DbBDvbCmGgL/%EB%AC%B4%EC%84%A0-%EC%9D%B4%EC%96%B4%ED%8F%B0-%ED%95%9C%EC%AA%BD%EB%A7%8C-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EB%B9%A8%EB%A6%AC-%EB%8B%B3%EB%8A%94-%EA%B1%B0-%EB%82%98%EB%A7%8C-%EA%B7%B8%EB%9F%B0%EA%B1%B4%EA%B0%80-%E3%85%8B-%EB%82%9C-%EA%BC%AD-%EC%99%BC%EC%AA%BD%EB%A7%8C-%EC%93%B0%EB%8A%94%EB%93%AF/"
+        },
+        {
+          "title": "무선이어폰 배터리 빨리 닳는 이유, 한쪽만 먼저 꺼질 때 ...",
+          "url": "https://m.blog.naver.com/kc1028/224469250780"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 배터리가 빨리 닳는 이유는",
+          "url": "https://teachmeenglish.tistory.com/225"
+        },
+        {
+          "title": "무선 이어폰의 평균 수명은? 한쪽만 배터리가 빨리 닳는 ...",
+          "url": "https://note.com/large_macaw8016/n/n367cff8ddb3a?hl=ko"
+        }
+      ]
+    },
+    {
+      "arm": "adaptive_breadth",
+      "query_index": 3,
+      "engine": "NaverBlog",
+      "query": "이어폰 한쪽 배터리 빨리 닳음 후기",
+      "elapsed_ms": 1372,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 166,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "무선 이어폰 한쪽만 충전 안됨, AS 보내기 전에 접점·마이크 설정부터 확인하세요 (에어팟·갤럭시 버즈)",
+          "url": "https://blog.naver.com/foodpioneer0730/224496793973"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 소리 작아졌을 때 집에서 해결했던 방법",
+          "url": "https://blog.naver.com/hardware_note50/224493021795"
+        },
+        {
+          "title": "무선이어폰 한쪽 배터리만 빨리 닳는 이유와 확인 순서",
+          "url": "https://blog.naver.com/issuepicknow/224492026362"
+        },
+        {
+          "title": "블루투스 이어폰 한쪽만 배터리가 빨리 닳는 이유와 해결 방법",
+          "url": "https://blog.naver.com/skehahffkyo/224428390025"
+        },
+        {
+          "title": "무선이어폰 한쪽만 배터리가 빨리 닳는 이유, 고장 전에 확인할 것",
+          "url": "https://blog.naver.com/knowbom/224442627328"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 고장 났다면, 새로 사기 전에 이 비용부터 보세요",
+          "url": "https://blog.naver.com/dkffjq5208/224456630116"
+        },
+        {
+          "title": "갤럭시 버즈 배터리 교체, 배터리만 갈기는 어렵고 보통 이렇게 해요",
+          "url": "https://blog.naver.com/qkreorhks2213/224477350961"
+        },
+        {
+          "title": "무선 이어폰 한쪽만 들릴 때 해결과 배터리 관리 방법",
+          "url": "https://blog.naver.com/bystand80/224456750770"
+        },
+        {
+          "title": "블루투스 이어폰 한쪽만 들리는 이유, 폰 설정일 때가 있다.",
+          "url": "https://blog.naver.com/tech_kong/224431312818"
+        },
+        {
+          "title": "갤럭시 버즈 온 27일 출시! 기변 전 내 폰·이어폰 갤럭시 배터리 성능 확인 및 효율·교체 비용 총정리",
+          "url": "https://blog.naver.com/starstream_1/224454140510"
+        }
+      ]
+    }
+  ]
+}

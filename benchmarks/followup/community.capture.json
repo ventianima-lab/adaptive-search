@@ -1,0 +1,179 @@
+{
+  "captured_at": "2026-12-05T03:04:44.535Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "community_followup",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "로봇청소기 갤러리 걸레 냄새",
+      "elapsed_ms": 1039,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "걸레 냄새 원인 찾음 - 로봇청소기 마이너 갤러리",
+          "url": "https://m.dcinside.com/board/robotcleaner/70225?page=4"
+        },
+        {
+          "title": "로봇청소기 물걸레 냄새 나는 이유? 냄새 제거와 관리 방법",
+          "url": "https://blog.naver.com/PostView.naver?blogId=caros3220&logNo=224398611769&redirect=Dlog"
+        },
+        {
+          "title": "로봇청소기에서 물걸레 덜 마른 냄새가 발생합니다.",
+          "url": "https://www.samsungsvc.co.kr/solution/4041126"
+        },
+        {
+          "title": ". 로봇청소기 걸레! 빨았는데도 냄새나는 거 어떻게 관리 ...",
+          "url": "https://www.instagram.com/reel/Dgd-5bJxZGg/"
+        },
+        {
+          "title": "로봇에서 냄새가 나요. 물걸레 패드가 원인은 아니에요. 도와 ...",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1lw9ydx/smelly_robot_not_mop_pads_help/?tl=ko"
+        },
+        {
+          "title": "로봇청소기 걸레냄새나몀 이거 부터 확인해봐 ㅠㅠㅠ 충격 ...",
+          "url": "https://www.threads.com/@wisdom_of_living/post/DdaOr18k2Vu/%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0-%EA%B1%B8%EB%A0%88%EB%83%84%EC%83%88%EB%82%98%EB%AA%80%EC%9D%B4%EA%B1%B0-%EB%B6%80%ED%84%B0-%ED%99%95%EC%9D%B8%ED%95%B4%EB%B4%90-%E3%85%A0%E3%85%A0%E3%85%A0-%EC%B6%A9%EA%B2%A9%EC%9D%B4%EB%9D%BC%EA%B5%AC/"
+        },
+        {
+          "title": "로보락 걸레 냄새난다면? 로봇청소기 관리 '이것'이 정말 중요함!",
+          "url": "https://m.blog.naver.com/ararar0625/224378775385"
+        },
+        {
+          "title": "로봇청소기 - 히트 쓰는데 진공청소할때 걸레냄새나는데",
+          "url": "https://m.dcinside.com/board/robotcleaner/51709"
+        }
+      ]
+    },
+    {
+      "arm": "community_followup",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "site:gall.dcinside.com 로봇청소기 물걸레 냄새",
+      "elapsed_ms": 952,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 10,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "걸레 냄새 어케 잡아야함??? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=67814"
+        },
+        {
+          "title": "물걸레 냄새가 너무 남.. - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=70035"
+        },
+        {
+          "title": "로봇청소기 - 걸레냄새 원인 찾아냈습니노.. - 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=40257"
+        },
+        {
+          "title": "냄새결론: 흡입따로 물걸레따로 맞지? - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=62536"
+        },
+        {
+          "title": "[일반] 그래서 직배수 로청은 걸레냄새 안나는거 맞음??ㅠ - 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=4286"
+        },
+        {
+          "title": "로봇청소기 - X11 물걸레 냄새난다 - 갤러리 - 디시인사이드",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=50386"
+        },
+        {
+          "title": "존알 문제가 - 로봇청소기 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=33421"
+        },
+        {
+          "title": "로봇청소기 - 로청 스테이션에 흡착된 냄새 뺐다 - 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=62591"
+        },
+        {
+          "title": "로보락 S8 MAXV U 발매날 사서 지금까지 쓴 후기 - 로봇청소기 ...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=12142"
+        },
+        {
+          "title": "로봇청소기 - T90 리뷰가져왔어2 - 갤러리 - 디시인사이드",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=robotcleaner&no=51806"
+        }
+      ]
+    },
+    {
+      "arm": "community_followup",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "로봇청소기 걸레 쉰내",
+      "elapsed_ms": 731,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 251,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로봇청소기 걸레냄새 ㅠㅠ",
+          "url": "https://cafe.naver.com/dongtantwomom/2563598"
+        },
+        {
+          "title": "로봇청소기 걸레 쉰내가 난다는게 어떤걸까요?",
+          "url": "https://cafe.naver.com/robotclear/418296"
+        },
+        {
+          "title": "로청.. 로보락 왜 쉰내가 날까요?",
+          "url": "https://cafe.naver.com/skybluezw4rh/14933624"
+        },
+        {
+          "title": "걸레 쉰내에 해결 하신 분 계신가요? or 쉰내에 대한 여러 회원님들 의견 듣고 싶습니다",
+          "url": "https://cafe.naver.com/robotclear/421779"
+        },
+        {
+          "title": "로봇청소기 물걸레 쉰내부터 먼지통 냄새까지, 다들 어떻게 관리하시나요?",
+          "url": "https://cafe.naver.com/robotclear/412079"
+        },
+        {
+          "title": "28",
+          "url": "https://cafe.naver.com/robotclear/413363"
+        },
+        {
+          "title": "로봇청소기 걸레냄새 제거법 알려주세요",
+          "url": "https://cafe.naver.com/ksn82599/366813"
+        },
+        {
+          "title": "로보락 세제 사용량 좀 알려주세요.",
+          "url": "https://cafe.naver.com/robotclear/421462"
+        },
+        {
+          "title": "DJI 로모 사용하시는분 건조시 걸레 냄새 안나나요?",
+          "url": "https://cafe.naver.com/robotclear/421567"
+        },
+        {
+          "title": "에코벡스 X11 아 냄새.도대체 어떻게 잡죠? ㅠㅠ",
+          "url": "https://cafe.naver.com/robotclear/415782"
+        }
+      ]
+    }
+  ]
+}

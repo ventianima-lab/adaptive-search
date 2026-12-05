@@ -21,16 +21,16 @@ With ego-browser installed and its Node runtime available:
 
 ```powershell
 ego-browser nodejs -e "import('file:///absolute/path/to/benchmarks/blind/run_capture.mjs')"
-node benchmarks/blind/score.mjs benchmarks/blind/capture.json benchmarks/blind/gold.json
+node benchmarks/blind/score.mjs benchmarks/blind/capture.replay.json benchmarks/blind/gold.json
 ```
 
-The runner reads only `inputs.json`, queries live Google and Naver, records at most the configured result cap, removes URL query strings and fragments from saved result URLs, and writes `capture.json` beside itself. The scoring script reads a capture and an explicitly supplied key; it does not send the key to either search engine. For a blinded rerun, a separate operator should run the capture before the scorer is given `gold.json`.
+The runner reads only `inputs.json`, queries live Google and Naver, records at most the configured result cap, preserves document-identifying query parameters and writes `capture.replay.json` beside itself. The scoring script reads a capture and an explicitly supplied key; it does not send the key to either search engine. For a blinded rerun, a separate operator should run the capture before the scorer is given `gold.json`.
 
 ## Recorded boundaries
 
 - Search time is browser navigation through the visible query and result DOM checks. It is not end-to-end answer time. Two Google navigations reached the requested page but hit the browser's 15-second load wait; the runner continued only after confirming the committed URL, visible query, selected scope, and result DOM.
 - Result rankings are volatile. A preliminary probe and the scored capture differed; only the final `capture.json` is scored.
-- The judged pool contains four public discussion pages pooled from the two arms' captured result lists. Recall is relative to this small pooled set, not the whole web.
+- The judged pool contains four previously judged public discussions; three occur in the union of the archived scored lists. Recall is relative to this small pooled set, not the whole web.
 - Three DC Inside posts displayed comment counts and their rendered comment lists matched those counts. One Clien thread's visible comments were read, but total count and pagination were not verified.
 - Four of four original post URLs opened and matched their titles/content. No individual comment permalink was generated or verified.
 - The capture stores result titles and normalized public URLs only. It does not store full page text, comments, profiles, account data, or search-session tracking parameters.

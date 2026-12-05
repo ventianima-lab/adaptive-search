@@ -1,0 +1,175 @@
+{
+  "captured_at": "2026-12-05T03:03:49.614Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "user_query_and_channels",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "kt 보험",
+      "elapsed_ms": 2298,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "단말케어(보험) | 모바일 부가서비스",
+          "url": "https://product.kt.com/wDic/index.do?CateCode=6003&FilterCode=145"
+        },
+        {
+          "title": "KT 휴대폰보험 보상센터 | 단말보험 분실·파손 사고 접수",
+          "url": "https://www.ktphoneins.com/"
+        },
+        {
+          "title": "KT 365 폰케어 | 모바일 부가서비스",
+          "url": "https://product.kt.com/wDic/productDetail.do?ItemCode=1604"
+        },
+        {
+          "title": "단말보험 보상받기",
+          "url": "https://help.kt.com/lostphone/CompDeviceInsurance.do"
+        },
+        {
+          "title": "KT 휴대폰보험 보상센터 | 단말보험 분실·파손 사고 접수",
+          "url": "https://www.ktphoneins.com/submit/broken/guide"
+        },
+        {
+          "title": "휴대폰 안심보험 | kt M모바일 공식 다이렉트몰",
+          "url": "https://www.ktmmobile.com/m/content/insrView.do"
+        },
+        {
+          "title": "단말 보험 가입・해지하고 싶어요",
+          "url": "https://help.kt.com/servicetip/ServiceTipInfo.do?idx=1007"
+        },
+        {
+          "title": "KT 휴대폰보험 보상센터 - Google Play 앱",
+          "url": "https://play.google.com/store/apps/details?id=com.mobins.securityplan&hl=ko"
+        },
+        {
+          "title": "아껴드림",
+          "url": "https://savedream.co.kr/"
+        }
+      ]
+    },
+    {
+      "arm": "user_query_and_channels",
+      "query_index": 2,
+      "engine": "Google",
+      "query": "디시 kt 올갈이",
+      "elapsed_ms": 910,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 9,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "3년마다 통신사 옮겨다니는 철새는 kt폰케어 못들겠네 - 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=2318581"
+        },
+        {
+          "title": "kt 보험 궁금한애들 정리해줌 - 갤럭시 마이너 갤러리",
+          "url": "https://m.dcinside.com/board/galaxy/2301754"
+        },
+        {
+          "title": "올갈이 가면 그냥 해줌? - 갤럭시 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=2153417"
+        },
+        {
+          "title": "올갈이 거부사례가 좀 있나보네 - 갤럭시 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=1937602"
+        },
+        {
+          "title": "kt 낼1테라오면 보험바로든다 - 갤럭시 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=2319548"
+        },
+        {
+          "title": "보통 올갈이가 테두리 + 액정 + 후면임? - 갤럭시 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=1960472"
+        },
+        {
+          "title": "kt 보험 정했다(3년사용자) - 갤럭시 마이너 갤러리",
+          "url": "https://m.dcinside.com/board/galaxy/2316450"
+        },
+        {
+          "title": "[일반] 삼케플 통신사 보험 동시에 들고 자부담금 0원 - 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=2166043"
+        },
+        {
+          "title": "s23 올갈이하고팔면 손해인감? - 갤럭시 마이너 갤러리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=galaxy&no=2320708"
+        }
+      ]
+    },
+    {
+      "arm": "user_query_and_channels",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "KT 보험 올갈이",
+      "elapsed_ms": 734,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 197,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "삼케플+kt보험",
+          "url": "https://cafe.naver.com/anycallusershow/5221455"
+        },
+        {
+          "title": "폴드8 최소3~4년 쓰려구하는데, 보험을,,",
+          "url": "https://cafe.naver.com/anycallusershow/5235580"
+        },
+        {
+          "title": "저같은 보험 들어있으신분이 안계신거 같아서 여쭤봅니다ㅠ",
+          "url": "https://cafe.naver.com/anycallusershow/5280056"
+        },
+        {
+          "title": "수정후 재업) kt 폴드8 체인지+폰케어 동시 가입자 자부담0을 위한 추가 보험 가입가이드",
+          "url": "https://cafe.naver.com/anycallusershow/5232308"
+        },
+        {
+          "title": "폴드7 올갈이 하려고하는데(삼케플+kt심플)",
+          "url": "https://cafe.naver.com/anycallusershow/5293204"
+        },
+        {
+          "title": "다름이 아니고 올갈이 궁금해서 질문드려요",
+          "url": "https://cafe.naver.com/anycallusershow/5265096"
+        },
+        {
+          "title": "kt 위약금면제 번호이동하면 폰보험",
+          "url": "https://cafe.naver.com/anycallusershow/5120097"
+        },
+        {
+          "title": "보험 중복 가능 한가요?",
+          "url": "https://cafe.naver.com/anycallusershow/5292682"
+        },
+        {
+          "title": "KT전용)폴드 보험 최강조합입니다",
+          "url": "https://cafe.naver.com/anycallusershow/5051729"
+        },
+        {
+          "title": "폴드7 올갈이 후기(삼케플+KT)",
+          "url": "https://cafe.naver.com/anycallusershow/5178333"
+        }
+      ]
+    }
+  ]
+}

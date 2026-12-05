@@ -1,0 +1,82 @@
+{
+  "kt": {
+    "budget": {
+      "searches_per_arm": 3,
+      "max_results_per_search": 10
+    },
+    "arms": {
+      "user_query_and_channels": [
+        {
+          "engine": "Google",
+          "query": "kt 보험"
+        },
+        {
+          "engine": "Google",
+          "query": "디시 kt 올갈이"
+        },
+        {
+          "engine": "NaverCafe",
+          "query": "KT 보험 올갈이"
+        }
+      ]
+    }
+  },
+  "community": {
+    "budget": {
+      "searches_per_arm": 3,
+      "max_results_per_search": 10
+    },
+    "arms": {
+      "community_followup": [
+        {
+          "engine": "Google",
+          "query": "로봇청소기 갤러리 걸레 냄새"
+        },
+        {
+          "engine": "Google",
+          "query": "site:gall.dcinside.com 로봇청소기 물걸레 냄새"
+        },
+        {
+          "engine": "NaverCafe",
+          "query": "로봇청소기 걸레 쉰내"
+        }
+      ]
+    }
+  },
+  "earbuds": {
+    "budget": {
+      "searches_per_arm": 3,
+      "max_results_per_search": 10
+    },
+    "arms": {
+      "baseline_fixed": [
+        {
+          "engine": "Google",
+          "query": "무선 이어폰 한쪽 배터리 먼저 닳는 실제 사용자 해결 후기"
+        },
+        {
+          "engine": "Google",
+          "query": "무선 이어폰 한쪽 배터리 빨리 닳음 후기"
+        },
+        {
+          "engine": "Google",
+          "query": "무선 이어폰 배터리 좌우 차이 해결"
+        }
+      ],
+      "adaptive_breadth": [
+        {
+          "engine": "Google",
+          "query": "이어폰 한쪽 배터리 빨리 닳음"
+        },
+        {
+          "engine": "Google",
+          "query": "무선 이어폰 한쪽 배터리 빨리 닳음 후기"
+        },
+        {
+          "engine": "NaverBlog",
+          "query": "이어폰 한쪽 배터리 빨리 닳음 후기"
+        }
+      ]
+    }
+  }
+}
