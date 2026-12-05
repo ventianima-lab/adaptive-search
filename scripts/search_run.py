@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 from collections import defaultdict
@@ -44,6 +45,31 @@ def source_key(url):
     return url
 
 
+# Title cues choose which public document to open. Only its contents can establish authorship.
+PERSONAL = re.compile(
+    r"했더니|해봤|해보니|했는데|됐어요|되더라|(?:일|주|달|개월|년)\s*만에\s*(?:다시|또)|더라구|더라고|같더니|겪은|겪었|"
+    r"경험담|실사용기|사용기|내돈내산|나만.{0,12}(?:그런|이런)|"
+    r"\b(?:my|I (?:had|tried|fixed|replaced))\b", re.I)
+EVENT_REVIEW = re.compile(r"(?:교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청).{0,12}(?:후기|경험|기록)")
+
+
+def firsthand_priority(path, topic_terms, subject_terms):
+    title = path.get("title", "")
+    # Support alternative symptom spellings. A missing term keeps the original rank prior.
+    matches_topic = not topic_terms or any(term.casefold() in title.casefold() for term in topic_terms)
+    prior = 1 / math.log2(path["rank"] + 1)
+    matches_subject = not subject_terms or any(term.casefold() in title.casefold() for term in subject_terms)
+    if not title or not matches_topic or not matches_subject:
+        return prior, "source_rank"
+    if subject_terms:
+        prior += 0.5
+    if EVENT_REVIEW.search(title):
+        return prior + 1.4, "reported_event"
+    if PERSONAL.search(title):
+        return prior + 0.95, "personal_wording"
+    return prior, "subject_match" if subject_terms else "source_rank"
+
+
 def analyze(run):
     lists = run["searches"]
     candidates = {}
@@ -71,6 +97,8 @@ def analyze(run):
             item = candidates.setdefault(key, {"key": key, "url": row["url"], "paths": [], "score": 0.0})
             path = dict(provider=identity[0], query=identity[1], scope=identity[2],
                         rank=rank, url=row["url"])
+            if isinstance(row.get("title"), str) and row["title"].strip():
+                path["title"] = row["title"].strip()
             if path not in item["paths"]:
                 item["paths"].append(path)
             vote = (key, identity)
@@ -101,9 +129,26 @@ def analyze(run):
         entry = (term["provider"], term["query"], term.get("scope", ""))
         if entry not in attempted and entry not in next_queries:
             next_queries.append(entry)
-    return {"ranked": ranked, "search_notes": notes, "unverified_conditions": unknown,
+    result = {"ranked": ranked, "search_notes": notes, "unverified_conditions": unknown,
             "pending_queries": [dict(provider=p, query=q, scope=s) for p, q, s in next_queries],
             "evidence": dict(evidence)}
+    if run.get("intent") == "firsthand":
+        terms = run.get("topic_terms", [])
+        subjects = run.get("subject_terms", [])
+        for field, values in [("topic_terms", terms), ("subject_terms", subjects)]:
+            if not isinstance(values, list) or any(not isinstance(v, str) or not v.strip() for v in values):
+                raise ValueError(f"{field} must be a list of nonempty alternative strings")
+        opened = {key for key, observations in evidence.items()
+                  if any(r.get("read") in {"body", "comment", "attachment"} for r in observations)}
+        queue = []
+        for item in ranked:
+            if item["key"] in opened:
+                continue
+            path = max(item["paths"], key=lambda p: firsthand_priority(p, terms, subjects)[0])
+            priority, reason = firsthand_priority(path, terms, subjects)
+            queue.append({"url": path["url"], "path": path, "priority": priority, "reason": reason})
+        result["read_order"] = sorted(queue, key=lambda row: -row["priority"])
+    return result
 
 
 def main():

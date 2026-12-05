@@ -44,6 +44,8 @@ Codex에서 질문의 필수 조건을 유지하면서 검색어를 바꾸고, �
 
 국내 후속 실검색에서 두 번째 질의를 넓게 유지하자 로봇청소기 사례는 2/4에서 3/4로 고정 검색어와 같아졌다. 새 이어폰 사례에서 각 검색 1위의 당사자 경험담은 고정 검색어 3/3, 개선 방식 1/3이었다. 실제 질의·원문·추출 실패 원인은 [국내 후속 검증](benchmarks/followup/README.md)에 기록했다.
 
+후기 조사에서는 결과의 제목·원 순위를 보존한 채 실제 경험이 담겼을 가능성이 높은 글의 열람 순서를 만든다. 이어폰 사례에서 같은 원문 세 건 예산으로 확인한 서로 다른 경험담이 1건에서 3건으로 늘었다. 처음 시험한 두 주제는 3/6으로 같았다. [원문 선택 평가와 재현 방법](benchmarks/firsthand/README.md)
+
 한국어 본문 후보 재정렬은 `python scripts/korean_rank.py candidates.json "검색어"`로 실행한다. 기본 문자 2~4그램 방식은 [KorQuAD 검증 기록](benchmarks/korean/README.md)의 개발 세트와 중복 제거 표본에서 단어 기준선보다 높은 점수를 기록했다. 상품·중고차 검색 링크는 `python scripts/commerce.py --category vehicle --query "그랜저 IG 3.0"`, 활성 매물의 관측 가격 범위는 `python scripts/commerce.py --range offers.json --identity model trim year`로 확인한다. 가격 범위는 입력 매물의 호가 기준이다.
 
 저장소 루트에서 Python 단위 테스트는 `python -m unittest discover -s tests`, Node 테스트는 `node --test`로 실행한다. 검색 기록과 사용자 API 키는 공개 저장소 밖에서 관리한다.

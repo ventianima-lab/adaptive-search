@@ -1,0 +1,178 @@
+{
+  "captured_at": "2026-12-05T15:17:09.429Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "zipper",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "백팩 메인지퍼 벌어짐",
+      "elapsed_ms": 3936,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 7,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "[지퍼 고장] 벌어진 지퍼 간단하게 수선하기",
+          "url": "https://m.blog.naver.com/kppzipper1/221691960342"
+        },
+        {
+          "rank": 2,
+          "title": "백팩 지퍼를 닫았는데 가운데가 다시 벌어진다면 | Himawari",
+          "url": "https://himawari.co.kr/story/backpack-zipper-reopens-after-closing.html"
+        },
+        {
+          "rank": 3,
+          "title": "고장난 자출용 가방 지퍼 자가 수리 했습니다.",
+          "url": "https://www.clien.net/service/board/cm_bike/18341680"
+        },
+        {
+          "rank": 4,
+          "title": "지퍼 고치는법 자꾸 벌어지는 자크 수리 방법",
+          "url": "https://m.blog.naver.com/3homes/223244511137"
+        },
+        {
+          "rank": 5,
+          "title": "단 3초! 벌어지는 지퍼 고치는 법 펜치 하나면 끝! - 퓨어비프",
+          "url": "https://pure-beef.tistory.com/1834"
+        },
+        {
+          "rank": 6,
+          "title": "백팩 지퍼 고치는 방법",
+          "url": "https://bagmanufacturer.net/ko/blog/how-to-fix-your-backpacks-zipper/"
+        },
+        {
+          "rank": 7,
+          "title": "잠가도 벌어지는 고장난 지퍼 간단하게 고치는 방법",
+          "url": "http://yun-story.tistory.com/1996"
+        }
+      ]
+    },
+    {
+      "arm": "zipper",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "가방 지퍼가 자꾸 벌어져서 수선",
+      "elapsed_ms": 1424,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 157,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "지퍼가 뻑뻑할 때 해결법｜안 올라가거나 걸릴 때 확인할 4가지",
+          "url": "https://blog.naver.com/lgbm2003/224490998364"
+        },
+        {
+          "title": "가방 지퍼가 저절로 벌어질 때? 원인 5가지와 수리·교체 판단 기준",
+          "url": "https://blog.naver.com/ojae123/224448693560"
+        },
+        {
+          "title": "지퍼가 자꾸 벌어지는 이유는? 슬라이더 마모와 고장 없이 고치는 방법",
+          "url": "https://blog.naver.com/jake_77/224453177492"
+        },
+        {
+          "title": "지퍼가 자꾸 내려갈 때 집에서 간단하게 해결하는 방법",
+          "url": "https://blog.naver.com/ej59753/224427407779"
+        },
+        {
+          "title": "가방 지퍼를 닫았는데 자꾸 벌어진다면? 전체 교체 전 확인할 3가지",
+          "url": "https://blog.naver.com/sipnscribble/224441152272"
+        },
+        {
+          "title": "지퍼가 자꾸 걸릴 때 힘으로 당기지 마세요｜집에서 해결하는 방법",
+          "url": "https://blog.naver.com/jake_77/224432124316"
+        },
+        {
+          "title": "옷 지퍼가 자꾸 벌어지거나 잘 안 올라갈 때! 원인과 해결 방법 5가지",
+          "url": "https://blog.naver.com/gomdding86/224454153384"
+        },
+        {
+          "title": "루이비통 가방 지퍼가 벌어진다면? 진주 명품가방 수선",
+          "url": "https://blog.naver.com/pellerepair/224487587987"
+        },
+        {
+          "title": "[지퍼 고장 났을 때] 지퍼가 벌어지거나 안 올라갈 때 해결 방법｜옷·가방 지퍼 점검",
+          "url": "https://blog.naver.com/mwabom/224470962957"
+        },
+        {
+          "title": "골프백 지퍼와 가방 안감 손상, 수선으로 얼마나 오래 쓸 수 있을까",
+          "url": "https://blog.naver.com/kuic10004/224443256854"
+        }
+      ]
+    },
+    {
+      "arm": "zipper",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "책가방 지퍼 벌어짐",
+      "elapsed_ms": 1059,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 168,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "책가방 지퍼 수선 어디가져가야 해요??",
+          "url": "https://cafe.naver.com/dongtanmom/6400422"
+        },
+        {
+          "title": "고딩 책가방 지퍼 수선해주는곳 있을까요?",
+          "url": "https://cafe.naver.com/dongtanmom/6358070"
+        },
+        {
+          "title": "가방 지퍼 고장 어떡하나요",
+          "url": "https://cafe.naver.com/sml123/2977"
+        },
+        {
+          "title": "17",
+          "url": "https://cafe.naver.com/happydarong/47071"
+        },
+        {
+          "title": "5",
+          "url": "https://cafe.naver.com/2008bunsamo/2415396"
+        },
+        {
+          "title": "책가방 지퍼수선",
+          "url": "https://cafe.naver.com/gumimom7/5912211"
+        },
+        {
+          "title": "가방지퍼수선이요~~~",
+          "url": "https://cafe.naver.com/no1sejong/4161545"
+        },
+        {
+          "title": "학생가방 지퍼수선",
+          "url": "https://cafe.naver.com/glove/6977534"
+        },
+        {
+          "title": "혹시 학생가방 지퍼수선집?",
+          "url": "https://cafe.naver.com/mammami/1114862"
+        },
+        {
+          "title": "가방자크 한번벌어지면 계속벌어질까요?",
+          "url": "https://cafe.naver.com/cjsam/4855228"
+        }
+      ]
+    }
+  ]
+}

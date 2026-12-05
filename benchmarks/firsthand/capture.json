@@ -1,0 +1,537 @@
+{
+  "captured_at": "2026-12-05T15:08:17.821Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "keyboard",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "기계식 키보드 채터링",
+      "elapsed_ms": 3011,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "기계식 키보드 채터링(반복입력 문제) 막아보기 - 네이버 블로그",
+          "url": "https://m.blog.naver.com/13_11_16a/224238111203"
+        },
+        {
+          "rank": 2,
+          "title": "기계식 키보드에서 키 채터링의 원인과 이를 방지하는 방법 - VGN",
+          "url": "https://vgnlab.com/ko/blogs/news/what-causes-key-chatter-in-mechanical-keyboards-and-how-to-avoid-it"
+        },
+        {
+          "rank": 3,
+          "title": "핫스왑 방식의 키보드가 채터링 날 때 해볼만한 방법들",
+          "url": "https://arca.live/b/keyma/119173314"
+        },
+        {
+          "rank": 4,
+          "title": "채터링에 대해 오해하는 사람이 많은 거 같아서 - 기계식키보드 ...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=791142"
+        },
+        {
+          "rank": 5,
+          "title": "기계식 키보드에서 키 입력이 두 번씩 되는 이유는 무엇 ...",
+          "url": "https://www.darkflash.com/ko-KR/article/mechanical-keyboard-double-typing-key-chatter-fix"
+        },
+        {
+          "rank": 6,
+          "title": "기계식 키보드 채터링 현상 > 키보드/마우스 | 쿨엔조이",
+          "url": "https://coolenjoy.net/bbs/34/1839633"
+        },
+        {
+          "rank": 7,
+          "title": "채터링 테스트 - 키보드 중복입력 확인",
+          "url": "https://keyboardtest.io/ko/keyboard-chatter/"
+        },
+        {
+          "rank": 8,
+          "title": "채터링은 모든 기계식 키보드에서 나는 문제인가요?",
+          "url": "https://quasarzone.com/bbs/qf_input/views/388636"
+        }
+      ]
+    },
+    {
+      "arm": "keyboard",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "키보드 중복입력 수리 후기",
+      "elapsed_ms": 1440,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 163,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "로지텍 MX Keys S 키보드 키빠짐 및 파손 수리",
+          "url": "https://blog.naver.com/bhj7786/224447961917"
+        },
+        {
+          "title": "삼성 기계식키보드수리 ㅡ 키한개만 눌러도 여러개가 동시입력되요.",
+          "url": "https://blog.naver.com/tlawofus820/224416236903"
+        },
+        {
+          "title": "[키크론 키보드 오류] 진짜 열받아서 적는 후기, 키크론 믿고 걸러야하는 이유(키크론 K10 PRO A/S)",
+          "url": "https://blog.naver.com/muzihyun/224212295795"
+        },
+        {
+          "title": "키크론 1년만에 또 채터링",
+          "url": "https://blog.naver.com/imyme0217/224471482425"
+        },
+        {
+          "title": "키크론 키보드 키 하나만 안 눌릴 때? 두 번 입력되는 증상 해결 방법 7가지",
+          "url": "https://blog.naver.com/hoya1297/224464319520"
+        },
+        {
+          "title": "로지텍 G915 TKL 기계식 키보드 특정 키 먹통 스위치 교체 정밀 수리 후기",
+          "url": "https://blog.naver.com/bae_cine/224431321531"
+        },
+        {
+          "title": "\"사무실 저소음 키보드 추천 맞을까?\" 23만 원대 레이저 블랙위도우 V4 실구매자 타건감 후기",
+          "url": "https://blog.naver.com/itemcurator/224500905816"
+        },
+        {
+          "title": "키크론 키보드 쓰다가 또 열받아서 글 쓰러 옴",
+          "url": "https://blog.naver.com/ooooo958/224323853430"
+        },
+        {
+          "title": "Razer Huntsman v3 pro ,레이저 헌츠맨v3프로 (RZ03-0497) 기계식키보드 N키 한번누르면 3번입력되는 고장",
+          "url": "https://blog.naver.com/jbskysej/224413473662"
+        },
+        {
+          "title": "일부 키가 눌리지 않는 노트북,키보드 교체로 당일 해결해 드린 사례",
+          "url": "https://blog.naver.com/bbodeng81/224418590985"
+        }
+      ]
+    },
+    {
+      "arm": "keyboard",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "기계식 키보드 채터링",
+      "elapsed_ms": 851,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 150,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "키보드 채터링 해결 방법 찾아보다가 알게 된 것",
+          "url": "https://cafe.naver.com/jejutripnote/85"
+        },
+        {
+          "title": "키보드 잘아시는분들 있나요?",
+          "url": "https://cafe.naver.com/appleiphone/9117097"
+        },
+        {
+          "title": "키보드 키 두번 눌리는거 채터링 못고치나요?",
+          "url": "https://cafe.naver.com/dowajo/1616944"
+        },
+        {
+          "title": "13",
+          "url": "https://cafe.naver.com/tpholictalk/103323"
+        },
+        {
+          "title": "10",
+          "url": "https://cafe.naver.com/eyejoker7/179411"
+        },
+        {
+          "title": "스웨그키 정발 EVO80 오트축 잉크 풀박스 (거의새것)",
+          "url": "https://cafe.naver.com/joonggonara/1138708754"
+        },
+        {
+          "title": "채터링 관련 문의",
+          "url": "https://cafe.naver.com/iamliveair/13699"
+        },
+        {
+          "title": "게이밍 장비 빨간약 시리즈 1편-키보드",
+          "url": "https://cafe.naver.com/gameyonge/11117"
+        },
+        {
+          "title": "razer 블랙위도우v4 75% 화이트",
+          "url": "https://cafe.naver.com/joonggonara/1138538797"
+        },
+        {
+          "title": "다얼유 A87 PRO 8K 채터링 이유를 알겠네요..",
+          "url": "https://cafe.naver.com/embestc/918567"
+        }
+      ]
+    },
+    {
+      "arm": "boots",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "등산화 밑창 떨어짐",
+      "elapsed_ms": 2614,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "[신통방통] 李, '떨어진 등산화' 연출 논란 반박···靑, 라벨 사진까지 ...",
+          "url": "https://www.youtube.com/watch?v=bLYKG7VtsTQ"
+        },
+        {
+          "rank": 2,
+          "title": "李대통령, 밑창 떨어진 등산화에 \"연출이란 거짓말 왜 퍼뜨리나\" ...",
+          "url": "https://www.yna.co.kr/view/AKR20261201095952001"
+        },
+        {
+          "rank": 3,
+          "title": "밑창 떨어진 李 등산화, YS는 낡은 러닝화…'신발의 정치학'",
+          "url": "https://www.koreadaily.com/article/20261204150050182"
+        },
+        {
+          "rank": 4,
+          "title": "등산화 밑창이 떨이짐 - 가수분해(加水分解)",
+          "url": "https://m.blog.naver.com/leisure8848/222081109667"
+        },
+        {
+          "rank": 5,
+          "title": "이재명 대통령이 기자단과의 산행 도중 등산화 밑창이 떨어진 ...",
+          "url": "https://www.instagram.com/p/DgbZAAnGrpK/"
+        },
+        {
+          "rank": 6,
+          "title": "밑창이 떨어진 등산화/운동화/트레이닝화 수리하기",
+          "url": "https://ko.ifixit.com/Guide/%EB%B0%91%EC%B0%BD%EC%9D%B4+%EB%96%A8%EC%96%B4%EC%A7%84+%EB%93%B1%EC%82%B0%ED%99%94-%EC%9A%B4%EB%8F%99%ED%99%94-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D%ED%99%94+%EC%88%98%EB%A6%AC%ED%95%98%EA%B8%B0/189822"
+        },
+        {
+          "rank": 7,
+          "title": "등산화 밑창이 떨어지기 시작했는데, 어떻게 해야 할까요?",
+          "url": "https://www.reddit.com/r/Mountaineering/comments/1sdbane/sole_of_my_boots_is_starting_to_come_off_what_to/?tl=ko"
+        },
+        {
+          "rank": 8,
+          "title": "(속보) \"밑창 떨어진 등산화 연출?\"...대통령 분노 \"그 기자 왜 ...",
+          "url": "https://www.youtube.com/watch?v=HEEClNuWn88"
+        }
+      ]
+    },
+    {
+      "arm": "boots",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "등산화 밑창 수선 후기",
+      "elapsed_ms": 1359,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 177,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "갑피는 멀쩡한데 바닥만 닳은 등산화, 새로 사야 할까 밑창만 바꿔야 할까?",
+          "url": "https://blog.naver.com/mendii2021/224443766192"
+        },
+        {
+          "title": "코오롱 등산화 2744 창갈이 후기 , 등산화 2744 창갈이 비용, 수선 후기",
+          "url": "https://blog.naver.com/whyjin/224126547775"
+        },
+        {
+          "title": "노다 001 트레킹화 밑창 이상 AS 후기, 수선 비용과 기간",
+          "url": "https://blog.naver.com/yeyereeze/224500344300"
+        },
+        {
+          "title": "슈메딕 - 국내 유일 등산화 수선점에서 등산화 밑창 갈다",
+          "url": "https://blog.naver.com/eunicemin/224467715061"
+        },
+        {
+          "title": "등산화 밑창 수선 견적, 택배비까지 더해도 새 신발보다 덜 들까요?",
+          "url": "https://blog.naver.com/dad_nomad/224501488821"
+        },
+        {
+          "title": "다이소 신발 본드(접착제) 등산화 골프화 아웃솔 수선 방법",
+          "url": "https://blog.naver.com/jeep32/224500966475"
+        },
+        {
+          "title": "트렉스타 등산화 밑창 교체 서비스(유료) 이용 후기",
+          "url": "https://blog.naver.com/dakku70/223696361099"
+        },
+        {
+          "title": "Zamberlan 잠발란 등산화 밑창갈이 | 성수동 슈바치 수선(5일 소요)",
+          "url": "https://blog.naver.com/jamiejoo_daily/224336432377"
+        },
+        {
+          "title": "대전 등산화 창갈이, 이 정도로 망가져도 수선이 될까?",
+          "url": "https://blog.naver.com/thddlfrnjs11/224478932917"
+        },
+        {
+          "title": "[등산화 수선] 마인들 등산화 창갈이 | 비브람 스나이퍼 밑창 교체 · 가수분해 수선",
+          "url": "https://blog.naver.com/shoebachi/224456765459"
+        }
+      ]
+    },
+    {
+      "arm": "boots",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "등산화 밑창 떨어짐",
+      "elapsed_ms": 1122,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 260,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "산행중 등산화 밑창이 툭??",
+          "url": "https://cafe.naver.com/jaegebal/6550950"
+        },
+        {
+          "title": "이재명 20년 된 등산화 밑창 ‘뚝’…골프 질문엔 “난 백돌이”",
+          "url": "https://cafe.naver.com/songdolovemom/10531"
+        },
+        {
+          "title": "대통령의 밑창 떨어진 등산화",
+          "url": "https://cafe.naver.com/sbckorea/76796"
+        },
+        {
+          "title": "혹시 등산화 어떤제품일까요?",
+          "url": "https://cafe.naver.com/windstopper/387561"
+        },
+        {
+          "title": "3",
+          "url": "https://cafe.naver.com/hikingf/49929"
+        },
+        {
+          "title": "오래된 등산화신고 산에갔는데 신발밑창이 말을하기시작..",
+          "url": "https://cafe.naver.com/dodamdadam1004/2811806"
+        },
+        {
+          "title": "2",
+          "url": "https://cafe.naver.com/hikingf/49386"
+        },
+        {
+          "title": "이재명의 밑창 떨어진 등산화,,,ㅋㅋㅋ",
+          "url": "https://cafe.naver.com/zzangtong/85659"
+        },
+        {
+          "title": "[경향신문]밑창 떨어진 이 대통령 20년 애착 등산화 ‘거짓말’ 논란에 ‘라벨 인증’까지....",
+          "url": "https://cafe.naver.com/jaegebal/6550704"
+        },
+        {
+          "title": "6",
+          "url": "https://cafe.naver.com/windstopper/385336"
+        }
+      ]
+    },
+    {
+      "arm": "washer",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "세탁기 탈수 소음",
+      "elapsed_ms": 2503,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "드럼 세탁기 탈수 중에 진동 소음이 발생해요",
+          "url": "https://www.samsungsvc.co.kr/solution/40225"
+        },
+        {
+          "rank": 2,
+          "title": "드럼세탁기 탈수 소음 원인 해결 & 오래쓰는 꿀팁 공유",
+          "url": "https://m.blog.naver.com/skluzy/221887331622"
+        },
+        {
+          "rank": 3,
+          "title": "전자동 세탁기 탈수 동작시 소음이 발생해요",
+          "url": "https://www.samsungsvc.co.kr/solution/28555"
+        },
+        {
+          "rank": 4,
+          "title": "드럼 세탁기 사용 중 발생할 수 있는 소음 증상입니다",
+          "url": "https://www.samsungsvc.co.kr/solution/3576269"
+        },
+        {
+          "rank": 5,
+          "title": "세탁후탈수시 세탁기소리가 굉음이 날정도로 큰데 원인이 멀 ...",
+          "url": "https://www.a-ha.io/questions/47c994ef065f769bb32eb86f05e92139"
+        },
+        {
+          "rank": 6,
+          "title": "[LG 통돌이 세탁기 소음] 탈수 시 소리가 나요 | 스스로 해결",
+          "url": "https://www.lge.co.kr/support/solutions-20150465968160?category=CT50019274&subCategory=CT50019324&mktModelCd=T1403T1&sort=update&page=0&cstFlag=Y&productCode=GEDRW&seq=42"
+        },
+        {
+          "rank": 7,
+          "title": "[FAQ 07] HAIER 일반 세탁기 - 탈수 시 소음",
+          "url": "https://www.youtube.com/watch?v=_yHgjWskHb4"
+        },
+        {
+          "rank": 8,
+          "title": "세탁기 탈수 소음 줄이는 방법",
+          "url": "https://m.blog.naver.com/mepure-/224195930482"
+        }
+      ]
+    },
+    {
+      "arm": "washer",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "세탁기 탈수 소음 수리 후기",
+      "elapsed_ms": 1434,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 188,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "세탁기 탈수 소음 전투기 같을 때, 삼성 그랑데 베어링 교체 AS 후기",
+          "url": "https://blog.naver.com/arch1023/224484820480"
+        },
+        {
+          "title": "서울 성동구 삼성 그랑데 세탁기 베어링 교체｜WF23T8500KV 탈수 소음 수리 후기",
+          "url": "https://blog.naver.com/smile_0023/224473651821"
+        },
+        {
+          "title": "[가전] 삼성 드럼세탁기 탈수 소리(소음) 수리 후기",
+          "url": "https://blog.naver.com/gomdolyne/224240909388"
+        },
+        {
+          "title": "삼성 드럼세탁기 소음 원인 베어링 교체한 AS 후기(feat. AS신청방법, 교체비용)",
+          "url": "https://blog.naver.com/ehgus7437/224484699402"
+        },
+        {
+          "title": "삼성세탁기 탈수 안됨 해결방법:저속 원인과 댐퍼 수리 비용",
+          "url": "https://blog.naver.com/hitpoint123/224458279757"
+        },
+        {
+          "title": "평택 칠원동 삼성 그랑데 세탁기 베어링 수리｜WF21T6000KP 탈수 소음 해결 후기",
+          "url": "https://blog.naver.com/smile_0023/224449597232"
+        },
+        {
+          "title": "세탁기가 움직인다...??- 삼성 세탁기 소음, 진동 AS 후기(예약 방법, 비용, 소요 시간)",
+          "url": "https://blog.naver.com/pym3220/224503642695"
+        },
+        {
+          "title": "삼성 세탁기 탈수 소음, 베어링 교체 A/S 후기",
+          "url": "https://blog.naver.com/damdam-e-/224411578842"
+        },
+        {
+          "title": "클린전자서비스(인천 검단) 삼성 통돌이 세탁기 탈수불량 수리! 쿵쿵거리는 소음과 무한헹굼, 댐퍼 4개 당일 교환으로 완벽 해결",
+          "url": "https://blog.naver.com/clean921/224490428893"
+        },
+        {
+          "title": "세탁기 탈수할 때 쿵쿵거리는 이유｜수리기사 부르기 전에 확인할 7가지",
+          "url": "https://blog.naver.com/auto_maker/224405064706"
+        }
+      ]
+    },
+    {
+      "arm": "washer",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "세탁기 탈수 소음",
+      "elapsed_ms": 931,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 197,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "드럼 세탁기 탈수소리 정상 같나요?",
+          "url": "https://cafe.naver.com/bluegray28rsc/975181"
+        },
+        {
+          "title": "세탁기 탈수 시 소음",
+          "url": "https://cafe.naver.com/sogam0515/2006872"
+        },
+        {
+          "title": "세탁기 탈수시 소음이 심해요",
+          "url": "https://cafe.naver.com/sagongka/110853"
+        },
+        {
+          "title": "세탁기 벽 부딪히는 소리가나는데",
+          "url": "https://cafe.naver.com/yangmom/747582"
+        },
+        {
+          "title": "드럼세탁기 탈수소음",
+          "url": "https://cafe.naver.com/moms1004/1852816"
+        },
+        {
+          "title": "새탁기소리 정상인가요??",
+          "url": "https://cafe.naver.com/dieselmania/47661331"
+        },
+        {
+          "title": "세탁기 탈수가 안돼요",
+          "url": "https://cafe.naver.com/no1sejong/4236701"
+        },
+        {
+          "title": "통돌이 세탁기 탈수후 물소리",
+          "url": "https://cafe.naver.com/imsanbu/79424012"
+        },
+        {
+          "title": "삼성 세탁기 소음 ㅜㅜ",
+          "url": "https://cafe.naver.com/remonterrace/34818718"
+        },
+        {
+          "title": "삼성 세탁기 탈수 6분에서 시간 안줄어듦 현상 있으셨던분??",
+          "url": "https://cafe.naver.com/skybluezw4rh/14931548"
+        }
+      ]
+    }
+  ]
+}

@@ -51,3 +51,5 @@ $comments | Select-Object html_url, created_at, body | ConvertTo-Json -Depth 4
 - 쇼핑몰·앱스토어는 제품 옵션·국가·버전·작성일·업데이트 후 수정·판매자 답변을 대조한다. 낮은 평점과 최신순에서도 같은 조건을 찾는다. 표본의 빈도를 전체 발생률로 환산하지 않는다.
 
 네이버 블로그 PC 주소를 읽은 결과가 `method=article-frame`이면 반환된 프레임 이름으로 실제 문서를 열어 본문을 다시 확인한다. 공개 후기 224473176939에서 바깥 HTML은 2,808자이고 본문 추출은 0자였다. 같은 글의 모바일 HTML에서는 본문 2,015자가 추출됐다. 프레임이나 모바일 페이지가 로그인 화면을 반환하면 해당 경로는 미열람으로 남긴다.
+
+카페 글의 PC 외곽 문서에서 메뉴만 보이면 실제 글 프레임의 로딩을 기다린다. 같은 출처에서 접근 가능한 `document.querySelector("#cafe_main")?.contentDocument` 안의 `.se-main-container` 또는 `.ContentRenderer`를 확인한다. 로그인 안내나 메뉴, 바깥 페이지 제목만 보일 때는 글 본문을 읽은 것으로 집계하지 않는다.

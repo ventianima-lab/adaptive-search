@@ -1,0 +1,355 @@
+{
+  "captured_at": "2026-12-05T15:13:09.324Z",
+  "capture_method": "ego-browser live Google/Naver result pages; verified visible query and scope; capped title links; tracking parameters removed",
+  "results": [
+    {
+      "arm": "luggage",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "캐리어 바퀴 부서짐",
+      "elapsed_ms": 3683,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 8,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "캐리어 바퀴 셀프 교체 수리 후기 2가지 방법!(엘르, 아메리칸 ...",
+          "url": "https://blog.naver.com/sjsjsj324/223096591948"
+        },
+        {
+          "rank": 2,
+          "title": "캐리어바퀴닷컴: 캐리어바퀴 교체 수리 부품 전문몰",
+          "url": "https://xn--oy2b27bg3nf9id5b.com/"
+        },
+        {
+          "rank": 3,
+          "title": "캐리어바퀴천국: 캐리어바퀴 교체 수리 부품 전문몰",
+          "url": "https://xn--3e0b65u2ybu0pvuiv3cdyd.com/"
+        },
+        {
+          "rank": 4,
+          "title": "공항 캐리어 파손, 바퀴가 박살 났다면? 항공사 파손 보상 청구 ...",
+          "url": "https://m.blog.naver.com/sweethome1006/224331898187"
+        },
+        {
+          "rank": 5,
+          "title": "캐리어 바퀴가 고장났는데, 근처 가게들은 고쳐주질 않네. ...",
+          "url": "https://www.reddit.com/r/DIY/comments/1cdhf5g/broke_my_suitcase_wheel_local_shops_refuse_to_fix/?tl=ko"
+        },
+        {
+          "rank": 6,
+          "title": "캐리어 바퀴 파손 수리 문의 문의하기",
+          "url": "https://ipraves.co.kr/article/%EB%AC%B8%EC%9D%98%ED%95%98%EA%B8%B0/6/848/"
+        },
+        {
+          "rank": 7,
+          "title": "여행의 후유증 - 여행가방(캐리어) 바퀴 수리하기",
+          "url": "https://cusee.net/2463259"
+        },
+        {
+          "rank": 8,
+          "title": "캐리어 파손 보상받는 법! 예방 방법부터 보상 정책까지 - 트립닷컴",
+          "url": "https://kr.trip.com/guide/info/%EC%BA%90%EB%A6%AC%EC%96%B4+%ED%8C%8C%EC%86%90+%EB%B3%B4%EC%83%81.html"
+        }
+      ]
+    },
+    {
+      "arm": "luggage",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "캐리어 바퀴 파손 교체 후기",
+      "elapsed_ms": 1658,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 187,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "캐리어 바퀴 교체 수리 방법 파손 시 셀프 수선 비용 후기 추천",
+          "url": "https://blog.naver.com/sobaebae/224504642128"
+        },
+        {
+          "title": "캐리어 바퀴 교체 수리 방법 | 쉬우니 새 캐리어 사지마세요",
+          "url": "https://blog.naver.com/ha_longgg/224495029031"
+        },
+        {
+          "title": "캐리어 바퀴 수리 셀프 교체 8년차 여행자 솔직후기",
+          "url": "https://blog.naver.com/vocre79323/224503848105"
+        },
+        {
+          "title": "단종 캐리어 바퀴 셀프 수리 후기, 히노모토 정품 바퀴 4개 5만 5천 원에 교체한 방법",
+          "url": "https://blog.naver.com/veronicat/224487558327"
+        },
+        {
+          "title": "바퀴 고무 다 벗겨진 캐리어 살리기 - 호환바퀴 찾는 법 부터 장착까지",
+          "url": "https://blog.naver.com/ing_jy/224499666251"
+        },
+        {
+          "title": "캐리어 바퀴 파손됐다고 여행용 캐리어 폐기하지 마세요! ｜네이버 구매 셀프 교체 수리 재활용 도전기(2)",
+          "url": "https://blog.naver.com/shin0384/224445923457"
+        },
+        {
+          "title": "캐리어 바퀴 셀프 교체 자가 수리 방법 팁 백점만접샵 후기 로우로우 트렁크",
+          "url": "https://blog.naver.com/pilyong5994/224477857975"
+        },
+        {
+          "title": "아메리칸투어리스터 바퀴 교체 10년 캐리어 더블휠로 부활",
+          "url": "https://blog.naver.com/showtime_2am/224489482269"
+        },
+        {
+          "title": "쌤소나이트 니아르 캐리어 바퀴수리 인천공항 수선쟁이들 우레탄 바퀴 휠 교체 후기",
+          "url": "https://blog.naver.com/repair_men/224487608359"
+        },
+        {
+          "title": "캐리어 바퀴 교체 후기 소음 없는 여행 가방 휠 부품",
+          "url": "https://blog.naver.com/wemawjrk784/224495270076"
+        }
+      ]
+    },
+    {
+      "arm": "luggage",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "캐리어 바퀴 부서짐",
+      "elapsed_ms": 1808,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 247,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "2",
+          "url": "https://cafe.naver.com/gumimom7/6762731"
+        },
+        {
+          "title": "캐리어 바퀴가 계속 부서져요 아.. 스트레스",
+          "url": "https://cafe.naver.com/in2theblue/173093"
+        },
+        {
+          "title": "캐리어 바퀴가 고장났는데 수리해보신분?",
+          "url": "https://cafe.naver.com/isajime/6042508"
+        },
+        {
+          "title": "4",
+          "url": "https://cafe.naver.com/gongganforum/288761"
+        },
+        {
+          "title": "2",
+          "url": "https://cafe.naver.com/happyibook/6373996"
+        },
+        {
+          "title": "2",
+          "url": "https://cafe.naver.com/okinawago/615337"
+        },
+        {
+          "title": "캐리어 바퀴 고장ㅠ",
+          "url": "https://cafe.naver.com/autoquick/97211"
+        },
+        {
+          "title": "여행전 캐리어 체크할 사항",
+          "url": "https://cafe.naver.com/jpnstory/4453115"
+        },
+        {
+          "title": "부서진 캐리어 여행자보험으로 보상받아보신분계세요?",
+          "url": "https://cafe.naver.com/cebuinwinter/78031"
+        },
+        {
+          "title": "캐리어 바퀴 망가지면~",
+          "url": "https://cafe.naver.com/wgang/461095"
+        }
+      ]
+    },
+    {
+      "arm": "zipper",
+      "query_index": 1,
+      "engine": "Google",
+      "query": "가방 지퍼 벌어짐",
+      "elapsed_ms": 3357,
+      "actual_scope": "web",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 7,
+      "result_status": "parsed",
+      "results": [
+        {
+          "rank": 1,
+          "title": "[지퍼수리] 겨울 점퍼 지퍼 벌어짐 초간단 수리방법(지퍼수선)",
+          "url": "https://m.blog.naver.com/marquiz/220887943957"
+        },
+        {
+          "rank": 2,
+          "title": "고장난 자출용 가방 지퍼 자가 수리 했습니다.",
+          "url": "https://www.clien.net/service/board/cm_bike/18341680"
+        },
+        {
+          "rank": 3,
+          "title": "자크 고치는 법. 두 갈래로 벌어질 때 또는 안내려갈 때 꿀팁",
+          "url": "https://m.blog.naver.com/changkyun07/222239241097"
+        },
+        {
+          "rank": 4,
+          "title": "고장난 지퍼 1분만에 자가수리하는 꿀팁!",
+          "url": "https://lastzone.com/1304"
+        },
+        {
+          "rank": 5,
+          "title": "벌어지는 지퍼 '이것'으로 누르세요! 단 3초만에 고치는 법",
+          "url": "https://v.daum.net/v/zOgDZEWA8q?f=p"
+        },
+        {
+          "rank": 6,
+          "title": "패딩 지퍼 갑자기 안 잠길 때…'이것'만 조이면 바로 해결 [알 ...",
+          "url": "https://www.donga.com/news/Culture/article/all/20251117/132782981/2"
+        },
+        {
+          "rank": 7,
+          "title": "단 3초! 벌어지는 지퍼 고치는 법 펜치 하나면 끝! - 퓨어비프",
+          "url": "https://www.pure-beef.kr/living/article/52711/"
+        }
+      ]
+    },
+    {
+      "arm": "zipper",
+      "query_index": 2,
+      "engine": "NaverBlog",
+      "query": "가방 지퍼 벌어짐 수선 후기",
+      "elapsed_ms": 1337,
+      "actual_scope": "blog",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 172,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "루이비통 지퍼 수선하면 티 날까요? 정품 장식 살린 후기 (feat. 포쉐트 토일렛)",
+          "url": "https://blog.naver.com/restory_bag/224492875495"
+        },
+        {
+          "title": "발렌시아가 가방 끈 수선｜벌어진 가죽 스트랩 복원 후기",
+          "url": "https://blog.naver.com/renue_/224495497390"
+        },
+        {
+          "title": "롱패딩 지퍼가 중간에서 벌어져요. 지퍼를 통째로 갈아야 할까요?",
+          "url": "https://blog.naver.com/jjanggu38/224493700057"
+        },
+        {
+          "title": "구찌 크로스백 지퍼 테이프가 찢어졌다면, 지퍼만 바꿔서 계속 멜 수 있을까?",
+          "url": "https://blog.naver.com/mendii2021/224486885150"
+        },
+        {
+          "title": "가방 지퍼 끼었을 때, 안감이 말려 들어갔는지 확인하는 법",
+          "url": "https://blog.naver.com/fbgksdyd88/224488967560"
+        },
+        {
+          "title": "루이비통 가방 지퍼가 벌어진다면? 진주 명품가방 수선",
+          "url": "https://blog.naver.com/pellerepair/224487587987"
+        },
+        {
+          "title": "마르지엘라 글램 슬램 카메라 백 파이핑 교체, 손상된 가방 테두리, 부분 보수보다 교체가 필요한 이유 수선 가산동 명품염색소 까르꼬메",
+          "url": "https://blog.naver.com/leatherclinic/224489533566"
+        },
+        {
+          "title": "[지퍼 고장 났을 때] 지퍼가 벌어지거나 안 올라갈 때 해결 방법｜옷·가방 지퍼 점검",
+          "url": "https://blog.naver.com/mwabom/224470962957"
+        },
+        {
+          "title": "가방 지퍼가 저절로 벌어질 때? 원인 5가지와 수리·교체 판단 기준",
+          "url": "https://blog.naver.com/ojae123/224448693560"
+        },
+        {
+          "title": "캐리어지퍼수선 맡기고 한 달 써보니 여행용 가방 솔직후기",
+          "url": "https://blog.naver.com/emblzoned17917/224503671723"
+        }
+      ]
+    },
+    {
+      "arm": "zipper",
+      "query_index": 3,
+      "engine": "NaverCafe",
+      "query": "가방 지퍼 벌어짐",
+      "elapsed_ms": 989,
+      "actual_scope": "cafe",
+      "navigation_timeout_after_commit": false,
+      "applied_search": {
+        "applied": true,
+        "queryMatches": true,
+        "scopeMatches": true,
+        "status": "verified"
+      },
+      "dom_candidate_count": 169,
+      "result_status": "parsed",
+      "results": [
+        {
+          "title": "책가방 지퍼 수선 어디가져가야 해요??",
+          "url": "https://cafe.naver.com/dongtanmom/6400422"
+        },
+        {
+          "title": "가방 지퍼 고장 어떡하나요",
+          "url": "https://cafe.naver.com/sml123/2977"
+        },
+        {
+          "title": "17",
+          "url": "https://cafe.naver.com/happydarong/47071"
+        },
+        {
+          "title": "안 쓰던 가방 지퍼를 천천히 가르쳐 주셨어요",
+          "url": "https://cafe.naver.com/com139dia2/9719"
+        },
+        {
+          "title": "왔어 장낚가방 지퍼 슬라이더 가 몇호 인가요",
+          "url": "https://cafe.naver.com/comeonfish1/21416"
+        },
+        {
+          "title": "가방지퍼 벌어짐 고쳐주는곳 있을까요?",
+          "url": "https://cafe.naver.com/glove/8504003"
+        },
+        {
+          "title": "3",
+          "url": "https://cafe.naver.com/brotherkim1/3619"
+        },
+        {
+          "title": "가방자크 한번벌어지면 계속벌어질까요?",
+          "url": "https://cafe.naver.com/cjsam/4855228"
+        },
+        {
+          "title": "8",
+          "url": "https://cafe.naver.com/mistermulti/61"
+        },
+        {
+          "title": "수영가방 지퍼가 날아갔는데.. 다이소템 있을까요??",
+          "url": "https://cafe.naver.com/swimmingholicclub/2961560"
+        }
+      ]
+    }
+  ]
+}
