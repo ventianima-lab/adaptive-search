@@ -49,3 +49,5 @@ Codex에서 질문의 필수 조건을 유지하면서 검색어를 바꾸고, �
 한국어 본문 후보 재정렬은 `python scripts/korean_rank.py candidates.json "검색어"`로 실행한다. 기본 문자 2~4그램 방식은 [KorQuAD 검증 기록](benchmarks/korean/README.md)의 개발 세트와 중복 제거 표본에서 단어 기준선보다 높은 점수를 기록했다. 상품·중고차 검색 링크는 `python scripts/commerce.py --category vehicle --query "그랜저 IG 3.0"`, 활성 매물의 관측 가격 범위는 `python scripts/commerce.py --range offers.json --identity model trim year`로 확인한다. 가격 범위는 입력 매물의 호가 기준이다.
 
 저장소 루트에서 Python 단위 테스트는 `python -m unittest discover -s tests`, Node 테스트는 `node --test`로 실행한다. 검색 기록과 사용자 API 키는 공개 저장소 밖에서 관리한다.
+
+새 주제 8개에서 방식마다 두 번 검색하고 원문 두 건을 열었을 때 실제 후기가 확인된 횟수는 Google 기본 9/16, 네이버 통합 기본 6/16, 스킬 9/16이었다. [주제별 결과와 검색 누락 원인](benchmarks/blind-portals/README.md)

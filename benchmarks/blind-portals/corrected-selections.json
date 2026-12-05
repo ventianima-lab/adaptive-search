@@ -1,0 +1,58 @@
+{
+  "pen": {
+    "google": [
+      "79b4fe865bcedb",
+      "f377190e49ba02"
+    ],
+    "naver": [
+      "78889d76e91592",
+      "4831ac95c457e1"
+    ],
+    "adaptive": [
+      "63158fe2b616db",
+      "41d3d5ad1e3fa8"
+    ]
+  },
+  "library": {
+    "google": [
+      "8a94737af56812",
+      "fe2725a0f1b1cc"
+    ],
+    "naver": [
+      "12a65340799630",
+      "9238ede668189c"
+    ],
+    "adaptive": [
+      "343263abc7331a",
+      "7921494e02e81b"
+    ]
+  },
+  "macaron": {
+    "google": [
+      "72aa5c6f7d7b80",
+      "4216d504c97614"
+    ],
+    "naver": [
+      "2c4b6787d040df",
+      "3898caf9868ed3"
+    ],
+    "adaptive": [
+      "72aa5c6f7d7b80",
+      "3898caf9868ed3"
+    ]
+  },
+  "hob": {
+    "google": [
+      "966c2831e7a82b",
+      "d2907265e61743"
+    ],
+    "naver": [
+      "60fe280d13fbc4",
+      "1610303e48658c"
+    ],
+    "adaptive": [
+      "82b394a7e54755",
+      "9251fa63c9c8b5"
+    ]
+  }
+}

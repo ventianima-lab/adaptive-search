@@ -1,0 +1,58 @@
+{
+  "baggage": {
+    "google": [
+      "16f065c4ff9593",
+      "3609e473b297ec"
+    ],
+    "naver": [
+      "f543c89bda2268",
+      "cf5d059bb635e2"
+    ],
+    "adaptive": [
+      "16f065c4ff9593",
+      "cf5d059bb635e2"
+    ]
+  },
+  "ticket": {
+    "google": [
+      "cb8eb6954ff4cb",
+      "ca3948c0d4caa9"
+    ],
+    "naver": [
+      "bda84f51e0eedb",
+      "f0fbe59c59068c"
+    ],
+    "adaptive": [
+      "cb8eb6954ff4cb",
+      "a3aca297f5474f"
+    ]
+  },
+  "film": {
+    "google": [
+      "2c4136979aadc4",
+      "4f30bcd82b9f50"
+    ],
+    "naver": [
+      "d50e626c09be2e",
+      "1017d54be2f0e3"
+    ],
+    "adaptive": [
+      "2c4136979aadc4",
+      "42452c2dbed8a0"
+    ]
+  },
+  "bike": {
+    "google": [
+      "f58fefe2481f96",
+      "867b13305bede8"
+    ],
+    "naver": [
+      "de2d8db08c44b7",
+      "f8aca98cb384bc"
+    ],
+    "adaptive": [
+      "a77fd01fe5268a",
+      "f58fefe2481f96"
+    ]
+  }
+}

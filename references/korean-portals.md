@@ -79,3 +79,7 @@ Observed in a normal browser session on 2026-12-05. This is a small functionalit
 | Daum Cafe request | `KT 올갈이` | Requested `w=cafe` normalized to `w=tot`; no Cafe-only claim. | The mixed page showed Cafe/Blog/Web sections. Scope was recorded as integrated. |
 
 The supplied DC post 2301754 (“kt 보험 궁금한애들 정리해줌”) remains a separately user-provided regression clue: its title omits Fold7/올갈이, its body is a Fold8 promotion, and its correct search classification is related lead / generation mismatch. It is not counted as discovered by this smoke run and is not Fold7 policy evidence. A one-query smoke result cannot establish recall or outperform Google.
+
+네이버 카페 목록에서는 같은 글로 연결되는 숫자 배지와 제목 링크가 연달아 나올 수 있다. 숫자 링크를 먼저 중복 제거하면 실제 제목이 사라진다. 숫자만 있는 링크는 제목 요소임을 확인한 경우에만 제목으로 쓰고, 같은 글의 실제 제목을 찾은 뒤 결과 수 상한을 적용한다.
+
+카페 글을 열 때는 `findNaverCafeReadHref(anchors, publicUrl)`에 검색 목록에서 실제 관찰한 링크들과 인용할 공개 주소를 넘긴다. 같은 글의 원래 링크를 찾으면 그 링크로 이동하고, 찾지 못하면 공개 주소의 본문 접근 여부를 확인한다. 검색 경유 매개변수는 열람 중에만 유지하고 기록·인용에는 공개 주소를 쓴다.

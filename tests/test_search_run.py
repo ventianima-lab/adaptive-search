@@ -78,3 +78,19 @@ class SearchRunTest(unittest.TestCase):
         result = analyze(dict(intent="firsthand", searches=[search], topic_terms=["지퍼"],
                               subject_terms=["가방", "백팩"]))
         self.assertEqual([2, 1], [item["path"]["rank"] for item in result["read_order"]])
+
+    def test_service_guide_and_a_firsthand_service_review(self):
+        rows = [dict(rank=1, url=MOBILE, title="도서관 대출 신청 안내"),
+                dict(rank=6, url="https://example.org/loan", title="도서관 대출 이용 후기")]
+        search = dict(provider="naver", query="도서관 대출", status="applied", results=rows)
+        ranked = analyze(dict(intent="firsthand", topic_terms=["대출"], subject_terms=["도서관"],
+                              searches=[search]))["read_order"]
+        self.assertEqual(["reported_event", "service_guidance"], [r["reason"] for r in ranked])
+
+    def test_generic_advice_does_not_outrank_a_first_person_account(self):
+        search = dict(provider="google", query="배송 지연", status="applied", results=[
+            dict(rank=1, url=MOBILE, title="배송 지연 보상받는 법"),
+            dict(rank=4, url="https://example.org/parcel", title="배송 지연 겪었어요, 보상받는 법")])
+        rows = analyze(dict(intent="firsthand", searches=[search], subject_terms=["배송"],
+                            topic_terms=["지연"]))["read_order"]
+        self.assertEqual(["personal_wording", "service_guidance"], [r["reason"] for r in rows])

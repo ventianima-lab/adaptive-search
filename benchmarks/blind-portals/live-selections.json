@@ -1,0 +1,30 @@
+{
+  "passport": {
+    "google": [
+      "7c1645a8131b6f",
+      "4e5697a3d9d1f5"
+    ],
+    "naver": [
+      "d48d902bb6d007",
+      "1bba6e1d74f4c1"
+    ],
+    "adaptive": [
+      "dc3e1c77073327",
+      "8509d067d19d2b"
+    ]
+  },
+  "rice": {
+    "google": [
+      "d38c5c38824a80",
+      "1d4d639faaa3ab"
+    ],
+    "naver": [
+      "bc08b7411a3f43",
+      "e6eb7dcf131ad9"
+    ],
+    "adaptive": [
+      "d38c5c38824a80",
+      "caef64b72dd53a"
+    ]
+  }
+}

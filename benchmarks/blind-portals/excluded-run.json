@@ -1,0 +1,5 @@
+{
+  "reason": "duplicate 후기 in second queries; excluded before sending any page to the judge",
+  "requests": 24,
+  "sha256": "1fdcf5142f8145d30d4dc772b3a7ebd90ad23e4e235efd056e3cd75f0395e7b2"
+}

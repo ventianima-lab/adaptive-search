@@ -1,0 +1,30 @@
+{
+  "glass": {
+    "google": [
+      "d741bdf5afb105",
+      "0d87ac29e46649"
+    ],
+    "naver": [
+      "72dbf7cbe6d678",
+      "4bae10b8844a8d"
+    ],
+    "adaptive": [
+      "d741bdf5afb105",
+      "ed9a53c7716f55"
+    ]
+  },
+  "pottery": {
+    "google": [
+      "7488479cbd10f6",
+      "4e95b54ac521f3"
+    ],
+    "naver": [
+      "172c0863bbc5e5",
+      "f8d24ad5f4e163"
+    ],
+    "adaptive": [
+      "e49676bb0ac23d",
+      "78193321fa3d89"
+    ]
+  }
+}

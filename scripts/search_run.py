@@ -53,7 +53,10 @@ PERSONAL = re.compile(
 EVENT_REVIEW = re.compile(r"(?:교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청|이용|수령|대여|대출|체험).{0,12}(?:후기|경험|기록)")
 
 
-SERVICE_GUIDE = re.compile(r"(?:신청|접수|이용|서비스)\s*안내|필요한 경우|주의사항|자주 묻는 질문")
+SERVICE_GUIDE = re.compile(
+    r"(?:신청|접수|이용|서비스)\s*안내|필요한 경우|주의사항|자주 묻는 질문|"
+    r"(?:받는|하는|고르는)\s*법\b|해야 할 일|(?:수리|교체|신청|예약)\s*방법|"
+    r"(?:성공|예약|예매)\s*꿀팁|전\s*확인할\s*\d+가지")
 
 
 def firsthand_priority(path, topic_terms, subject_terms):

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "a2bab97a7a1973",
+    "case": "baggage",
+    "arm": "adaptive",
+    "url": "https://m.blog.naver.com/juehye/223676885946",
+    "verdict": "direct",
+    "note": "짐을 공항에서 받아 다시 부쳤다는 본문을 확인했다."
+  },
+  {
+    "id": "9cc72a88bfcceb",
+    "case": "ticket",
+    "arm": "adaptive",
+    "url": "https://hiphople.com/fboard/31353488",
+    "verdict": "direct",
+    "note": "취소표를 얻는 방법을 설명하며 자신도 그렇게 킹누 공연에 갔다고 밝혔다."
+  },
+  {
+    "id": "3631652bbf2362",
+    "case": "bike",
+    "arm": "adaptive",
+    "url": "https://cafe.naver.com/highski/478398",
+    "verdict": "unread",
+    "note": "카페 공개 주소에서 본문을 얻지 못했다."
+  },
+  {
+    "id": "9e38af51f7101b",
+    "case": "rice",
+    "arm": "adaptive",
+    "url": "https://m.blog.naver.com/qorudwls77/224369257128",
+    "verdict": "other",
+    "note": "작성자는 점검 순서와 교체 기준을 안내했다. 자신의 패킹 교체 경과는 확인되지 않았다."
+  }
+]
