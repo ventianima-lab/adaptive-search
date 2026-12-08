@@ -1,0 +1,114 @@
+{
+  "train": {
+    "google": [
+      "42361239493417",
+      "16f4e0d603fee3"
+    ],
+    "naver": [
+      "8da66237006e81",
+      "547535d71b7f56"
+    ],
+    "adaptive": [
+      "74bd82a58bd9b2",
+      "e3c37369d7b6ad"
+    ]
+  },
+  "knit": {
+    "google": [
+      "0cf87c40f6d953",
+      "17b5d1de7c155a"
+    ],
+    "naver": [
+      "26e261400dcf00",
+      "bf39070eb28f30"
+    ],
+    "adaptive": [
+      "60474f2f015a0b",
+      "3e822a60e6636d"
+    ]
+  },
+  "run": {
+    "google": [
+      "882bbdec271600",
+      "aa801f9e542d9d"
+    ],
+    "naver": [
+      "4b2d748c062733",
+      "bee2a64214aaa9"
+    ],
+    "adaptive": [
+      "6b13aac6b1570d",
+      "32e9b95708ed77"
+    ]
+  },
+  "orchid": {
+    "google": [
+      "5105b800bdfef6",
+      "d698371c72c312"
+    ],
+    "naver": [
+      "39e9f2473431a0",
+      "57fc9ee52ffcd1"
+    ],
+    "adaptive": [
+      "bc70fd401ae802",
+      "70fcd4186166b9"
+    ]
+  },
+  "book": {
+    "google": [
+      "326be62de9ee3d",
+      "e788c4ec5b0126"
+    ],
+    "naver": [
+      "2f78e6ca8a5a17",
+      "b80b43b46662ff"
+    ],
+    "adaptive": [
+      "46658e23dd665c",
+      "2ca3c2933bd488"
+    ]
+  },
+  "keyboard": {
+    "google": [
+      "ae2deb137599c8",
+      "18eaa4897fcd9d"
+    ],
+    "naver": [
+      "f496abd2bd5647",
+      "7a18e858a917b6"
+    ],
+    "adaptive": [
+      "36c94bb7be97c3",
+      "97631df7925c8d"
+    ]
+  },
+  "camp": {
+    "google": [
+      "d40f377c108ce6",
+      "470a5eddfe0318"
+    ],
+    "naver": [
+      "dd16ff958283ac",
+      "deae8342729cb3"
+    ],
+    "adaptive": [
+      "cc4e1d46fa5b2f",
+      "af930b7bf66eb1"
+    ]
+  },
+  "dye": {
+    "google": [
+      "e06b7e71e94b57",
+      "91d34d382450a5"
+    ],
+    "naver": [
+      "df4adf51744843",
+      "462a7ce907c740"
+    ],
+    "adaptive": [
+      "efea4ea380ecea",
+      "187e6c2503d155"
+    ]
+  }
+}

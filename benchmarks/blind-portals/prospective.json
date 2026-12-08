@@ -1,0 +1,2744 @@
+[
+  {
+    "case": "train",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "KTX 분실물 찾기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "유실물 찾기",
+        "url": "https://www.korail.com/ticket/guest/lost/recover"
+      },
+      {
+        "rank": 2,
+        "title": "유실물신고안내",
+        "url": "https://www.korail.com/ticket/guest/lost/register"
+      },
+      {
+        "rank": 3,
+        "title": "[KTX 기차 코레일 분실물 찾기 꿀팁]분실신고 방법 및 서울역 ...",
+        "url": "https://m.blog.naver.com/hey_dumbo/223280853839"
+      },
+      {
+        "rank": 4,
+        "title": "KTX 분실물 찾기 방법 총정리! 유실물 찾기",
+        "url": "https://brunch.co.kr/@1b430e7417c44ed/12"
+      },
+      {
+        "rank": 5,
+        "title": "경찰청 유실물 종합관리시스템 LOST112",
+        "url": "https://lost112.go.kr/"
+      },
+      {
+        "rank": 6,
+        "title": "열차에 두고 내린 물건의 행방은? 유실물 규정 및 프로세스 안내",
+        "url": "https://www.youtube.com/watch?v=Y2CE5MVEmE4"
+      },
+      {
+        "rank": 7,
+        "title": "유실물신고안내 < 유실물안내 < 고객안내 < 승차권 예약/발매 - SR",
+        "url": "https://etk.srail.kr/cms/archive.do?pageId=TK0404010000"
+      },
+      {
+        "rank": 8,
+        "title": "KTX에서 물건 잃어 버렸을 때 분실물 찾은 경험 (청량리역 ...",
+        "url": "https://qbqbqb.tistory.com/300"
+      },
+      {
+        "rank": 9,
+        "title": "KTX/코레일 유실물: 연락처와 절차 - Lost & Found Korea",
+        "url": "https://lostandfoundkorea.com/ko/guides/trains/korail"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "train",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "KTX 분실물 찾기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기차 분실물 신고, 에어팟 분실 접수 후기(무궁화/새마을/KTX ...",
+        "url": "https://blog.naver.com/yerinnnn/222962973728"
+      },
+      {
+        "rank": 2,
+        "title": "KTX에서 물건 잃어 버렸을 때 분실물 찾은 경험 (청량리역 ...",
+        "url": "https://qbqbqb.tistory.com/300"
+      },
+      {
+        "rank": 3,
+        "title": "부산역 분실물센터 위치 전화번호 영업시간 직접 다녀온 후기",
+        "url": "https://m.blog.naver.com/immoanaa/224022655155"
+      },
+      {
+        "rank": 4,
+        "title": "KTX 유실물_아끼던 목도리 찾은 후기 - 먹고 사는 모든 것 리뷰",
+        "url": "https://heerasony.tistory.com/entry/KTX-%EC%9C%A0%EC%8B%A4%EB%AC%BC"
+      },
+      {
+        "rank": 5,
+        "title": "KTX 분실물 찾기 후기 / 쏘안할와",
+        "url": "https://blog.naver.com/sweetavenue/223341174722?viewType=pc"
+      },
+      {
+        "rank": 6,
+        "title": "KTX 분실물 찾기 방법 총정리! 유실물 찾기",
+        "url": "https://brunch.co.kr/@1b430e7417c44ed/12"
+      },
+      {
+        "rank": 7,
+        "title": "KTX 유실물센터 분실물 찾기: 직접 이어폰 찾아본 생생한 후기와 ...",
+        "url": "https://editor7406.tistory.com/entry/KTX-%EC%9C%A0%EC%8B%A4%EB%AC%BC%EC%84%BC%ED%84%B0-%EB%B6%84%EC%8B%A4%EB%AC%BC-%EC%B0%BE%EA%B8%B0-%EC%A7%81%EC%A0%91-%EC%9D%B4%EC%96%B4%ED%8F%B0-%EC%B0%BE%EC%95%84%EB%B3%B8-%EC%83%9D%EC%83%9D%ED%95%9C-%ED%9B%84%EA%B8%B0%EC%99%80-%EA%BF%80%ED%8C%81"
+      },
+      {
+        "rank": 8,
+        "title": "KTX 분실물.. - 보배드림 자유게시판",
+        "url": "https://m.bobaedream.co.kr/board/bbs_view/freeb/3449751/2/1"
+      },
+      {
+        "rank": 9,
+        "title": "[KTX 기차 코레일 분실물 찾기 꿀팁]분실신고 방법 및 서울역 ...",
+        "url": "https://m.blog.naver.com/hey_dumbo/223280853839"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "train",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "KTX 분실물 찾기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "유실물신고안내 - 코레일",
+        "url": "https://www.korail.com/ticket/guest/lost/register"
+      },
+      {
+        "rank": 2,
+        "title": "유실물 찾기 - 코레일",
+        "url": "https://www.korail.com/ticket/guest/lost/recover"
+      },
+      {
+        "rank": 3,
+        "title": "KTX에 물건 두고 내렸다면? 코레일과 LOST112 분실물 확인 순서",
+        "url": "https://blog.naver.com/jongjun3993/224505303647"
+      },
+      {
+        "rank": 4,
+        "title": "맥북을 찾아서 - KTX 분실물 찾는 방법",
+        "url": "https://blog.naver.com/jaepyeon-/224506497421"
+      },
+      {
+        "rank": 5,
+        "title": "\"KTX에 짐 두고 내렸다면?\" 열차번호 확인부터 1분 만에 분실물 찾는 법",
+        "url": "https://blog.naver.com/kycline1211/224503027617"
+      },
+      {
+        "rank": 6,
+        "title": "코레일 KTX에서 물건 잃어버렸을때",
+        "url": "https://cafe.naver.com/cuttalk/5838"
+      },
+      {
+        "rank": 7,
+        "title": "KTX SRT 분실물 찾기, 기차에 물건 두고 내렸다면 7일 안에 확인하세요",
+        "url": "https://blog.naver.com/todaysearchnote-/224489851863"
+      },
+      {
+        "rank": 8,
+        "title": "KTX에 짐을 두고 내렸다면? 기차 분실물 신고 전화번호와 습득물 찾는 법",
+        "url": "https://blog.naver.com/movasa3423/224486124254"
+      },
+      {
+        "rank": 9,
+        "title": "서울역 ktx에 짐 두고 내렸을 때 찾는 법 | 분실물 검색, 찾으러 가는 방법 | 유실물 보관소 방문 시 ....",
+        "url": "https://blog.naver.com/dak_da1k/224480876661"
+      },
+      {
+        "rank": 10,
+        "title": "코레일 열차 분실물 찾기, 내린 뒤 어디에 연락할까?",
+        "url": "https://blog.naver.com/sesangdotzip/224487862915"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "train",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "KTX 분실물 찾기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "KTX 분실물 찾는 법, 행신역에서 광주송정역까지 받은 후기",
+        "url": "https://blog.naver.com/wkdwogns2345/224469578050"
+      },
+      {
+        "rank": 2,
+        "title": "KTX 기차에 물건 놓고 내렸을때 주말 늦은 저녁 해결 방법 분실물 센터 전화번호",
+        "url": "https://blog.naver.com/ryujin2919/224471535598"
+      },
+      {
+        "rank": 3,
+        "title": "서울역 ktx에 짐 두고 내렸을 때 찾는 법 | 분실물 검색, 찾으러 가는 방법 | 유실물 보관소 방문 시 ....",
+        "url": "https://blog.naver.com/dak_da1k/224480876661"
+      },
+      {
+        "rank": 4,
+        "title": "기차에 물건 두고 내렸을 때｜코레일 분실물 신고 방법 새마을호 실제 후기",
+        "url": "https://blog.naver.com/ever1227/224375376026"
+      },
+      {
+        "rank": 5,
+        "title": "KTX 분실물 찾기, 열차 내린 뒤 확인할 4가지",
+        "url": "https://blog.naver.com/aireagle/224477102001"
+      },
+      {
+        "rank": 6,
+        "title": "KTX 분실물 찾는 법, 경찰민원24에 검색 안되는 분실물 되찾은 후기",
+        "url": "https://blog.naver.com/psy-wave/224406441610"
+      },
+      {
+        "rank": 7,
+        "title": "KTX 유실물 찾기 — 물건 두고 내렸을 때 찾는 순서",
+        "url": "https://train.bulldogwealth.co.kr/lost-item/"
+      },
+      {
+        "rank": 8,
+        "title": "KTX 기차에서 잃어버린 분실물 신고하는 법 / 당일에 찾고 용산역으로 바로 배송받은 후기",
+        "url": "https://blog.naver.com/blogbynana/224380321744"
+      },
+      {
+        "rank": 9,
+        "title": "KTX 분실물 찾기, 두고 내린 직후부터 수령까지",
+        "url": "https://blog.naver.com/hhyeo1229/224461027150"
+      },
+      {
+        "rank": 10,
+        "title": "KTX 분실물 1588-7788, 하차 직후엔 역무실이 먼저예요",
+        "url": "https://blog.naver.com/tmddks2837/224461014362"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "train",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "KTX 분실물 찾기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "유실물 찾기",
+        "url": "https://www.korail.com/ticket/guest/lost/recover"
+      },
+      {
+        "rank": 2,
+        "title": "유실물신고안내",
+        "url": "https://www.korail.com/ticket/guest/lost/register"
+      },
+      {
+        "rank": 3,
+        "title": "[KTX 기차 코레일 분실물 찾기 꿀팁]분실신고 방법 및 서울역 ...",
+        "url": "https://m.blog.naver.com/hey_dumbo/223280853839"
+      },
+      {
+        "rank": 4,
+        "title": "KTX 분실물 찾기 방법 총정리! 유실물 찾기",
+        "url": "https://brunch.co.kr/@1b430e7417c44ed/12"
+      },
+      {
+        "rank": 5,
+        "title": "경찰청 유실물 종합관리시스템 LOST112",
+        "url": "https://lost112.go.kr/"
+      },
+      {
+        "rank": 6,
+        "title": "열차에 두고 내린 물건의 행방은? 유실물 규정 및 프로세스 안내",
+        "url": "https://www.youtube.com/watch?v=Y2CE5MVEmE4"
+      },
+      {
+        "rank": 7,
+        "title": "유실물신고안내 < 유실물안내 < 고객안내 < 승차권 예약/발매 - SR",
+        "url": "https://etk.srail.kr/cms/archive.do?pageId=TK0404010000"
+      },
+      {
+        "rank": 8,
+        "title": "KTX에서 물건 잃어 버렸을 때 분실물 찾은 경험 (청량리역 ...",
+        "url": "https://qbqbqb.tistory.com/300"
+      },
+      {
+        "rank": 9,
+        "title": "KTX/코레일 유실물: 연락처와 절차 - Lost & Found Korea",
+        "url": "https://lostandfoundkorea.com/ko/guides/trains/korail"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "train",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "KTX 분실물 찾기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기차 분실물 신고, 에어팟 분실 접수 후기(무궁화/새마을/KTX ...",
+        "url": "https://blog.naver.com/yerinnnn/222962973728"
+      },
+      {
+        "rank": 2,
+        "title": "KTX에서 물건 잃어 버렸을 때 분실물 찾은 경험 (청량리역 ...",
+        "url": "https://qbqbqb.tistory.com/300"
+      },
+      {
+        "rank": 3,
+        "title": "부산역 분실물센터 위치 전화번호 영업시간 직접 다녀온 후기",
+        "url": "https://m.blog.naver.com/immoanaa/224022655155"
+      },
+      {
+        "rank": 4,
+        "title": "KTX 유실물_아끼던 목도리 찾은 후기 - 먹고 사는 모든 것 리뷰",
+        "url": "https://heerasony.tistory.com/entry/KTX-%EC%9C%A0%EC%8B%A4%EB%AC%BC"
+      },
+      {
+        "rank": 5,
+        "title": "KTX 분실물 찾기 후기 / 쏘안할와",
+        "url": "https://blog.naver.com/sweetavenue/223341174722?viewType=pc"
+      },
+      {
+        "rank": 6,
+        "title": "KTX 분실물 찾기 방법 총정리! 유실물 찾기",
+        "url": "https://brunch.co.kr/@1b430e7417c44ed/12"
+      },
+      {
+        "rank": 7,
+        "title": "KTX 유실물센터 분실물 찾기: 직접 이어폰 찾아본 생생한 후기와 ...",
+        "url": "https://editor7406.tistory.com/entry/KTX-%EC%9C%A0%EC%8B%A4%EB%AC%BC%EC%84%BC%ED%84%B0-%EB%B6%84%EC%8B%A4%EB%AC%BC-%EC%B0%BE%EA%B8%B0-%EC%A7%81%EC%A0%91-%EC%9D%B4%EC%96%B4%ED%8F%B0-%EC%B0%BE%EC%95%84%EB%B3%B8-%EC%83%9D%EC%83%9D%ED%95%9C-%ED%9B%84%EA%B8%B0%EC%99%80-%EA%BF%80%ED%8C%81"
+      },
+      {
+        "rank": 8,
+        "title": "KTX 분실물.. - 보배드림 자유게시판",
+        "url": "https://m.bobaedream.co.kr/board/bbs_view/freeb/3449751/2/1"
+      },
+      {
+        "rank": 9,
+        "title": "[KTX 기차 코레일 분실물 찾기 꿀팁]분실신고 방법 및 서울역 ...",
+        "url": "https://m.blog.naver.com/hey_dumbo/223280853839"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "knit",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "손뜨개 니트 세탁 줄어듦",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "뜨개옷 니트 안전하게 손세탁하는 법 (feat. n년차 니터 꿀팁) / 뜨개옷 세탁/",
+        "url": "https://blog.naver.com/studio1319_/224458837392"
+      },
+      {
+        "rank": 2,
+        "title": "손뜨개 옷 세탁법｜처음 세탁하기 전 꼭 확인할 5가지",
+        "url": "https://blog.naver.com/hapmaum/224476171420"
+      },
+      {
+        "rank": 3,
+        "title": "뜨개옷·니트 세탁법, 찬물과 중성세제로 옷감 손상 막는 법",
+        "url": "https://gs25deocksu.com/2026/05/%EB%9C%A8%EA%B0%9C%EC%98%B7%C2%B7%EB%8B%88%ED%8A%B8-%EC%84%B8%ED%83%81%EB%B2%95-%EC%B0%AC%EB%AC%BC%EA%B3%BC-%EC%A4%91%EC%84%B1%EC%84%B8%EC%A0%9C%EB%A1%9C-%EC%98%B7%EA%B0%90-%EC%86%90%EC%83%81.html"
+      },
+      {
+        "rank": 4,
+        "title": "빗질·실잣기·공장·뜨개질... 음성 #양털 #니트 #니트세탁 #울세탁...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 5,
+        "title": "dailycodinote",
+        "url": "https://clip.naver.com/@daily_codinote"
+      },
+      {
+        "rank": 6,
+        "title": "분명 게이지를 냈는데 세탁 후... 시작하면 세탁 후 사이즈가...",
+        "url": "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&recType=CLIP_PC"
+      },
+      {
+        "rank": 7,
+        "title": "03.06",
+        "url": "https://clip.naver.com/@teolsilnara_yarn"
+      },
+      {
+        "rank": 8,
+        "title": "니트 손세탁, 줄어들지 않게 빨고 싶다면 수건 탈수와 평건조가 핵심",
+        "url": "https://blog.naver.com/uuuchae/224437466271"
+      },
+      {
+        "rank": 9,
+        "title": "울니트 세탁, 손빨래 vs 울코스 뭐가 덜 줄어들까요",
+        "url": "https://blog.naver.com/realcoco_official/224451833562"
+      },
+      {
+        "rank": 10,
+        "title": "줄어든 니트 늘리는 법, 복구 가능할까? 울·캐시미어 세탁 후 대처 총정리",
+        "url": "https://blog.naver.com/vielmehr/224508744162"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "knit",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "손뜨개 니트 세탁 줄어듦 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "손뜨개 옷 세탁법｜처음 세탁하기 전 꼭 확인할 5가지",
+        "url": "https://blog.naver.com/hapmaum/224476171420"
+      },
+      {
+        "rank": 2,
+        "title": "뜨개 니트 세탁 관리법",
+        "url": "https://blog.naver.com/bluetree01/224347921946"
+      },
+      {
+        "rank": 3,
+        "title": "뜨개옷·니트 세탁법, 찬물과 중성세제로 옷감 손상 막는 법",
+        "url": "https://gs25deocksu.com/2026/05/%EB%9C%A8%EA%B0%9C%EC%98%B7%C2%B7%EB%8B%88%ED%8A%B8-%EC%84%B8%ED%83%81%EB%B2%95-%EC%B0%AC%EB%AC%BC%EA%B3%BC-%EC%A4%91%EC%84%B1%EC%84%B8%EC%A0%9C%EB%A1%9C-%EC%98%B7%EA%B0%90-%EC%86%90%EC%83%81.html"
+      },
+      {
+        "rank": 4,
+        "title": "솜솜뜨개 머랭 실 후기, 세탁하면 훅 줄어든다던데 진짜일까",
+        "url": "https://blog.naver.com/dailyinfoplus/224483857208"
+      },
+      {
+        "rank": 5,
+        "title": "바늘이야기 더캐시울 솔직후기, 색상·세탁·게이지까지 뜨기 전 꼭 챙길 것 총정리",
+        "url": "https://blog.naver.com/hourin/224484251606"
+      },
+      {
+        "rank": 6,
+        "title": "줄어든 니트 복원, 메리노는 어디까지 집에서 다뤄도 될까?",
+        "url": "https://blog.naver.com/dreammmm777/224457649982"
+      },
+      {
+        "rank": 7,
+        "title": "줄어들기 쉬운 손뜨개 니트, 세탁하는 방법은?",
+        "url": "https://vod.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K01_PS-2018191940-01-000_20181203_SC03"
+      },
+      {
+        "rank": 8,
+        "title": "울 니트 세탁폭망 경험공유 ㅜㅠ (메리노울100 세탁기 일반세탁)",
+        "url": "https://cafe.naver.com/thecrochetin/154033"
+      },
+      {
+        "rank": 9,
+        "title": "우짜노 타임리스 스웨터.",
+        "url": "https://blog.naver.com/maehwada/224168946045"
+      },
+      {
+        "rank": 10,
+        "title": "뜨개 완성품 세탁과 보관 가이드 · 쓔쓔닛츠 ssuessueknits",
+        "url": "https://ssuessueknits.com/ko/journal/yarn-care-guide"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "knit",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "손뜨개 니트 세탁 줄어듦",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "뜨개질 줄어듦 셀프 해결, 세탁 실수가 니트를 망치는 이유",
+        "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0"
+      },
+      {
+        "rank": 2,
+        "title": "니트 세탁법 '이렇게' 바꾸세요! 줄어듦, 늘어남 막는 세탁 꿀팁",
+        "url": "https://m.blog.naver.com/pdmho92/224426748908"
+      },
+      {
+        "rank": 3,
+        "title": "손뜨개 옷 세탁하기 : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/18eeswu/washing_hand_knits/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "줄어든 니트(뜨개) 원래대로 늘릴 수 있는 세탁방법",
+        "url": "https://bloping.tistory.com/229"
+      },
+      {
+        "rank": 5,
+        "title": "니트 세탁법과 줄어든 니트 복원하는 법",
+        "url": "https://www.gqkorea.co.kr/2024/11/13/%EB%8B%88%ED%8A%B8-%EC%84%B8%ED%83%81%EB%B2%95%EA%B3%BC-%EC%A4%84%EC%96%B4%EB%93%A0-%EB%8B%88%ED%8A%B8-%EB%B3%B5%EC%9B%90%ED%95%98%EB%8A%94-%EB%B2%95/"
+      },
+      {
+        "rank": 6,
+        "title": "“이것 한번만 뿌리면 됩니다”…줄어든 울 니트 되살리는 세탁 ...",
+        "url": "https://v.daum.net/v/ZeIlErIkIP"
+      },
+      {
+        "rank": 7,
+        "title": "20화 줄어든 니트 복원하는 5가지 방법!",
+        "url": "https://brunch.co.kr/@70e105c5c7fc442/34"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "knit",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "손뜨개 니트 세탁 줄어듦 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "뜨개질 줄어듦 셀프 해결, 세탁 실수가 니트를 망치는 이유",
+        "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0"
+      },
+      {
+        "rank": 2,
+        "title": "안녕 뜨개질러들! 옷이 계속 줄어들까요? : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/11pf77e/hi_fellow_knitters_will_a_garment_keep_on/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "손뜨개 옷 세탁하기 : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/18eeswu/washing_hand_knits/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "손뜨개 옷 세탁법과 세탁세제: 유칼란과 중성세제",
+        "url": "https://m.blog.naver.com/iamarebel/221383936979"
+      },
+      {
+        "rank": 5,
+        "title": "니뜨(knitt)",
+        "url": "https://www.knitt.co.kr/m/board.html?code=knitt_board7&page=2&type=v&board_cate=&num1=999999&num2=00000&number=1&lock=N"
+      },
+      {
+        "rank": 6,
+        "title": "니트 빨면 왜 늘어날까 줄어드는 것과 원인이 다릅니다",
+        "url": "https://smallqna.tistory.com/76"
+      },
+      {
+        "rank": 7,
+        "title": "세탁기로 니트세탁 니트빨래 해도 줄어듦 없어요",
+        "url": "https://blog.naver.com/PostView.naver?blogId=venus7391&logNo=224442467686"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "knit",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "손뜨개 니트 세탁 줄어듦",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "뜨개질 줄어듦 셀프 해결, 세탁 실수가 니트를 망치는 이유",
+        "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0"
+      },
+      {
+        "rank": 2,
+        "title": "줄어든 니트 늘리법과 니트 세탁기 건조기 관리법 - 네이버 블로그",
+        "url": "https://blog.naver.com/sas1023/223281734147"
+      },
+      {
+        "rank": 3,
+        "title": "손뜨개 옷 세탁하기 : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/18eeswu/washing_hand_knits/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "줄어든 니트(뜨개) 원래대로 늘릴 수 있는 세탁방법",
+        "url": "https://bloping.tistory.com/229"
+      },
+      {
+        "rank": 5,
+        "title": "니트 세탁법과 줄어든 니트 복원하는 법",
+        "url": "https://www.gqkorea.co.kr/2024/11/13/%EB%8B%88%ED%8A%B8-%EC%84%B8%ED%83%81%EB%B2%95%EA%B3%BC-%EC%A4%84%EC%96%B4%EB%93%A0-%EB%8B%88%ED%8A%B8-%EB%B3%B5%EC%9B%90%ED%95%98%EB%8A%94-%EB%B2%95/"
+      },
+      {
+        "rank": 6,
+        "title": "니트 세탁법 '이렇게' 바꾸세요! 줄어듦, 늘어남 막는 세탁 꿀팁",
+        "url": "https://m.blog.naver.com/pdmho92/224426748908"
+      },
+      {
+        "rank": 7,
+        "title": "20화 줄어든 니트 복원하는 5가지 방법!",
+        "url": "https://brunch.co.kr/@70e105c5c7fc442/34"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "knit",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "손뜨개 니트 세탁 줄어듦 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "뜨개질 줄어듦 셀프 해결, 세탁 실수가 니트를 망치는 이유",
+        "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0"
+      },
+      {
+        "rank": 2,
+        "title": "안녕 뜨개질러들! 옷이 계속 줄어들까요? : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/11pf77e/hi_fellow_knitters_will_a_garment_keep_on/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "손뜨개 옷 세탁하기 : r/knitting",
+        "url": "https://www.reddit.com/r/knitting/comments/18eeswu/washing_hand_knits/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "손뜨개 옷 세탁법과 세탁세제: 유칼란과 중성세제",
+        "url": "https://m.blog.naver.com/iamarebel/221383936979"
+      },
+      {
+        "rank": 5,
+        "title": "니뜨(knitt)",
+        "url": "https://www.knitt.co.kr/m/board.html?code=knitt_board7&page=2&type=v&board_cate=&num1=999999&num2=00000&number=1&lock=N"
+      },
+      {
+        "rank": 6,
+        "title": "니트 빨면 왜 늘어날까 줄어드는 것과 원인이 다릅니다",
+        "url": "https://smallqna.tistory.com/76"
+      },
+      {
+        "rank": 7,
+        "title": "세탁기로 니트세탁 니트빨래 해도 줄어듦 없어요",
+        "url": "https://blog.naver.com/PostView.naver?blogId=venus7391&logNo=224442467686"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "run",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "첫 하프마라톤 완주",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "첫 하프마라톤 도전 & 성공 이야기 (하프는 10km, 15km 러닝 ...",
+        "url": "https://m.blog.naver.com/seikei77/222890231392"
+      },
+      {
+        "rank": 2,
+        "title": "처음 하는 하프 마라톤의 완주 전략: 부상 없이 완주하기 위한 ...",
+        "url": "https://ctyeh.com/articles/6696?lang=ko"
+      },
+      {
+        "rank": 3,
+        "title": "뉴비 마라톤 하프 완주 후기 - 러닝 마이너 갤러리",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=running&no=969166"
+      },
+      {
+        "rank": 4,
+        "title": "첫 하프 마라톤을 2시간 20분 만에 완주했는데, 사진을 보니 ...",
+        "url": "https://www.reddit.com/r/Marathon_Training/comments/1t75flw/ran_my_first_half_marathon_in_2_hours_and_20/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "첫 하프마라톤 훈련법, 3개월 훈련으로 완주한 초보 후기 💨",
+        "url": "https://cashwalk.com/runmile/community/running-beginner-guide/130539289"
+      },
+      {
+        "rank": 6,
+        "title": "첫 하프 마라톤 완주, 나도 내가 신기해",
+        "url": "https://brunch.co.kr/@jeonghwaryu/189"
+      },
+      {
+        "rank": 7,
+        "title": "첫 하프마라톤 완주 후기: 아쉬움 속의 소중한 첫 경험",
+        "url": "https://kspapa.tistory.com/entry/%EC%B2%AB-%ED%95%98%ED%94%84%EB%A7%88%EB%9D%BC%ED%86%A4-%EC%99%84%EC%A3%BC-%ED%9B%84%EA%B8%B0-%EC%95%84%EC%89%AC%EC%9B%80-%EC%86%8D%EC%9D%98-%EC%86%8C%EC%A4%91%ED%95%9C-%EC%B2%AB-%EA%B2%BD%ED%97%98"
+      },
+      {
+        "rank": 8,
+        "title": "첫 하프마라톤 완주 준비: 12주 훈련과 대회 당일 체크리스트",
+        "url": "https://paceleague.co.kr/guide/first-half-marathon"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "run",
+    "arm": "adaptive",
+    "portal": "naver",
+    "channel": "blog",
+    "query": "첫 하프마라톤 완주 대회 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "하프마라톤 기록 시간 페이스 완주 후기 장거리 러닝",
+        "url": "https://blog.naver.com/byyeoul/224502610363"
+      },
+      {
+        "rank": 2,
+        "title": "[50대 러닝] 김해 가야왕도 하프마라톤 후기! 내 기록보다 값진 동료의 첫 완주",
+        "url": "https://blog.naver.com/mio_ongo/224498860508"
+      },
+      {
+        "rank": 3,
+        "title": "인생 첫 하프마라톤, 21.0975km",
+        "url": "https://blog.naver.com/seungjun2_/224497810981"
+      },
+      {
+        "rank": 4,
+        "title": "2026 MBN 서울마라톤 하프 후기 | 첫 하프 1:46:52, 옆구리 총맞고 완주한 후기",
+        "url": "https://blog.naver.com/parkjs003/224493531806"
+      },
+      {
+        "rank": 5,
+        "title": "(+내용추가)서울사랑마라톤 하프코스 후기｜첫 하프코스 완주",
+        "url": "https://blog.naver.com/0906hh2/224497430299"
+      },
+      {
+        "rank": 6,
+        "title": "2026 서울레이스 하프 마라톤 초보러너의 첫 장거리 대회 완주 후기",
+        "url": "https://blog.naver.com/mmmsplace/224439316535"
+      },
+      {
+        "rank": 7,
+        "title": "[러닝] 늦어버린 2026 아산 이순신 하프마라톤 대회 후기 (첫 하프 01:51:01)",
+        "url": "https://blog.naver.com/acc8097/224490295217"
+      },
+      {
+        "rank": 8,
+        "title": "2026 긍정하프마라톤 21k 코스 완주 후기(기념품, 물품보관, 업힐)",
+        "url": "https://blog.naver.com/tpxm231/224504892089"
+      },
+      {
+        "rank": 9,
+        "title": "제1회 가야왕도김해 전국어울림마라톤대회 참가 후기 (10km 완주!)",
+        "url": "https://blog.naver.com/wns30937/224497331664"
+      },
+      {
+        "rank": 10,
+        "title": "첫 하프, 2026 MBN 서울 하프 마라톤 후기",
+        "url": "https://blog.naver.com/danaaa79/224480327708"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-naver-pivot"
+  },
+  {
+    "case": "run",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "첫 하프마라톤 완주",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "첫 하프마라톤 도전 & 성공 이야기 (하프는 10km, 15km 러닝 ...",
+        "url": "https://m.blog.naver.com/seikei77/222890231392"
+      },
+      {
+        "rank": 2,
+        "title": "처음 하는 하프 마라톤의 완주 전략: 부상 없이 완주하기 위한 ...",
+        "url": "https://ctyeh.com/articles/6696?lang=ko"
+      },
+      {
+        "rank": 3,
+        "title": "뉴비 마라톤 하프 완주 후기 - 러닝 마이너 갤러리",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=running&no=969166"
+      },
+      {
+        "rank": 4,
+        "title": "첫 하프 마라톤을 2시간 20분 만에 완주했는데, 사진을 보니 ...",
+        "url": "https://www.reddit.com/r/Marathon_Training/comments/1t75flw/ran_my_first_half_marathon_in_2_hours_and_20/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "첫 하프마라톤 훈련법, 3개월 훈련으로 완주한 초보 후기 💨",
+        "url": "https://cashwalk.com/runmile/community/running-beginner-guide/130539289"
+      },
+      {
+        "rank": 6,
+        "title": "첫 하프 마라톤 완주, 나도 내가 신기해",
+        "url": "https://brunch.co.kr/@jeonghwaryu/189"
+      },
+      {
+        "rank": 7,
+        "title": "첫 하프마라톤 완주 후기: 아쉬움 속의 소중한 첫 경험",
+        "url": "https://kspapa.tistory.com/entry/%EC%B2%AB-%ED%95%98%ED%94%84%EB%A7%88%EB%9D%BC%ED%86%A4-%EC%99%84%EC%A3%BC-%ED%9B%84%EA%B8%B0-%EC%95%84%EC%89%AC%EC%9B%80-%EC%86%8D%EC%9D%98-%EC%86%8C%EC%A4%91%ED%95%9C-%EC%B2%AB-%EA%B2%BD%ED%97%98"
+      },
+      {
+        "rank": 8,
+        "title": "첫 하프마라톤 완주 준비: 12주 훈련과 대회 당일 체크리스트",
+        "url": "https://paceleague.co.kr/guide/first-half-marathon"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "run",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "첫 하프마라톤 완주 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "하프마라톤 준비, 40대 아저씨의 인생 첫 하프코스 러닝 완주 ...",
+        "url": "https://blog.naver.com/trlove0205/224247612362?viewType=pc"
+      },
+      {
+        "rank": 2,
+        "title": "첫 하프 마라톤 완주 후기",
+        "url": "https://brunch.co.kr/@ninaland/81"
+      },
+      {
+        "rank": 3,
+        "title": "뉴비 마라톤 하프 완주 후기 - 러닝 마이너 갤러리",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=running&no=969166"
+      },
+      {
+        "rank": 4,
+        "title": "[레이스 리포트] 첫 오프라인 하프 마라톤 완주 후기 : r/running",
+        "url": "https://www.reddit.com/r/running/comments/pif2qv/race_report_my_first_inperson_half_marathon/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "첫 하프 마라톤 완주 후기 (2025 서울어스마라톤)",
+        "url": "https://studio.camerafi.com/ko/post/3621"
+      },
+      {
+        "rank": 6,
+        "title": "첫 하프마라톤 훈련법, 3개월 훈련으로 완주한 초보 후기 💨",
+        "url": "https://cashwalk.com/runmile/community/running-beginner-guide/130539289"
+      },
+      {
+        "rank": 7,
+        "title": "초보 러너의 하프마라톤 준비기간 훈련 및 도전 성공 1시간 ...",
+        "url": "https://m.blog.naver.com/icanfly0214/224290463936"
+      },
+      {
+        "rank": 8,
+        "title": "생애 첫 하프마라톤 완주 후기!",
+        "url": "https://sea-inourtime.tistory.com/44"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "run",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "첫 하프마라톤 완주",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "하프마라톤 2시간30분 실패 → 첫 성공, 러닝 초보의 재도전 후기",
+        "url": "https://in.naver.com/kerrykwak/topic/1001985193102336"
+      },
+      {
+        "rank": 2,
+        "title": "올해 세계 하프마라톤... 첫 마라톤을 2시간 10분 51초에 완주하며...",
+        "url": "https://m.naver.com/shorts/?mediaType=POST&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 3,
+        "title": "TOPWON탑원",
+        "url": "https://clip.naver.com/@good_lifestyle_habit"
+      },
+      {
+        "rank": 4,
+        "title": "러닝데이터 **첫 하프 완주 기록**이에요! - **거리 / 시간**: **21....",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 5,
+        "title": "조회 18",
+        "url": "https://clip.naver.com/@tn00nsm5lr"
+      },
+      {
+        "rank": 6,
+        "title": "안녕하세아",
+        "url": "https://clip.naver.com/@starystar9"
+      },
+      {
+        "rank": 7,
+        "title": "2026 가야왕도마라톤 첫 하프 도전... 드디어 하프 완주! 1:54:21...",
+        "url": "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&recType=CLIP_PC"
+      },
+      {
+        "rank": 8,
+        "title": "석인먹수니야S2",
+        "url": "https://clip.naver.com/@zzz302010"
+      },
+      {
+        "rank": 9,
+        "title": "여전히 눈부신",
+        "url": "https://clip.naver.com/@daondays01"
+      },
+      {
+        "rank": 10,
+        "title": "10.28",
+        "url": "https://clip.naver.com/@bongsick_s2"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "run",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "첫 하프마라톤 완주 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "하프마라톤 2시간30분 실패 → 첫 성공, 러닝 초보의 재도전 후기",
+        "url": "https://in.naver.com/kerrykwak/topic/1001985193102336"
+      },
+      {
+        "rank": 2,
+        "title": "하프 완주 후기..🤪... 성장일기 첫 하프 마라톤 컷오프 전에 완주...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 3,
+        "title": "10.14",
+        "url": "https://clip.naver.com/@day_young_log"
+      },
+      {
+        "rank": 4,
+        "title": "재밌게 건강하게 웰니스 전도사",
+        "url": "https://clip.naver.com/@piladk"
+      },
+      {
+        "rank": 5,
+        "title": "09.12",
+        "url": "https://clip.naver.com/@dukkuming"
+      },
+      {
+        "rank": 6,
+        "title": "#울산마라톤 #하프마라톤 #첫마라톤 내생에 첫 마라톤을 하프로 스타트....",
+        "url": "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&recType=CLIP_PC"
+      },
+      {
+        "rank": 7,
+        "title": "10.13",
+        "url": "https://clip.naver.com/@kksmileday_"
+      },
+      {
+        "rank": 8,
+        "title": "10.28",
+        "url": "https://clip.naver.com/@bongsick_s2"
+      },
+      {
+        "rank": 9,
+        "title": "함께의 힘을 믿고 해보는거에요!! #하프마라톤 #오늘다이어트학교 #러닝",
+        "url": "https://m.naver.com/shorts/?blogId=xena_routine&docNo=16436661&mediaType=VOD&recType=CLIP_SEARCH&serviceType=MOMENT"
+      },
+      {
+        "rank": 10,
+        "title": "웰니스 제나쌤",
+        "url": "https://m.blog.naver.com/xena_routine"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "orchid",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "호접란 다시 꽃 피우기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 다시 꽃피우기",
+        "url": "https://m.blog.naver.com/nadreampine/223380171119"
+      },
+      {
+        "rank": 2,
+        "title": "호접란 키우기 - 다시 꽃 피우는 호접란",
+        "url": "https://blog.naver.com/jangbogo12/222323538334?viewType=pc"
+      },
+      {
+        "rank": 3,
+        "title": "호접란 다음해에도 꽃이 피게 하려면 어떻게 관리를 해야 ...",
+        "url": "https://www.a-ha.io/questions/45b45d013e3654e49ec7963f9d1e189c"
+      },
+      {
+        "rank": 4,
+        "title": "호접란 다시 꽃피우기 : r/orchids",
+        "url": "https://www.reddit.com/r/orchids/comments/1tmd4wi/getting_my_orchid_to_rebloom/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "[호접란 키우기 2] 호접란 꽃 피우는 법 / 3가지만 지키면 집에서 ...",
+        "url": "https://www.youtube.com/watch?v=ErrtCTlLeRQ"
+      },
+      {
+        "rank": 6,
+        "title": "호접란 꽃 지고 가장빠르게 꽃 다시피우는 방법(2)",
+        "url": "http://www.hi-cityfarm.com/bbs/board11/144521"
+      },
+      {
+        "rank": 7,
+        "title": "호접란 재개화 방법: 꽃대 유도와 개화 뒤 관리 - Floralens",
+        "url": "https://floralens-app.com/ko/care/phalaenopsis/flowering"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "orchid",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "호접란 다시 꽃 피우기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 다시 꽃피우기",
+        "url": "https://m.blog.naver.com/nadreampine/223380171119"
+      },
+      {
+        "rank": 2,
+        "title": "r/orchids - 호접란이 다시 꽃을 피우지 않나요?",
+        "url": "https://www.reddit.com/r/orchids/comments/1sekz38/orchid_hasnt_rebloomed/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "호접란 다음해에도 꽃이 피게 하려면 어떻게 관리를 해야 ...",
+        "url": "https://www.a-ha.io/questions/45b45d013e3654e49ec7963f9d1e189c"
+      },
+      {
+        "rank": 4,
+        "title": "호접란 키우기, 죽어가던 호접란 살리기 4년의 기록!!",
+        "url": "https://m.blog.naver.com/kgh87/221904323228"
+      },
+      {
+        "rank": 5,
+        "title": "[독일정원일기] 일년 내내 호접란 꽃 피우기/호접란 관리법",
+        "url": "https://zoeslab.space/243"
+      },
+      {
+        "rank": 6,
+        "title": "호접란 다시 꽃피우기 : r/orchids",
+        "url": "https://www.reddit.com/r/orchids/comments/1tmd4wi/getting_my_orchid_to_rebloom/?tl=ko"
+      },
+      {
+        "rank": 7,
+        "title": "호접란 꽃이 진 후 버리지 마세요! 다시 꽃 피우는 관리법 (수경 ...",
+        "url": "https://m.blog.naver.com/moleaf_unni/224365894994"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "orchid",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "호접란 다시 꽃 피우기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 키우기 꽃말 물주기 및 꽃 다시 피우는 방법",
+        "url": "https://blog.naver.com/jssmsh3/224493348858"
+      },
+      {
+        "rank": 2,
+        "title": "호접란 꽃피우기, 잎만 무성하고 꽃대가 나오지 않는 이유",
+        "url": "https://blog.naver.com/soe_yona/224487311862"
+      },
+      {
+        "rank": 3,
+        "title": "호접란 꽃이 다 졌다고 버리지 마세요! 꽃대 자르는 위치와 다시 꽃 피우는 법",
+        "url": "https://blog.naver.com/marcl/224508554764"
+      },
+      {
+        "rank": 4,
+        "title": "1년내내 꽃보기 위한 호접란 키우기 비결, 꽃대 관리와 꽃말",
+        "url": "https://blog.naver.com/tameones/224475871776"
+      },
+      {
+        "rank": 5,
+        "title": "호접란 꽃대 자르기, 꽃 지고 난 뒤 버리지 말고 이렇게 관리해 보세요",
+        "url": "https://blog.naver.com/luv_wintermoon/224484903782"
+      },
+      {
+        "rank": 6,
+        "title": "바꿔가며 다시 꽃을 피워봤어요. 그래서 이뚜숲 호접란에는 검색하지...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 7,
+        "title": "09.28",
+        "url": "https://clip.naver.com/@greensoooop"
+      },
+      {
+        "rank": 8,
+        "title": "있고, 다시 꽃을 볼 수도 있습니다. 호접난 관리법, 어렵지 않아요....",
+        "url": "https://m.naver.com/shorts/?blogId=13monthsflower&docNo=15105653&mediaType=VOD&recType=CLIP_SEARCH&serviceType=MOMENT"
+      },
+      {
+        "rank": 9,
+        "title": "07.03",
+        "url": "https://m.blog.naver.com/13monthsflower"
+      },
+      {
+        "rank": 10,
+        "title": "secretgardning",
+        "url": "https://clip.naver.com/@secretgardning"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "orchid",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "호접란 다시 꽃 피우기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 키우기｜시들었던 만천홍, 다시 꽃대 올리고 개화한 후기",
+        "url": "https://blog.naver.com/sunnypots/224395089541"
+      },
+      {
+        "rank": 2,
+        "title": "호접란 꽃 다시 피우는 확실한 방법 (온도가 핵심!)",
+        "url": "https://brother-garden.co.kr/article/%EC%8B%9D%EB%AC%BC%EA%B4%80%EB%A6%AC%EC%86%8C/12/15709/"
+      },
+      {
+        "rank": 3,
+        "title": "처음 꽃을 피워 본 호접란",
+        "url": "https://blog.naver.com/jikc530501/224219245607"
+      },
+      {
+        "rank": 4,
+        "title": "드디어 호접란 살리기 성공!",
+        "url": "https://blog.naver.com/hopapa153/224221729633"
+      },
+      {
+        "rank": 5,
+        "title": "죽은 줄 알았던 호접란 꽃대가 옆으로? 반려식물의 서프라이즈 선물 (호접란 키우기 팁)",
+        "url": "https://blog.naver.com/apple202607/224349351434"
+      },
+      {
+        "rank": 6,
+        "title": "양재꽃시장 오키드(서양란) 구매 후기: 식물 초보도 키우기 쉬운 호접란",
+        "url": "https://blog.naver.com/gray_journal/224085463218"
+      },
+      {
+        "rank": 7,
+        "title": "호접란, 꽃 피우는 집은 이렇게 다릅니다!",
+        "url": "https://infodoro.com/%ED%98%B8%EC%A0%91%EB%9E%80-%EA%BD%83-%ED%94%BC%EC%9A%B0%EB%8A%94-%EC%A7%91%EC%9D%80-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%8B%A4%EB%A6%85%EB%8B%88%EB%8B%A4/"
+      },
+      {
+        "rank": 8,
+        "title": "'다시 피어난 난꽃:한국 교회의 나침반 뉴스파워(newspower.co.kr)",
+        "url": "http://www.newspower.co.kr/42054"
+      },
+      {
+        "rank": 9,
+        "title": "호접란 꽃대 자르는 시기, 꽃이 진 후 관리 꿀팁",
+        "url": "https://blog.naver.com/siasia77_/224505769530"
+      },
+      {
+        "rank": 10,
+        "title": "호접란이 꽃을 피웠네요~",
+        "url": "https://cafe.naver.com/ustock/5069601"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "orchid",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "호접란 다시 꽃 피우기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 다시 꽃피우기",
+        "url": "https://m.blog.naver.com/nadreampine/223380171119"
+      },
+      {
+        "rank": 2,
+        "title": "호접란 키우기 - 다시 꽃 피우는 호접란",
+        "url": "https://blog.naver.com/jangbogo12/222323538334?viewType=pc"
+      },
+      {
+        "rank": 3,
+        "title": "호접란 다음해에도 꽃이 피게 하려면 어떻게 관리를 해야 ...",
+        "url": "https://www.a-ha.io/questions/45b45d013e3654e49ec7963f9d1e189c"
+      },
+      {
+        "rank": 4,
+        "title": "호접란 다시 꽃피우기 : r/orchids",
+        "url": "https://www.reddit.com/r/orchids/comments/1tmd4wi/getting_my_orchid_to_rebloom/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "[호접란 키우기 2] 호접란 꽃 피우는 법 / 3가지만 지키면 집에서 ...",
+        "url": "https://www.youtube.com/watch?v=ErrtCTlLeRQ"
+      },
+      {
+        "rank": 6,
+        "title": "호접란 꽃 지고 가장빠르게 꽃 다시피우는 방법(2)",
+        "url": "http://www.hi-cityfarm.com/bbs/board11/144521"
+      },
+      {
+        "rank": 7,
+        "title": "호접란 재개화 방법: 꽃대 유도와 개화 뒤 관리 - Floralens",
+        "url": "https://floralens-app.com/ko/care/phalaenopsis/flowering"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "orchid",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "호접란 다시 꽃 피우기 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "호접란 다시 꽃피우기",
+        "url": "https://m.blog.naver.com/nadreampine/223380171119"
+      },
+      {
+        "rank": 2,
+        "title": "호접란 꽃 오래 보는 비법 5가지! (물주기부터 다시 꽃피우기 ...",
+        "url": "https://m.blog.naver.com/jhs7409/224439523687"
+      },
+      {
+        "rank": 3,
+        "title": "r/orchids - 호접란이 다시 꽃을 피우지 않나요?",
+        "url": "https://www.reddit.com/r/orchids/comments/1sekz38/orchid_hasnt_rebloomed/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "[독일정원일기] 일년 내내 호접란 꽃 피우기/호접란 관리법",
+        "url": "https://zoeslab.space/243"
+      },
+      {
+        "rank": 5,
+        "title": "호접란 다음해에도 꽃이 피게 하려면 어떻게 관리를 해야 ...",
+        "url": "https://www.a-ha.io/questions/45b45d013e3654e49ec7963f9d1e189c"
+      },
+      {
+        "rank": 6,
+        "title": "호접란 다시 꽃피우기 : r/orchids",
+        "url": "https://www.reddit.com/r/orchids/comments/1tmd4wi/getting_my_orchid_to_rebloom/?tl=ko"
+      },
+      {
+        "rank": 7,
+        "title": "호접란 키우기, 죽어가던 호접란 살리기 4년의 기록!!",
+        "url": "https://m.blog.naver.com/kgh87/221904323228"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "book",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "알라딘 중고책 팔기 정산",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 중고서점 중고책 팔기 후기 온라인 판매 방법부터 택배 수거, 정산까지",
+        "url": "https://blog.naver.com/asmlove8/224493668836"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 중고서점 책팔기 얼마 받을까? 가격조회, 최소 조건부터 매입 불가 기준까지",
+        "url": "https://blog.naver.com/ryniyeoni/224496635869"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 팔기 매입 불가 기준 총정리",
+        "url": "https://blog.naver.com/beaux-arts-/224429947620"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘 중고책 팔기 1만 원 기준｜택배비·매입불가·정산",
+        "url": "https://blog.naver.com/paydayzip/224508465021"
+      },
+      {
+        "rank": 5,
+        "title": "또는 알라딘을 사용하고... 가능합니다) #중고책 #헌책 #온라인중고서점...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 6,
+        "title": "조회 215",
+        "url": "https://clip.naver.com/@chez_sophie"
+      },
+      {
+        "rank": 7,
+        "title": "soobukee",
+        "url": "https://clip.naver.com/@soobukee"
+      },
+      {
+        "rank": 8,
+        "title": "08.10",
+        "url": "https://clip.naver.com/@griye0319"
+      },
+      {
+        "rank": 9,
+        "title": "모호네 집",
+        "url": "https://clip.naver.com/@moho_home"
+      },
+      {
+        "rank": 10,
+        "title": "뮤시아 오늘뭐찍지",
+        "url": "https://clip.naver.com/@clip_musia"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "book",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "알라딘 중고책 팔기 정산 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 중고서점 중고책 팔기 후기 온라인 판매 방법부터 택배 수거, 정산까지",
+        "url": "https://blog.naver.com/asmlove8/224493668836"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 책팔기 방법 / 알라딘 온라인 중고 팔기",
+        "url": "https://blog.naver.com/okuimasami/224387805849"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 팔기 매입 불가 기준 총정리",
+        "url": "https://blog.naver.com/beaux-arts-/224429947620"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘 중고서적 판매후기",
+        "url": "https://blog.naver.com/meuyong9/224479493256"
+      },
+      {
+        "rank": 5,
+        "title": "알라딘 중고책 판매(온라인 신청, 택배 수거) 후기 / 제주도 가능",
+        "url": "https://blog.naver.com/bigplate11/224471797124"
+      },
+      {
+        "rank": 6,
+        "title": "여러분도 집에 '언젠가 읽을 책' 몇 권 있으신가요? 👀 #알라딘중고...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 7,
+        "title": "모호네 집",
+        "url": "https://clip.naver.com/@moho_home"
+      },
+      {
+        "rank": 8,
+        "title": "뮤시아 오늘뭐찍지",
+        "url": "https://clip.naver.com/@clip_musia"
+      },
+      {
+        "rank": 9,
+        "title": "읽은 책 챙겨서 근처 알라딘중고서점 방문하세요 ! 직원분께서 책 상태...",
+        "url": "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&recType=CLIP_PC"
+      },
+      {
+        "rank": 10,
+        "title": "02.16",
+        "url": "https://clip.naver.com/@bear00_"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "book",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "알라딘 중고책 팔기 정산",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 회원에게 중고책 팔기 이용방법",
+        "url": "https://www.aladin.co.kr/shop/usedshop/wc2c_guide.aspx"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 중고서점 책팔기 (택배 이용/수익금 공개/절차/시간소요 ...",
+        "url": "https://m.blog.naver.com/whatever_i_want_/222256150530"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 판매 리얼 후기, 판매 가능 여부부터 정산 ...",
+        "url": "https://m.blog.naver.com/hhsk1123/223828304326"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘 중고매장",
+        "url": "https://www.aladin.co.kr/m/c2b/c2b_help.aspx"
+      },
+      {
+        "rank": 5,
+        "title": "4. 판매대금 정산 받기 | 알라딘 중고도서 판매",
+        "url": "https://m.blog.naver.com/flydriveone/222322135966"
+      },
+      {
+        "rank": 6,
+        "title": "알라딘에서 중고책 회원에게 팔기 | 장단점, 수수료, 3개월간 ...",
+        "url": "https://weirdcho.tistory.com/3"
+      },
+      {
+        "rank": 7,
+        "title": "알라딘 중고서점 중고책 팔기 매입불가 상품 및 방문수거 ...",
+        "url": "https://rani-rani.tistory.com/319"
+      },
+      {
+        "rank": 8,
+        "title": "알라딘 중고책 팔기 신청하고 편의점에서 택배로 보내기",
+        "url": "https://hei.xouga.com/entry/%EC%95%8C%EB%9D%BC%EB%94%98%EC%A4%91%EA%B3%A0%EC%B1%85%ED%8C%94%EA%B8%B0"
+      },
+      {
+        "rank": 9,
+        "title": "알라딘 중고책 팔기 방법 총정리｜품질 기준부터 반송 조건까지 ...",
+        "url": "https://a-za-a.tistory.com/entry/%EC%95%8C%EB%9D%BC%EB%94%98-%EC%A4%91%EA%B3%A0%EC%B1%85-%ED%8C%94%EA%B8%B0-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%ED%92%88%EC%A7%88-%EA%B8%B0%EC%A4%80%EB%B6%80%ED%84%B0-%EB%B0%98%EC%86%A1-%EC%A1%B0%EA%B1%B4%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD%EC%A0%95%EB%A6%AC"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "book",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "알라딘 중고책 팔기 정산 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 중고서점 책팔기 오프라인 중고책 되팔기 가격 판매후기",
+        "url": "https://blog.naver.com/bests2u/223457674088?viewType=pc"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 중고서점 중고책 팔기 매입불가 상품 및 방문수거 ...",
+        "url": "https://rani-rani.tistory.com/319"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 판매 리얼 후기, 판매 가능 여부부터 정산 ...",
+        "url": "https://m.blog.naver.com/hhsk1123/223828304326"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘에 중고책 158권 팔고 25만원 번 후기",
+        "url": "https://www.82cook.com/entiz/read.php?bn=15&num=2688999"
+      },
+      {
+        "rank": 5,
+        "title": "북튜버 9개월차...내가 이 책들을 알라딘 중고서점에 팔기로 결심 ...",
+        "url": "https://m.blog.naver.com/e_on_mj/221543878482"
+      },
+      {
+        "rank": 6,
+        "title": "알라딘 중고책 팔기 집에서 원클릭 후기 그래서 정산은 얼마?",
+        "url": "https://m.blog.naver.com/nice554/223084916848"
+      },
+      {
+        "rank": 7,
+        "title": "요즘 알라딘 중고책 팔기가 택배로 할 수 있어서 매우 편해졌 ...",
+        "url": "https://www.clien.net/service/board/park/17780094"
+      },
+      {
+        "rank": 8,
+        "title": "알라딘 중고로 책팔면 얼마나 후려치나요? - 추리소설 마이너 ...",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=mysterystory&no=54038"
+      },
+      {
+        "rank": 9,
+        "title": "알라딘 중고서점 책 파는 방법과 가격, 직접 팔아 본 후기 및 ...",
+        "url": "https://cookie1000.com/entry/%EC%95%8C%EB%9D%BC%EB%94%98-%EC%A4%91%EA%B3%A0%EC%84%9C%EC%A0%90-%EC%B1%85-%ED%8C%8C%EB%8A%94-%EB%B0%A9%EB%B2%95-%EA%B0%80%EA%B2%A9-%ED%9B%84%EA%B8%B0-%EA%BF%80%ED%8C%81"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "book",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "알라딘 중고책 팔기 정산",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 회원에게 중고책 팔기 이용방법",
+        "url": "https://www.aladin.co.kr/shop/usedshop/wc2c_guide.aspx"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 중고서점 책팔기 (택배 이용/수익금 공개/절차/시간소요 ...",
+        "url": "https://m.blog.naver.com/whatever_i_want_/222256150530"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 판매 리얼 후기, 판매 가능 여부부터 정산 ...",
+        "url": "https://m.blog.naver.com/hhsk1123/223828304326"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘 중고매장",
+        "url": "https://www.aladin.co.kr/m/c2b/c2b_help.aspx"
+      },
+      {
+        "rank": 5,
+        "title": "4. 판매대금 정산 받기 | 알라딘 중고도서 판매",
+        "url": "https://m.blog.naver.com/flydriveone/222322135966"
+      },
+      {
+        "rank": 6,
+        "title": "알라딘에서 중고책 회원에게 팔기 | 장단점, 수수료, 3개월간 ...",
+        "url": "https://weirdcho.tistory.com/3"
+      },
+      {
+        "rank": 7,
+        "title": "알라딘 중고서점 중고책 팔기 매입불가 상품 및 방문수거 ...",
+        "url": "https://rani-rani.tistory.com/319"
+      },
+      {
+        "rank": 8,
+        "title": "알라딘 중고책 팔기 신청하고 편의점에서 택배로 보내기",
+        "url": "https://hei.xouga.com/entry/%EC%95%8C%EB%9D%BC%EB%94%98%EC%A4%91%EA%B3%A0%EC%B1%85%ED%8C%94%EA%B8%B0"
+      },
+      {
+        "rank": 9,
+        "title": "알라딘 중고책 팔기 방법 총정리｜품질 기준부터 반송 조건까지 ...",
+        "url": "https://a-za-a.tistory.com/entry/%EC%95%8C%EB%9D%BC%EB%94%98-%EC%A4%91%EA%B3%A0%EC%B1%85-%ED%8C%94%EA%B8%B0-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%ED%92%88%EC%A7%88-%EA%B8%B0%EC%A4%80%EB%B6%80%ED%84%B0-%EB%B0%98%EC%86%A1-%EC%A1%B0%EA%B1%B4%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD%EC%A0%95%EB%A6%AC"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "book",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "알라딘 중고책 팔기 정산 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "알라딘 중고서점 책팔기 오프라인 중고책 되팔기 가격 판매후기",
+        "url": "https://blog.naver.com/bests2u/223457674088?viewType=pc"
+      },
+      {
+        "rank": 2,
+        "title": "알라딘 중고서점 중고책 팔기 매입불가 상품 및 방문수거 ...",
+        "url": "https://rani-rani.tistory.com/319"
+      },
+      {
+        "rank": 3,
+        "title": "알라딘 중고서점 책 판매 리얼 후기, 판매 가능 여부부터 정산 ...",
+        "url": "https://m.blog.naver.com/hhsk1123/223828304326"
+      },
+      {
+        "rank": 4,
+        "title": "알라딘에 중고책 158권 팔고 25만원 번 후기",
+        "url": "https://www.82cook.com/entiz/read.php?bn=15&num=2688999"
+      },
+      {
+        "rank": 5,
+        "title": "북튜버 9개월차...내가 이 책들을 알라딘 중고서점에 팔기로 결심 ...",
+        "url": "https://m.blog.naver.com/e_on_mj/221543878482"
+      },
+      {
+        "rank": 6,
+        "title": "알라딘 중고책 팔기 집에서 원클릭 후기 그래서 정산은 얼마?",
+        "url": "https://m.blog.naver.com/nice554/223084916848"
+      },
+      {
+        "rank": 7,
+        "title": "요즘 알라딘 중고책 팔기가 택배로 할 수 있어서 매우 편해졌 ...",
+        "url": "https://www.clien.net/service/board/park/17780094"
+      },
+      {
+        "rank": 8,
+        "title": "알라딘 중고로 책팔면 얼마나 후려치나요? - 추리소설 마이너 ...",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=mysterystory&no=54038"
+      },
+      {
+        "rank": 9,
+        "title": "알라딘 중고서점(온라인) 책팔기 후기 - 코딩팩토리",
+        "url": "https://coding-factory.tistory.com/1107"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "keyboard",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "키보드 중복입력 스위치 교체",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기계식키보드 스위치 교체 과정(키 중복입력 및 간헐적 키입력 ...",
+        "url": "https://khjj12.tistory.com/165"
+      },
+      {
+        "rank": 2,
+        "title": "기계식 키보드에서 키 입력이 두 번씩 되는 이유는 무엇 ...",
+        "url": "https://www.darkflash.com/ko-KR/article/mechanical-keyboard-double-typing-key-chatter-fix"
+      },
+      {
+        "rank": 3,
+        "title": "[ 로지텍 G913 TKL ] 중복입력 고장 축 스위치 교체 키보드수리",
+        "url": "https://blog.naver.com/mguy97/223092080778?viewType=pc"
+      },
+      {
+        "rank": 4,
+        "title": "기계식 키보드 채터링 중복 입력과 특정 키 안 눌림 해결 방법",
+        "url": "https://arin8487.tistory.com/entry/%EA%B8%B0%EA%B3%84%EC%8B%9D-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%B1%84%ED%84%B0%EB%A7%81-%EC%A4%91%EB%B3%B5-%EC%9E%85%EB%A0%A5%EA%B3%BC-%ED%8A%B9%EC%A0%95-%ED%82%A4-%EC%95%88-%EB%88%8C%EB%A6%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%A0%91%EC%A0%90-%EC%B2%AD%EC%86%8C-%EB%B0%8F-%ED%95%AB%EC%8A%A4%EC%99%91-%EA%B5%90%EC%B2%B4-%EA%BF%80%ED%8C%81-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%82%AC%EB%AC%B4%EC%9A%A9"
+      },
+      {
+        "rank": 5,
+        "title": "[일반] 기계식 중복입력은 스위치 교체로 해결됨??",
+        "url": "https://m.dcinside.com/board/mechanicalkeyboard/669750"
+      },
+      {
+        "rank": 6,
+        "title": "키보드 중복입력 A/S 관련 조언을 구합니다.",
+        "url": "https://coolenjoy.net/bbs/34/2162698?page=1314"
+      },
+      {
+        "rank": 7,
+        "title": "기계식 키보드 키 중복입력을 해결했네요",
+        "url": "https://www.clien.net/service/board/park/14953065"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "keyboard",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "키보드 중복입력 스위치 교체 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기계식 키보드 스위치 교체했습니다. - 다나와 커뮤니티 - Danawa",
+        "url": "https://dpg.danawa.com/mobile/community/view?boardSeq=11&listSeq=5581446"
+      },
+      {
+        "rank": 2,
+        "title": "키보드 이중입력 되면 스위치를 바꾸는 게 맞나요? - 갤러리",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2023261"
+      },
+      {
+        "rank": 3,
+        "title": "기계식키보드 스위치 교체 과정(키 중복입력 및 간헐적 키입력 ...",
+        "url": "https://khjj12.tistory.com/165"
+      },
+      {
+        "rank": 4,
+        "title": "[ 고양 ] 로지텍 무선 키보드 G915 중복입력 고장 수리",
+        "url": "https://m.blog.naver.com/PostView.naver?blogId=mguy97&logNo=223157026978&categoryNo=124&proxyReferer=&noTrackingCode=true"
+      },
+      {
+        "rank": 5,
+        "title": "기계식 키보드 키 중복입력을 해결했네요",
+        "url": "https://www.clien.net/service/board/park/14953065"
+      },
+      {
+        "rank": 6,
+        "title": "기계식 키보드에서 키 입력이 두 번씩 되는 이유는 무엇 ...",
+        "url": "https://www.darkflash.com/ko-KR/article/mechanical-keyboard-double-typing-key-chatter-fix"
+      },
+      {
+        "rank": 7,
+        "title": "레오폴드 3연속 중복입력 as후기입니다. > 키보드/마우스",
+        "url": "https://coolenjoy.net/bbs/34/892274"
+      },
+      {
+        "rank": 8,
+        "title": "기계식 키보드 채터링 중복 입력과 특정 키 안 눌림 해결 방법",
+        "url": "https://arin8487.tistory.com/entry/%EA%B8%B0%EA%B3%84%EC%8B%9D-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%B1%84%ED%84%B0%EB%A7%81-%EC%A4%91%EB%B3%B5-%EC%9E%85%EB%A0%A5%EA%B3%BC-%ED%8A%B9%EC%A0%95-%ED%82%A4-%EC%95%88-%EB%88%8C%EB%A6%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%A0%91%EC%A0%90-%EC%B2%AD%EC%86%8C-%EB%B0%8F-%ED%95%AB%EC%8A%A4%EC%99%91-%EA%B5%90%EC%B2%B4-%EA%BF%80%ED%8C%81-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%82%AC%EB%AC%B4%EC%9A%A9"
+      },
+      {
+        "rank": 9,
+        "title": "[부품의 유효기간 #9] 기계식 키보드 스위치 접점, 키를 ...",
+        "url": "https://baro-order.com/magazine/%EA%B8%B0%EA%B3%84%EC%8B%9D%ED%82%A4%EB%B3%B4%EB%93%9C-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%A4%91%EB%B3%B5%EC%9E%85%EB%A0%A5-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%8A%A4%EC%9C%84%EC%B9%98-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%B1%84%ED%84%B0%EB%A7%81/951/"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "keyboard",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "키보드 중복입력 스위치 교체",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기계식키보드 스위치 교체 과정(키 중복입력 및 간헐적 키입력 ...",
+        "url": "https://khjj12.tistory.com/165"
+      },
+      {
+        "rank": 2,
+        "title": "기계식 키보드에서 키 입력이 두 번씩 되는 이유는 무엇 ...",
+        "url": "https://www.darkflash.com/ko-KR/article/mechanical-keyboard-double-typing-key-chatter-fix"
+      },
+      {
+        "rank": 3,
+        "title": "[ 로지텍 G913 TKL ] 중복입력 고장 축 스위치 교체 키보드수리",
+        "url": "https://blog.naver.com/mguy97/223092080778?viewType=pc"
+      },
+      {
+        "rank": 4,
+        "title": "기계식 키보드 채터링 중복 입력과 특정 키 안 눌림 해결 방법",
+        "url": "https://arin8487.tistory.com/entry/%EA%B8%B0%EA%B3%84%EC%8B%9D-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%B1%84%ED%84%B0%EB%A7%81-%EC%A4%91%EB%B3%B5-%EC%9E%85%EB%A0%A5%EA%B3%BC-%ED%8A%B9%EC%A0%95-%ED%82%A4-%EC%95%88-%EB%88%8C%EB%A6%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%A0%91%EC%A0%90-%EC%B2%AD%EC%86%8C-%EB%B0%8F-%ED%95%AB%EC%8A%A4%EC%99%91-%EA%B5%90%EC%B2%B4-%EA%BF%80%ED%8C%81-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%82%AC%EB%AC%B4%EC%9A%A9"
+      },
+      {
+        "rank": 5,
+        "title": "[일반] 기계식 중복입력은 스위치 교체로 해결됨??",
+        "url": "https://m.dcinside.com/board/mechanicalkeyboard/669750"
+      },
+      {
+        "rank": 6,
+        "title": "키보드 중복입력 A/S 관련 조언을 구합니다.",
+        "url": "https://coolenjoy.net/bbs/34/2162698?page=1314"
+      },
+      {
+        "rank": 7,
+        "title": "기계식 키보드 키 중복입력을 해결했네요",
+        "url": "https://www.clien.net/service/board/park/14953065"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "keyboard",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "키보드 중복입력 스위치 교체 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "기계식 키보드 스위치 교체했습니다. - 다나와 커뮤니티 - Danawa",
+        "url": "https://dpg.danawa.com/mobile/community/view?boardSeq=11&listSeq=5581446"
+      },
+      {
+        "rank": 2,
+        "title": "키보드 이중입력 되면 스위치를 바꾸는 게 맞나요? - 갤러리",
+        "url": "https://gall.dcinside.com/mgallery/board/view/?id=mechanicalkeyboard&no=2023261"
+      },
+      {
+        "rank": 3,
+        "title": "기계식키보드 스위치 교체 과정(키 중복입력 및 간헐적 키입력 ...",
+        "url": "https://khjj12.tistory.com/165"
+      },
+      {
+        "rank": 4,
+        "title": "로지텍 G813 키보드 수리 중복입력",
+        "url": "https://blog.naver.com/jks852jks/222676554569"
+      },
+      {
+        "rank": 5,
+        "title": "기계식 키보드 키 중복입력을 해결했네요",
+        "url": "https://www.clien.net/service/board/park/14953065"
+      },
+      {
+        "rank": 6,
+        "title": "기계식 키보드에서 키 입력이 두 번씩 되는 이유는 무엇 ...",
+        "url": "https://www.darkflash.com/ko-KR/article/mechanical-keyboard-double-typing-key-chatter-fix"
+      },
+      {
+        "rank": 7,
+        "title": "레오폴드 3연속 중복입력 as후기입니다. > 키보드/마우스",
+        "url": "https://coolenjoy.net/bbs/34/892274"
+      },
+      {
+        "rank": 8,
+        "title": "PHOENIXWAN의 다중 입력이 심해서 스위치를 교체했다｜ayt",
+        "url": "https://note.com/ayt23/n/n9ebbac545b2e?hl=ko"
+      },
+      {
+        "rank": 9,
+        "title": "[부품의 유효기간 #9] 기계식 키보드 스위치 접점, 키를 ...",
+        "url": "https://baro-order.com/magazine/%EA%B8%B0%EA%B3%84%EC%8B%9D%ED%82%A4%EB%B3%B4%EB%93%9C-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%A4%91%EB%B3%B5%EC%9E%85%EB%A0%A5-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%8A%A4%EC%9C%84%EC%B9%98-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%B1%84%ED%84%B0%EB%A7%81/951/"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "keyboard",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "키보드 중복입력 스위치 교체",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "키보드 채터링 중복 입력 및 특정키 안 쳐짐 해결 방법",
+        "url": "https://blog.naver.com/oyabung0612/224441079108"
+      },
+      {
+        "rank": 2,
+        "title": "키크론 키보드 특정 키 안 눌림, 두 번 입력될 때 해결 방법! 스위치 교체하면 될까?",
+        "url": "https://blog.naver.com/hoya1297/224507520442"
+      },
+      {
+        "rank": 3,
+        "title": "기계식 키보드 두 번 눌림(채터링) 스트레스! 스위치 교체 전 1분 만에 고치는 법",
+        "url": "https://blog.naver.com/t987080/224428244827"
+      },
+      {
+        "rank": 4,
+        "title": "키보드가 두 번 입력되나요? 채터링 확인과 해결 순서 — KeyboardTester.click",
+        "url": "https://keyboardtester.click/blog/ko/keyboard-typing-double-letters-fix-key-chatter.php"
+      },
+      {
+        "rank": 5,
+        "title": "키보드 채터링(중복 입력) 확인하고 잡는 5단계",
+        "url": "https://blog.naver.com/skywon65/224407213779"
+      },
+      {
+        "rank": 6,
+        "title": "COX 기계식 키보드 CK420 풀배열 블랙, 적축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=53527664819&cat_id=50002933"
+      },
+      {
+        "rank": 7,
+        "title": "[커스텀] 키네틱스 헤르츠87(Hertz87) 스위치 교체 서비스",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=91324959846&cat_id=50002933"
+      },
+      {
+        "rank": 8,
+        "title": "KEYNETIX",
+        "url": "https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fkeynetix%3Fnl-ts-pid%3DjxlvVsqX6IdsslGeDqN-422642%26tr%3Dslsmn"
+      },
+      {
+        "rank": 9,
+        "title": "COX 기계식 키보드 CK01 풀배열 네이비, 적축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=54086554659&cat_id=50002933"
+      },
+      {
+        "rank": 10,
+        "title": "커세어 기계식 키보드 K70 RGB CORE CH910971EJP 블랙, 적축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=53872547336&cat_id=50002933"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "keyboard",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "키보드 중복입력 스위치 교체 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "키보드 채터링(중복 입력) 확인하고 잡는 5단계",
+        "url": "https://blog.naver.com/skywon65/224407213779"
+      },
+      {
+        "rank": 2,
+        "title": "키보드가 두 번 입력되나요? 채터링 확인과 해결 순서 — KeyboardTester.click",
+        "url": "https://keyboardtester.click/blog/ko/keyboard-typing-double-letters-fix-key-chatter.php"
+      },
+      {
+        "rank": 3,
+        "title": "키보드 채터링 중복 입력 및 특정키 안 쳐짐 해결 방법",
+        "url": "https://blog.naver.com/oyabung0612/224441079108"
+      },
+      {
+        "rank": 4,
+        "title": "키보드 채터링 중복 입력 현상 원인과 해결법",
+        "url": "https://blog.naver.com/todayreview100/224401490324"
+      },
+      {
+        "rank": 5,
+        "title": "COX 기계식 키보드 CK420 풀배열 블랙, 청축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=53527664818&cat_id=50002933"
+      },
+      {
+        "rank": 6,
+        "title": "[커스텀] 키네틱스 헤르츠87(Hertz87) 스위치 교체 서비스",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=91324959846&cat_id=50002933"
+      },
+      {
+        "rank": 7,
+        "title": "KEYNETIX",
+        "url": "https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fkeynetix%3Fnl-ts-pid%3DjxlvVlqX6IdsslGeDrh-042635%26tr%3Dslsmn"
+      },
+      {
+        "rank": 8,
+        "title": "COX 기계식 키보드 CK01 풀배열 네이비, 적축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=54086554659&cat_id=50002933"
+      },
+      {
+        "rank": 9,
+        "title": "커세어 기계식 키보드 K70 RGB CORE CH910971EJP 블랙, 적축",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=53872547336&cat_id=50002933"
+      },
+      {
+        "rank": 10,
+        "title": "청축 87키 텐키리스 게이밍 기계식 키보드 RGB 스위치 교체형",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=91470039676&cat_id=50002933"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "camp",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "캠핑 텐트 안쪽 결로",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "텐트 결로현상 차단 및 줄이는 방법 - 네이버 블로그",
+        "url": "https://m.blog.naver.com/laeda/221963704745"
+      },
+      {
+        "rank": 2,
+        "title": "캠핑의 불청객, '텐트 결로 현상' 완벽 이해와 관리법",
+        "url": "https://docs.channel.io/7bc67b61/ko/articles/%EC%BA%A0%ED%95%91%EC%9D%98-%EB%B6%88%EC%B2%AD%EA%B0%9D-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%ED%98%84%EC%83%81-%EC%99%84%EB%B2%BD-%EC%9D%B4%ED%95%B4%EC%99%80-%EA%B4%80%EB%A6%AC%EB%B2%95-7caaa305"
+      },
+      {
+        "rank": 3,
+        "title": "추운 날씨 캠핑에서 텐트 결로 어떻게 해결해? : r/camping",
+        "url": "https://www.reddit.com/r/camping/comments/1g98kud/how_to_deal_with_condensation_in_tent_in_cold/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "텐트 결로현상의 원인과 해결법",
+        "url": "http://www.msrgear.co.kr/%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C%ED%98%84%EC%83%81%EC%9D%98-%EC%9B%90%EC%9D%B8%EA%B3%BC-%ED%95%B4%EA%B2%B0%EB%B2%95/"
+      },
+      {
+        "rank": 5,
+        "title": "겨울 텐트 결로, 왜 생기고 어떻게 줄일까 | 라운더 캠프",
+        "url": "https://camp.roundr.co.kr/content/tent-condensation-winter"
+      },
+      {
+        "rank": 6,
+        "title": "텐트 천 내부에 결로가 생기는 것을 방지하기 위해 ...",
+        "url": "https://www.quora.com/How-can-you-properly-ventilate-a-tents-to-prevent-condensation-buildup-inside-the-tent-fabric"
+      },
+      {
+        "rank": 7,
+        "title": "결로는 자연스러운 겁니다. - 이것 아세요?",
+        "url": "https://m.cafe.daum.net/howtocamp/NclZ/35?listURI=%2Fhowtocamp%2FNclZ"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "camp",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "캠핑 텐트 안쪽 결로 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "텐트 안의 불청객, 결로",
+        "url": "https://m.blog.naver.com/uinter1/220330705221"
+      },
+      {
+        "rank": 2,
+        "title": "추운 날씨 캠핑에서 텐트 결로 어떻게 해결해? : r/camping",
+        "url": "https://www.reddit.com/r/camping/comments/1g98kud/how_to_deal_with_condensation_in_tent_in_cold/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "레다의 겨울 캠핑 팁 - 텐트 결로 줄이는 방법 5가지 : 네이버 블로그",
+        "url": "https://m.blog.naver.com/laeda/222161542355"
+      },
+      {
+        "rank": 4,
+        "title": "캠핑의 불청객, '텐트 결로 현상' 완벽 이해와 관리법",
+        "url": "https://docs.channel.io/7bc67b61/ko/articles/%EC%BA%A0%ED%95%91%EC%9D%98-%EB%B6%88%EC%B2%AD%EA%B0%9D-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%ED%98%84%EC%83%81-%EC%99%84%EB%B2%BD-%EC%9D%B4%ED%95%B4%EC%99%80-%EA%B4%80%EB%A6%AC%EB%B2%95-7caaa305"
+      },
+      {
+        "rank": 5,
+        "title": "캠핑 텐트 결로 왜 생길까? 내부 물방울·환기·습기 제거방법 총정리",
+        "url": "https://mikishome.com/entry/%EC%BA%A0%ED%95%91-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%EC%99%9C-%EC%83%9D%EA%B8%B8%EA%B9%8C-%EB%82%B4%EB%B6%80-%EB%AC%BC%EB%B0%A9%EC%9A%B8%C2%B7%ED%99%98%EA%B8%B0%C2%B7%EC%8A%B5%EA%B8%B0-%EC%A0%9C%EA%B1%B0%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      },
+      {
+        "rank": 6,
+        "title": "결로는 자연스러운 겁니다. - 이것 아세요?",
+        "url": "https://m.cafe.daum.net/howtocamp/NclZ/35?listURI=%2Fhowtocamp%2FNclZ"
+      },
+      {
+        "rank": 7,
+        "title": "비가 안 왔는데 텐트 안은 왜 젖을까 — 결로를 줄이는 캠핑의 ...",
+        "url": "https://workwear21.com/contents/6273"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "camp",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "캠핑 텐트 안쪽 결로",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "[HELinsight] 많이들 아시는 텐트 결로의 이유",
+        "url": "https://cafe.naver.com/helinoxcrew/338092"
+      },
+      {
+        "rank": 2,
+        "title": "텐트 결로",
+        "url": "https://cafe.naver.com/campingfirst/3411677"
+      },
+      {
+        "rank": 3,
+        "title": "겨울 캠핑 때 텐트 안 결로 줄이는 방법 있을까요",
+        "url": "https://kin.naver.com/qna/detail.naver?dirId=100508&docId=496193819"
+      },
+      {
+        "rank": 4,
+        "title": "③ 이너텐트가 있으면 꼭 치세요. 습기를 1차로 막아 결로가 이너 안쪽에 맺히고, 아침에 이너만 털면 됩니다. ④ 텐트 안 화기 난로는 권하지 않습니다. 일산화탄소 중독과 화재 위험이 있어서, 숙면용으로는 전기 있는 사이트에서 전기매트를 쓰는 쪽이 안전합니다. 1인용 기준 소비전력은 전",
+        "url": "https://kin.naver.com/qna/detail.naver?answerNo=2&dirId=100508&docId=496193819"
+      },
+      {
+        "rank": 5,
+        "title": "해외에어텐트 면텐트 면에어텐트 자동텐트 결로에강한텐트",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=60392522454&cat_id=50002651"
+      },
+      {
+        "rank": 6,
+        "title": "해외에어텐트 면텐트 면에어텐트 자동텐트 결로에강한텐트",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=60084624057&cat_id=50002651"
+      },
+      {
+        "rank": 7,
+        "title": "사계절 캠핑 텐트 타프 방수 텐트 결로방지 야외",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=90831244620&cat_id=50002651"
+      },
+      {
+        "rank": 8,
+        "title": "Bllueme",
+        "url": "https://smartstore.naver.com/inflow/outlink/url?url=https%3A%2F%2Fsmartstore.naver.com%2Fbllueme_%3Fnl-ts-pid%3DjxlvWwqX6IdsslGfaG4-470891%26tr%3Dslsmn"
+      },
+      {
+        "rank": 9,
+        "title": "국산 캠핑 캐빈 텐트 + 결로방지 라이너 1EA",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=59494381399&cat_id=50002651"
+      },
+      {
+        "rank": 10,
+        "title": "국산 캠핑 캐빈 텐트 + 결로방지 라이너 1EA",
+        "url": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=58834045998&cat_id=50002651"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "camp",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "캠핑 텐트 안쪽 결로 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "겨울 캠핑 텐트 결로, 왜 생길까? 습기 관리와 철수 후 건조법",
+        "url": "https://blog.naver.com/sorotpick/224470377551"
+      },
+      {
+        "rank": 2,
+        "title": "겨울 캠핑 텐트 결로, 환기창 여는 법부터 철수 뒤 말리기까지",
+        "url": "https://blog.naver.com/star_cart/224507430247"
+      },
+      {
+        "rank": 3,
+        "title": "텐트 결로 원인과 해결방법, 아침마다 물 뚝뚝 떨어졌던 캠핑 경험 배배캠핑",
+        "url": "https://baebaecamping.com/posts/6015fc73-009e-4446-80e4-6f5b5c856904"
+      },
+      {
+        "rank": 4,
+        "title": "겨울 캠핑 텐트 결로 원인과 예방법, 아침마다 텐트가 젖는 이유",
+        "url": "https://blog.naver.com/karis32/224498157452"
+      },
+      {
+        "rank": 5,
+        "title": "텐트 결로 줄이는 법 5가지｜가을 캠핑 환기·철수 후 건조",
+        "url": "https://blog.naver.com/ford22410/224447385814"
+      },
+      {
+        "rank": 6,
+        "title": "[눈코의 캠생아 생존기 #04] 가을 캠핑 텐트 결로 원인과 아파트 베란다 건조 꿀팁: 앞뒤 문 살짝 열....",
+        "url": "https://blog.naver.com/noon_ko/224446282897"
+      },
+      {
+        "rank": 7,
+        "title": "겨울 캠핑에서 결로와 습기를 줄이며 쾌적하게 머물렀던 경험",
+        "url": "https://blog.naver.com/onechamp1/224499903269"
+      },
+      {
+        "rank": 8,
+        "title": "겨울 캠핑 결로 줄이는 환기와 바닥 세팅 직접 시행착오 겪고 바꾼 방법",
+        "url": "https://blog.naver.com/maxi1997/224481091729"
+      },
+      {
+        "rank": 9,
+        "title": "캠핑 철수할 때 결로 맺힌 텐트 스킨 마른 타월로 1차 닦아내고 곰팡이 막은 살림기",
+        "url": "https://blog.naver.com/stayinggood/224437652455"
+      },
+      {
+        "rank": 10,
+        "title": "겨울캠핑 텐트 결로 줄이는 법｜아침에 텐트 안이 젖는 이유와 대처법",
+        "url": "https://blog.naver.com/jjuniy80/224462178452"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "camp",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "캠핑 텐트 안쪽 결로",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "텐트 결로현상 차단 및 줄이는 방법 - 네이버 블로그",
+        "url": "https://m.blog.naver.com/laeda/221963704745"
+      },
+      {
+        "rank": 2,
+        "title": "캠핑의 불청객, '텐트 결로 현상' 완벽 이해와 관리법",
+        "url": "https://docs.channel.io/7bc67b61/ko/articles/%EC%BA%A0%ED%95%91%EC%9D%98-%EB%B6%88%EC%B2%AD%EA%B0%9D-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%ED%98%84%EC%83%81-%EC%99%84%EB%B2%BD-%EC%9D%B4%ED%95%B4%EC%99%80-%EA%B4%80%EB%A6%AC%EB%B2%95-7caaa305"
+      },
+      {
+        "rank": 3,
+        "title": "추운 날씨 캠핑에서 텐트 결로 어떻게 해결해? : r/camping",
+        "url": "https://www.reddit.com/r/camping/comments/1g98kud/how_to_deal_with_condensation_in_tent_in_cold/?tl=ko"
+      },
+      {
+        "rank": 4,
+        "title": "텐트 결로현상의 원인과 해결법",
+        "url": "http://www.msrgear.co.kr/%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C%ED%98%84%EC%83%81%EC%9D%98-%EC%9B%90%EC%9D%B8%EA%B3%BC-%ED%95%B4%EA%B2%B0%EB%B2%95/"
+      },
+      {
+        "rank": 5,
+        "title": "겨울 텐트 결로, 왜 생기고 어떻게 줄일까 | 라운더 캠프",
+        "url": "https://camp.roundr.co.kr/content/tent-condensation-winter"
+      },
+      {
+        "rank": 6,
+        "title": "텐트 천 내부에 결로가 생기는 것을 방지하기 위해 ...",
+        "url": "https://www.quora.com/How-can-you-properly-ventilate-a-tents-to-prevent-condensation-buildup-inside-the-tent-fabric"
+      },
+      {
+        "rank": 7,
+        "title": "결로는 자연스러운 겁니다. - 이것 아세요?",
+        "url": "https://m.cafe.daum.net/howtocamp/NclZ/35?listURI=%2Fhowtocamp%2FNclZ"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "camp",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "캠핑 텐트 안쪽 결로 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "텐트 안의 불청객, 결로",
+        "url": "https://m.blog.naver.com/uinter1/220330705221"
+      },
+      {
+        "rank": 2,
+        "title": "추운 날씨 캠핑에서 텐트 결로 어떻게 해결해? : r/camping",
+        "url": "https://www.reddit.com/r/camping/comments/1g98kud/how_to_deal_with_condensation_in_tent_in_cold/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "레다의 겨울 캠핑 팁 - 텐트 결로 줄이는 방법 5가지 : 네이버 블로그",
+        "url": "https://m.blog.naver.com/laeda/222161542355"
+      },
+      {
+        "rank": 4,
+        "title": "캠핑의 불청객, '텐트 결로 현상' 완벽 이해와 관리법",
+        "url": "https://docs.channel.io/7bc67b61/ko/articles/%EC%BA%A0%ED%95%91%EC%9D%98-%EB%B6%88%EC%B2%AD%EA%B0%9D-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%ED%98%84%EC%83%81-%EC%99%84%EB%B2%BD-%EC%9D%B4%ED%95%B4%EC%99%80-%EA%B4%80%EB%A6%AC%EB%B2%95-7caaa305"
+      },
+      {
+        "rank": 5,
+        "title": "캠핑 텐트 결로 왜 생길까? 내부 물방울·환기·습기 제거방법 총정리",
+        "url": "https://mikishome.com/entry/%EC%BA%A0%ED%95%91-%ED%85%90%ED%8A%B8-%EA%B2%B0%EB%A1%9C-%EC%99%9C-%EC%83%9D%EA%B8%B8%EA%B9%8C-%EB%82%B4%EB%B6%80-%EB%AC%BC%EB%B0%A9%EC%9A%B8%C2%B7%ED%99%98%EA%B8%B0%C2%B7%EC%8A%B5%EA%B8%B0-%EC%A0%9C%EA%B1%B0%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      },
+      {
+        "rank": 6,
+        "title": "결로는 자연스러운 겁니다. - 이것 아세요?",
+        "url": "https://m.cafe.daum.net/howtocamp/NclZ/35?listURI=%2Fhowtocamp%2FNclZ"
+      },
+      {
+        "rank": 7,
+        "title": "비가 안 왔는데 텐트 안은 왜 젖을까 — 결로를 줄이는 캠핑의 ...",
+        "url": "https://workwear21.com/contents/6273"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "dye",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "집에서 옷 검은색 염색",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "지니위시s 님의 라이프스타일",
+        "url": "https://contents.ohou.se/contents/card_collections/1011061585"
+      },
+      {
+        "rank": 2,
+        "title": "검은색 옷 염색에 대한 모든 것: 옷 검은색 염색 방법, 추천 제품, 팁과 트렌드",
+        "url": "https://ko.aliexpress.com/s/wiki-ssr/article/%EC%98%B7-%EA%B2%80%EC%9D%80%EC%83%89-%EC%97%BC%EC%83%89"
+      },
+      {
+        "rank": 3,
+        "title": "김신영 옷염색약 뭐야? 집에서 직접 염색하는 방법까지",
+        "url": "https://blog.naver.com/anzu_zip/224486895195"
+      },
+      {
+        "rank": 4,
+        "title": "검은옷 락스 복구, 얼룩이 번진 뒤 염색해도 될까",
+        "url": "https://blog.naver.com/kimcne75/224486209590"
+      },
+      {
+        "rank": 5,
+        "title": "[고양시] 크롬하츠 후드집업 염색 | 검은색 옷 햇빛 변색 및 탈색 복원",
+        "url": "https://blog.naver.com/bfellastudio86/224494315713"
+      },
+      {
+        "rank": 6,
+        "title": "색이 바래서 못 입던 검은 옷, 다시 염색해 보고 싶으신가요? #옷염색...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 7,
+        "title": "조회 253",
+        "url": "https://clip.naver.com/@sosohome_"
+      },
+      {
+        "rank": 8,
+        "title": "디마크 l Dmark",
+        "url": "https://clip.naver.com/@dmark_story"
+      },
+      {
+        "rank": 9,
+        "title": "10.07",
+        "url": "https://clip.naver.com/@gguldam_shop"
+      },
+      {
+        "rank": 10,
+        "title": "10.12",
+        "url": "https://clip.naver.com/@rocketjoybox87"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "dye",
+    "arm": "naver",
+    "portal": "naver",
+    "channel": "integrated",
+    "query": "집에서 옷 검은색 염색 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "검은 염료로 옷을 재탄생시킨 내 경험, 정말 효과가 있을까?",
+        "url": "https://ko.aliexpress.com/s/wiki-ssr/article/%EA%B2%80%EC%9D%80-%EC%97%BC%EB%A3%8C"
+      },
+      {
+        "rank": 2,
+        "title": "지니위시s 님의 라이프스타일",
+        "url": "https://contents.ohou.se/contents/card_collections/1011061585"
+      },
+      {
+        "rank": 3,
+        "title": "검은색 염료로 옷을 완벽히 재탄생시킨 내 경험과 실전 가이드",
+        "url": "https://ko.aliexpress.com/s/wiki-ssr/article/%EA%B2%80%EC%9D%80%EC%83%89-%EC%97%BC%EB%A3%8C"
+      },
+      {
+        "rank": 4,
+        "title": "Rit 염색 키트 (검정) 옷감 복원 페인트 화방용품 공예용염료",
+        "url": "https://blog.naver.com/srogtg496519_ts/224436753058"
+      },
+      {
+        "rank": 5,
+        "title": "Rit 염색 키트 (검정) 옷감 복원 페인트 화방용품 공예용염료",
+        "url": "https://blog.naver.com/yzwsontai11409_yk/224474636193"
+      },
+      {
+        "rank": 6,
+        "title": "색이 바래서 못 입던 검은 옷, 다시 염색해 보고 싶으신가요? #옷염색...",
+        "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP"
+      },
+      {
+        "rank": 7,
+        "title": "조회 253",
+        "url": "https://clip.naver.com/@sosohome_"
+      },
+      {
+        "rank": 8,
+        "title": "디마크 l Dmark",
+        "url": "https://clip.naver.com/@dmark_story"
+      },
+      {
+        "rank": 9,
+        "title": "집템zip",
+        "url": "https://clip.naver.com/@deoreborn"
+      },
+      {
+        "rank": 10,
+        "title": "패딩염색 #옷색복원... 페브릭마카후기... 생활꿀팁 #집에서옷관리...",
+        "url": "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&recType=CLIP_PC"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  },
+  {
+    "case": "dye",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "집에서 옷 검은색 염색",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "색바랜 검정색옷 다이론염색약으로 복구해봤어요",
+        "url": "https://blog.naver.com/vmflepa13/223108990502"
+      },
+      {
+        "rank": 2,
+        "title": "집에서 천염색약을 이용해 옷을 검은색으로 염색하는 가장 ...",
+        "url": "https://www.quora.com/What-is-the-easiest-way-to-dye-clothes-black-at-home-using-fabric-dye"
+      },
+      {
+        "rank": 3,
+        "title": "염색약 없이 검은색으로 옷 염색하는 법 (이미지 포함)",
+        "url": "https://ko.wikihow.com/%EC%97%BC%EC%83%89%EC%95%BD-%EC%97%86%EC%9D%B4-%EA%B2%80%EC%9D%80%EC%83%89%EC%9C%BC%EB%A1%9C-%EC%98%B7-%EC%97%BC%EC%83%89%ED%95%98%EB%8A%94-%EB%B2%95"
+      },
+      {
+        "rank": 4,
+        "title": "r/howto - 셔츠를 \"진짜\" 검은색으로 염색하는 방법?",
+        "url": "https://www.reddit.com/r/howto/comments/1n0dflc/how_to_dye_a_shirt_true_black/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "집에서 옷감염색하기 (다이론염색약) _ 1탄 - 네이버 블로그",
+        "url": "https://m.blog.naver.com/jhehdh/220711882007"
+      },
+      {
+        "rank": 6,
+        "title": "색 바랜 검은색 옷, 염색할 수 있을까요?",
+        "url": "https://www.82cook.com/entiz/read.php?bn=35&num=901169&page=6424"
+      },
+      {
+        "rank": 7,
+        "title": "쿠팡이 추천하는 검정 옷염색약 관련 혜택과 특가",
+        "url": "https://www.coupang.com/np/search?q=%EA%B2%80%EC%A0%95%20%EC%98%B7%EC%97%BC%EC%83%89%EC%95%BD"
+      },
+      {
+        "rank": 8,
+        "title": "의류 염색 셀프 도전기 :: 다이론 염색약 - 수줍은 Paeonia",
+        "url": "https://paeoniaa.tistory.com/4"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "dye",
+    "arm": "adaptive",
+    "portal": "google",
+    "channel": "web",
+    "query": "집에서 옷 검은색 염색 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "색바랜 검은옷 다이론 멀티염료로 염색해본 후기",
+        "url": "https://blog.naver.com/aos37/223924377858"
+      },
+      {
+        "rank": 2,
+        "title": "혹시 옷을 직접 검은색으로 염색해 본 경험 있는 사람 있어?",
+        "url": "https://www.reddit.com/r/AusFemaleFashion/comments/y5swr6/does_anyone_here_have_any_experience_with_dying/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "색바랜 검정색옷 다이론염색약으로 복구해봤어요",
+        "url": "https://blog.naver.com/vmflepa13/223108990502"
+      },
+      {
+        "rank": 4,
+        "title": "[다이론 멀티염료] 색 바랜 검정옷 셀프 염색 성공 후기",
+        "url": "https://wifeview.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EB%A1%A0-%EB%A9%80%ED%8B%B0%EC%97%BC%EB%A3%8C-%EC%83%89-%EB%B0%94%EB%9E%9C-%EA%B2%80%EC%A0%95%EC%98%B7-%EC%85%80%ED%94%84-%EC%97%BC%EC%83%89-%EC%84%B1%EA%B3%B5-%ED%9B%84%EA%B8%B0"
+      },
+      {
+        "rank": 5,
+        "title": "의류 염색 셀프 도전기 :: 다이론 염색약 - 수줍은 Paeonia",
+        "url": "https://paeoniaa.tistory.com/4"
+      },
+      {
+        "rank": 6,
+        "title": "검은옷 탈색, 변색, 물빠짐 다이론 염료 사용후기(Feat.스톤 ...",
+        "url": "https://m.blog.naver.com/190329/223334667566"
+      },
+      {
+        "rank": 7,
+        "title": "첨으로 집에서 염색중이에요.너무 힘들어요ㅠㅠㅠ",
+        "url": "https://www.82cook.com/entiz/read.php?bn=15&num=1622090"
+      },
+      {
+        "rank": 8,
+        "title": "[자취꿀팁] 다이론 멀티염료로 옷 염색하기. 파는곳/ 사용법 / 후기",
+        "url": "https://mmjardin.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EB%A1%A0-%EB%A9%80%ED%8B%B0%EC%97%BC%EB%A3%8C%EB%A1%9C-%EC%98%B7-%EC%97%BC%EC%83%89%ED%95%98%EA%B8%B0-%ED%8C%8C%EB%8A%94%EA%B3%B3-%EC%82%AC%EC%9A%A9%EB%B2%95-%ED%9B%84%EA%B8%B0"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "production-broad-google"
+  },
+  {
+    "case": "dye",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "집에서 옷 검은색 염색",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "색바랜 검정색옷 다이론염색약으로 복구해봤어요",
+        "url": "https://blog.naver.com/vmflepa13/223108990502"
+      },
+      {
+        "rank": 2,
+        "title": "집에서 천염색약을 이용해 옷을 검은색으로 염색하는 가장 ...",
+        "url": "https://www.quora.com/What-is-the-easiest-way-to-dye-clothes-black-at-home-using-fabric-dye"
+      },
+      {
+        "rank": 3,
+        "title": "염색약 없이 검은색으로 옷 염색하는 법 (이미지 포함)",
+        "url": "https://ko.wikihow.com/%EC%97%BC%EC%83%89%EC%95%BD-%EC%97%86%EC%9D%B4-%EA%B2%80%EC%9D%80%EC%83%89%EC%9C%BC%EB%A1%9C-%EC%98%B7-%EC%97%BC%EC%83%89%ED%95%98%EB%8A%94-%EB%B2%95"
+      },
+      {
+        "rank": 4,
+        "title": "r/howto - 셔츠를 \"진짜\" 검은색으로 염색하는 방법?",
+        "url": "https://www.reddit.com/r/howto/comments/1n0dflc/how_to_dye_a_shirt_true_black/?tl=ko"
+      },
+      {
+        "rank": 5,
+        "title": "집에서 옷감염색하기 (다이론염색약) _ 1탄 - 네이버 블로그",
+        "url": "https://m.blog.naver.com/jhehdh/220711882007"
+      },
+      {
+        "rank": 6,
+        "title": "색 바랜 검은색 옷, 염색할 수 있을까요?",
+        "url": "https://www.82cook.com/entiz/read.php?bn=35&num=901169&page=6424"
+      },
+      {
+        "rank": 7,
+        "title": "쿠팡이 추천하는 검정 옷염색약 관련 혜택과 특가",
+        "url": "https://www.coupang.com/np/search?q=%EA%B2%80%EC%A0%95%20%EC%98%B7%EC%97%BC%EC%83%89%EC%95%BD"
+      },
+      {
+        "rank": 8,
+        "title": "의류 염색 셀프 도전기 :: 다이론 염색약 - 수줍은 Paeonia",
+        "url": "https://paeoniaa.tistory.com/4"
+      }
+    ],
+    "step": 0,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "first"
+  },
+  {
+    "case": "dye",
+    "arm": "google",
+    "portal": "google",
+    "channel": "web",
+    "query": "집에서 옷 검은색 염색 후기",
+    "verified": true,
+    "results": [
+      {
+        "rank": 1,
+        "title": "색바랜 검은옷 다이론 멀티염료로 염색해본 후기",
+        "url": "https://blog.naver.com/aos37/223924377858"
+      },
+      {
+        "rank": 2,
+        "title": "혹시 옷을 직접 검은색으로 염색해 본 경험 있는 사람 있어?",
+        "url": "https://www.reddit.com/r/AusFemaleFashion/comments/y5swr6/does_anyone_here_have_any_experience_with_dying/?tl=ko"
+      },
+      {
+        "rank": 3,
+        "title": "색바랜 검정색옷 다이론염색약으로 복구해봤어요",
+        "url": "https://blog.naver.com/vmflepa13/223108990502"
+      },
+      {
+        "rank": 4,
+        "title": "[다이론 멀티염료] 색 바랜 검정옷 셀프 염색 성공 후기",
+        "url": "https://wifeview.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EB%A1%A0-%EB%A9%80%ED%8B%B0%EC%97%BC%EB%A3%8C-%EC%83%89-%EB%B0%94%EB%9E%9C-%EA%B2%80%EC%A0%95%EC%98%B7-%EC%85%80%ED%94%84-%EC%97%BC%EC%83%89-%EC%84%B1%EA%B3%B5-%ED%9B%84%EA%B8%B0"
+      },
+      {
+        "rank": 5,
+        "title": "의류 염색 셀프 도전기 :: 다이론 염색약 - 수줍은 Paeonia",
+        "url": "https://paeoniaa.tistory.com/4"
+      },
+      {
+        "rank": 6,
+        "title": "검은옷 탈색, 변색, 물빠짐 다이론 염료 사용후기(Feat.스톤 ...",
+        "url": "https://m.blog.naver.com/190329/223334667566"
+      },
+      {
+        "rank": 7,
+        "title": "첨으로 집에서 염색중이에요.너무 힘들어요ㅠㅠㅠ",
+        "url": "https://www.82cook.com/entiz/read.php?bn=15&num=1622090"
+      },
+      {
+        "rank": 8,
+        "title": "[자취꿀팁] 다이론 멀티염료로 옷 염색하기. 파는곳/ 사용법 / 후기",
+        "url": "https://mmjardin.tistory.com/entry/%EB%8B%A4%EC%9D%B4%EB%A1%A0-%EB%A9%80%ED%8B%B0%EC%97%BC%EB%A3%8C%EB%A1%9C-%EC%98%B7-%EC%97%BC%EC%83%89%ED%95%98%EA%B8%B0-%ED%8C%8C%EB%8A%94%EA%B3%B3-%EC%82%AC%EC%9A%A9%EB%B2%95-%ED%9B%84%EA%B8%B0"
+      }
+    ],
+    "step": 1,
+    "status": "applied",
+    "verification": "rendered-query",
+    "decision": "baseline"
+  }
+]

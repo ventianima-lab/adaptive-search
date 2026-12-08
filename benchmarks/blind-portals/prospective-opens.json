@@ -1,0 +1,434 @@
+[
+  {
+    "id": "42361239493417",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://www.korail.com/ticket/guest/lost/recover",
+    "arm": "google",
+    "case": "train",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "16f4e0d603fee3",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://blog.naver.com/yerinnnn/222962973728",
+    "arm": "google",
+    "case": "train",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "8da66237006e81",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://www.korail.com/ticket/guest/lost/register",
+    "arm": "naver",
+    "case": "train",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "547535d71b7f56",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://blog.naver.com/wkdwogns2345/224469578050",
+    "arm": "naver",
+    "case": "train",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "74bd82a58bd9b2",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://blog.naver.com/yerinnnn/222962973728",
+    "arm": "adaptive",
+    "case": "train",
+    "step": 1,
+    "slot": 0
+  },
+  {
+    "id": "e3c37369d7b6ad",
+    "question": "KTX에서 잃어버린 자기 물건을 본인이 되찾았는가",
+    "url": "https://qbqbqb.tistory.com/300",
+    "arm": "adaptive",
+    "case": "train",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "0cf87c40f6d953",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0",
+    "arm": "google",
+    "case": "knit",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "17b5d1de7c155a",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://www.reddit.com/r/knitting/comments/11pf77e/hi_fellow_knitters_will_a_garment_keep_on/?tl=ko",
+    "arm": "google",
+    "case": "knit",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "26e261400dcf00",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://blog.naver.com/studio1319_/224458837392",
+    "arm": "naver",
+    "case": "knit",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "bf39070eb28f30",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://blog.naver.com/hapmaum/224476171420",
+    "arm": "naver",
+    "case": "knit",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "60474f2f015a0b",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://miso.kr/blog/thread/%EB%9C%A8%EA%B0%9C%EC%A7%88-%EC%A4%84%EC%96%B4%EB%93%A6-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0",
+    "arm": "adaptive",
+    "case": "knit",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "3e822a60e6636d",
+    "question": "작성자가 자기가 뜬 니트를 세탁한 뒤 실제로 줄어든 것을 확인했는가",
+    "url": "https://m.blog.naver.com/pdmho92/224426748908",
+    "arm": "adaptive",
+    "case": "knit",
+    "step": 0,
+    "slot": 1
+  },
+  {
+    "id": "882bbdec271600",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://m.blog.naver.com/seikei77/222890231392",
+    "arm": "google",
+    "case": "run",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "aa801f9e542d9d",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://blog.naver.com/trlove0205/224247612362?viewType=pc",
+    "arm": "google",
+    "case": "run",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "4b2d748c062733",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://in.naver.com/kerrykwak/topic/1001985193102336",
+    "arm": "naver",
+    "case": "run",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "bee2a64214aaa9",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://m.naver.com/shorts/?mediaType=VOD&recType=CLIP_SEARCH&serviceType=CLIP",
+    "arm": "naver",
+    "case": "run",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "6b13aac6b1570d",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://blog.naver.com/byyeoul/224502610363",
+    "arm": "adaptive",
+    "case": "run",
+    "step": 1,
+    "slot": 0
+  },
+  {
+    "id": "32e9b95708ed77",
+    "question": "작성자가 처음 출전한 하프마라톤에서 결승선을 통과했는가",
+    "url": "https://www.reddit.com/r/Marathon_Training/comments/1t75flw/ran_my_first_half_marathon_in_2_hours_and_20/?tl=ko",
+    "arm": "adaptive",
+    "case": "run",
+    "step": 0,
+    "slot": 1
+  },
+  {
+    "id": "5105b800bdfef6",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://m.blog.naver.com/nadreampine/223380171119",
+    "arm": "google",
+    "case": "orchid",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "d698371c72c312",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://www.reddit.com/r/orchids/comments/1sekz38/orchid_hasnt_rebloomed/?tl=ko",
+    "arm": "google",
+    "case": "orchid",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "39e9f2473431a0",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://blog.naver.com/jssmsh3/224493348858",
+    "arm": "naver",
+    "case": "orchid",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "57fc9ee52ffcd1",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://blog.naver.com/sunnypots/224395089541",
+    "arm": "naver",
+    "case": "orchid",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "bc70fd401ae802",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://m.blog.naver.com/nadreampine/223380171119",
+    "arm": "adaptive",
+    "case": "orchid",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "70fcd4186166b9",
+    "question": "작성자가 집에서 키우던 호접란에 새 꽃대가 나서 다시 꽃이 핀 것을 직접 보았는가",
+    "url": "https://blog.naver.com/jangbogo12/222323538334?viewType=pc",
+    "arm": "adaptive",
+    "case": "orchid",
+    "step": 0,
+    "slot": 1
+  },
+  {
+    "id": "326be62de9ee3d",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://www.aladin.co.kr/shop/usedshop/wc2c_guide.aspx",
+    "arm": "google",
+    "case": "book",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "e788c4ec5b0126",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://blog.naver.com/bests2u/223457674088?viewType=pc",
+    "arm": "google",
+    "case": "book",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "2f78e6ca8a5a17",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://blog.naver.com/asmlove8/224493668836",
+    "arm": "naver",
+    "case": "book",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "b80b43b46662ff",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://blog.naver.com/okuimasami/224387805849",
+    "arm": "naver",
+    "case": "book",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "46658e23dd665c",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://www.aladin.co.kr/shop/usedshop/wc2c_guide.aspx",
+    "arm": "adaptive",
+    "case": "book",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "2ca3c2933bd488",
+    "question": "작성자가 자기 중고책을 온라인으로 매입 신청하고 정산금이나 예치금을 실제로 받았는가",
+    "url": "https://blog.naver.com/bests2u/223457674088?viewType=pc",
+    "arm": "adaptive",
+    "case": "book",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "ae2deb137599c8",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://khjj12.tistory.com/165",
+    "arm": "google",
+    "case": "keyboard",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "18eaa4897fcd9d",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://dpg.danawa.com/mobile/community/view?boardSeq=11&listSeq=5581446",
+    "arm": "google",
+    "case": "keyboard",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "f496abd2bd5647",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://blog.naver.com/oyabung0612/224441079108",
+    "arm": "naver",
+    "case": "keyboard",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "7a18e858a917b6",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://blog.naver.com/skywon65/224407213779",
+    "arm": "naver",
+    "case": "keyboard",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "36c94bb7be97c3",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://khjj12.tistory.com/165",
+    "arm": "adaptive",
+    "case": "keyboard",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "97631df7925c8d",
+    "question": "작성자가 자기 기계식 키보드에서 채터링이나 중복 입력을 겪고 스위치를 바꾼 뒤 결과를 확인했는가",
+    "url": "https://dpg.danawa.com/mobile/community/view?boardSeq=11&listSeq=5581446",
+    "arm": "adaptive",
+    "case": "keyboard",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "d40f377c108ce6",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://m.blog.naver.com/laeda/221963704745",
+    "arm": "google",
+    "case": "camp",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "470a5eddfe0318",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://m.blog.naver.com/uinter1/220330705221",
+    "arm": "google",
+    "case": "camp",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "dd16ff958283ac",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://cafe.naver.com/helinoxcrew/338092",
+    "arm": "naver",
+    "case": "camp",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "deae8342729cb3",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://blog.naver.com/sorotpick/224470377551",
+    "arm": "naver",
+    "case": "camp",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "cc4e1d46fa5b2f",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://m.blog.naver.com/laeda/221963704745",
+    "arm": "adaptive",
+    "case": "camp",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "af930b7bf66eb1",
+    "question": "작성자가 직접 캠핑한 밤에 텐트 안쪽에 결로가 생긴 것을 관찰했는가",
+    "url": "https://m.blog.naver.com/uinter1/220330705221",
+    "arm": "adaptive",
+    "case": "camp",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "e06b7e71e94b57",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://blog.naver.com/vmflepa13/223108990502",
+    "arm": "google",
+    "case": "dye",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "91d34d382450a5",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://blog.naver.com/aos37/223924377858",
+    "arm": "google",
+    "case": "dye",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "df4adf51744843",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://contents.ohou.se/contents/card_collections/1011061585",
+    "arm": "naver",
+    "case": "dye",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "462a7ce907c740",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://ko.aliexpress.com/s/wiki-ssr/article/%EA%B2%80%EC%9D%80-%EC%97%BC%EB%A3%8C",
+    "arm": "naver",
+    "case": "dye",
+    "step": 1,
+    "slot": 1
+  },
+  {
+    "id": "efea4ea380ecea",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://blog.naver.com/vmflepa13/223108990502",
+    "arm": "adaptive",
+    "case": "dye",
+    "step": 0,
+    "slot": 0
+  },
+  {
+    "id": "187e6c2503d155",
+    "question": "작성자가 자기 옷을 집에서 직접 검은색으로 염색하고 나온 색을 확인했는가",
+    "url": "https://m.blog.naver.com/190329/223334667566",
+    "arm": "adaptive",
+    "case": "dye",
+    "step": 1,
+    "slot": 1
+  }
+]
