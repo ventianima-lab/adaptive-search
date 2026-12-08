@@ -1,0 +1,338 @@
+[
+  {
+    "id": "b72d503bae1fe2",
+    "case": "esim",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "4288cc0b1e2bc3",
+    "case": "esim",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "c9de06d2ccc3ef",
+    "case": "esim",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "68bab036315971",
+    "case": "esim",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "aa596a7c2e525c",
+    "case": "esim",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "de16b8e80aa584",
+    "case": "esim",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "64575637c9eb34",
+    "case": "desk",
+    "arm": "google",
+    "slot": 0,
+    "status": "navigation-error"
+  },
+  {
+    "id": "d7eee56d25ed2a",
+    "case": "desk",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-unverified"
+  },
+  {
+    "id": "bb1b3d5a4acb06",
+    "case": "desk",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "83f752f6246bf8",
+    "case": "desk",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "3916ad0af4c25f",
+    "case": "desk",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-unverified"
+  },
+  {
+    "id": "3c861a7cb1f2e8",
+    "case": "desk",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "dbe91e238f4bdd",
+    "case": "hair",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "71eb6c9695cdb3",
+    "case": "hair",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "c70326e91402f5",
+    "case": "hair",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-unverified"
+  },
+  {
+    "id": "0e212c8a04c069",
+    "case": "hair",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "528463d5ed07a2",
+    "case": "hair",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "fa1142a1755f47",
+    "case": "hair",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "bc7f9276109a15",
+    "case": "scope",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "a8828fabcae3fb",
+    "case": "scope",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "1cbd5b621bbf17",
+    "case": "scope",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "8d1a2bb0797403",
+    "case": "scope",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "689acdb9e2db02",
+    "case": "scope",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "8a7d3b9fa78dc2",
+    "case": "scope",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "492d5924cd5510",
+    "case": "sourdough",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-unverified"
+  },
+  {
+    "id": "8cc4c713f395c9",
+    "case": "sourdough",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "c7882d73153ec8",
+    "case": "sourdough",
+    "arm": "naver",
+    "slot": 0,
+    "status": "identity-unverified"
+  },
+  {
+    "id": "5c086de3191247",
+    "case": "sourdough",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-unverified"
+  },
+  {
+    "id": "19c0a642dffb89",
+    "case": "sourdough",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-unverified"
+  },
+  {
+    "id": "f7ae292b9fb64f",
+    "case": "sourdough",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "c338aa75217158",
+    "case": "shoes",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "78d8ed662790bf",
+    "case": "shoes",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "01c41f73322bf8",
+    "case": "shoes",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "9160c4406e99f8",
+    "case": "shoes",
+    "arm": "naver",
+    "slot": 1,
+    "status": "identity-unverified"
+  },
+  {
+    "id": "53075e86be360d",
+    "case": "shoes",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "a47a806dfdd727",
+    "case": "shoes",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "67ec6c981be280",
+    "case": "printer",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "31ee77559c5efc",
+    "case": "printer",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "5091c6e3cd5f59",
+    "case": "printer",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "231744957f8d96",
+    "case": "printer",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "966629dac034ec",
+    "case": "printer",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "cf25289fd8513d",
+    "case": "printer",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "44c4c2f874ec9b",
+    "case": "beetle",
+    "arm": "google",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "aa2881ac751428",
+    "case": "beetle",
+    "arm": "google",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "4c42e927f42220",
+    "case": "beetle",
+    "arm": "naver",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "3dabb6880c890b",
+    "case": "beetle",
+    "arm": "naver",
+    "slot": 1,
+    "status": "body-read"
+  },
+  {
+    "id": "ad9413b05823e4",
+    "case": "beetle",
+    "arm": "adaptive",
+    "slot": 0,
+    "status": "body-read"
+  },
+  {
+    "id": "5dcfb397bf1904",
+    "case": "beetle",
+    "arm": "adaptive",
+    "slot": 1,
+    "status": "body-unverified"
+  }
+]

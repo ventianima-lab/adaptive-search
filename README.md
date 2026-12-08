@@ -51,3 +51,5 @@ Codex에서 질문의 필수 조건을 유지하면서 검색어를 바꾸고, �
 저장소 루트에서 Python 단위 테스트는 `python -m unittest discover -s tests`, Node 테스트는 `node --test`로 실행한다. 검색 기록과 사용자 API 키는 공개 저장소 밖에서 관리한다.
 
 새 주제 8개에서 방식마다 두 번 검색하고 원문 두 건을 열었을 때 실제 후기가 확인된 횟수는 Google 기본 9/16, 네이버 통합 기본 6/16, 스킬 9/16이었다. [주제별 결과와 검색 누락 원인](benchmarks/blind-portals/README.md)
+
+12월 8일에는 밥솥·필름에서 빠졌던 원래 Google 후기를 복원하고 새 주제로 두 차례 실검색했다. 최종 버전의 별도 8개 주제에서 확인한 실제 후기는 스킬 8/16, Google 기본 7/16, 네이버 통합 기본 6/16이었다. [검색어부터 원문까지의 경로와 블라인드 비교](benchmarks/blind-portals/dec8-results.md)

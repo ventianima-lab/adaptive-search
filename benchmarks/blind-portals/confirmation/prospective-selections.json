@@ -1,0 +1,114 @@
+{
+  "esim": {
+    "google": [
+      "b72d503bae1fe2",
+      "4288cc0b1e2bc3"
+    ],
+    "naver": [
+      "c9de06d2ccc3ef",
+      "68bab036315971"
+    ],
+    "adaptive": [
+      "aa596a7c2e525c",
+      "de16b8e80aa584"
+    ]
+  },
+  "desk": {
+    "google": [
+      "64575637c9eb34",
+      "d7eee56d25ed2a"
+    ],
+    "naver": [
+      "bb1b3d5a4acb06",
+      "83f752f6246bf8"
+    ],
+    "adaptive": [
+      "3916ad0af4c25f",
+      "3c861a7cb1f2e8"
+    ]
+  },
+  "hair": {
+    "google": [
+      "dbe91e238f4bdd",
+      "71eb6c9695cdb3"
+    ],
+    "naver": [
+      "c70326e91402f5",
+      "0e212c8a04c069"
+    ],
+    "adaptive": [
+      "528463d5ed07a2",
+      "fa1142a1755f47"
+    ]
+  },
+  "scope": {
+    "google": [
+      "bc7f9276109a15",
+      "a8828fabcae3fb"
+    ],
+    "naver": [
+      "1cbd5b621bbf17",
+      "8d1a2bb0797403"
+    ],
+    "adaptive": [
+      "689acdb9e2db02",
+      "8a7d3b9fa78dc2"
+    ]
+  },
+  "sourdough": {
+    "google": [
+      "492d5924cd5510",
+      "8cc4c713f395c9"
+    ],
+    "naver": [
+      "c7882d73153ec8",
+      "5c086de3191247"
+    ],
+    "adaptive": [
+      "19c0a642dffb89",
+      "f7ae292b9fb64f"
+    ]
+  },
+  "shoes": {
+    "google": [
+      "c338aa75217158",
+      "78d8ed662790bf"
+    ],
+    "naver": [
+      "01c41f73322bf8",
+      "9160c4406e99f8"
+    ],
+    "adaptive": [
+      "53075e86be360d",
+      "a47a806dfdd727"
+    ]
+  },
+  "printer": {
+    "google": [
+      "67ec6c981be280",
+      "31ee77559c5efc"
+    ],
+    "naver": [
+      "5091c6e3cd5f59",
+      "231744957f8d96"
+    ],
+    "adaptive": [
+      "966629dac034ec",
+      "cf25289fd8513d"
+    ]
+  },
+  "beetle": {
+    "google": [
+      "44c4c2f874ec9b",
+      "aa2881ac751428"
+    ],
+    "naver": [
+      "4c42e927f42220",
+      "3dabb6880c890b"
+    ],
+    "adaptive": [
+      "ad9413b05823e4",
+      "5dcfb397bf1904"
+    ]
+  }
+}

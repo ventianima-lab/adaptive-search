@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "stage": "prospective",
+  "run": "prospective-dec8-final",
+  "suite": "confirm",
+  "collectorVersion": "prospective-rendered-v1",
+  "collectorFiles": {
+    "./run.mjs": "25fa0abddf8154a028c5dc20efcf9eee2833ddc265a8a5c3203c168e754fc1a7",
+    "./collect.mjs": "165b061f596881a020a07847d33dd5fcecbd0aef8ba3e31f8c6256464500f3f4",
+    "./prospective.mjs": "753fd4a0d0cae9cc134fabde41840444e5e9f9b36cfbab25da5a3a1aa476b16b",
+    "./read_pages.mjs": "0b50d67ca376625b340a4f894a4e8508f9f41b33f913e0407c48ca338f021bc8",
+    "./select_pages.py": "f4af616e1671eaa473b2ca4a5b6d0bc927976fd6dbf9a4adf1031588ac861a43",
+    "../blind/article_url.mjs": "cfc5edef9a241cc141e99183c76a03e4eb6fb06e6905606f6b1c16145c7cfbcd",
+    "../../scripts/korean_portals.mjs": "7c54754dfab937ff9698332eb605ad1be9248f829587b86fac4310ff81b8b344"
+  },
+  "searchPolicyVersion": "prospective-followup-cli-v1",
+  "followup": "production",
+  "casesSha256": "10c1477f3a89d8d650756eaa2f86e0e382f5d47ea8d6792c37d6508de1319cc6",
+  "protocolSha256": "124256626bd11a7489ddd8923a5d81f69ac1426d90d8ff06c6aefa7f242c6fdc",
+  "ranker": {
+    "source": "scripts/search_run.py",
+    "sha256": "4bc2abc9d2de285023a05380a3fd79c94a1b97daaab56d492c4008dcdb67f25a"
+  },
+  "captureSha256": "0c65db2a5406edfe4a86d83f7fb153d6b2ad8893270cc45a63d44067afae84c2",
+  "referralsSha256": "81a2fd22ad37ad66a06c79f88e98c1aa99e387809d1e63424f2efcf7a2e2d9ea"
+}
