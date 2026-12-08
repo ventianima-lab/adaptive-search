@@ -24,14 +24,15 @@ function followupPlanner(snapshot) {
   };
 }
 
-async function captureProspective(directory, name, followup) {
+async function captureProspective(directory, name, followup, suite) {
   const file = name => new URL(name, directory);
+  const inputPrefix = suite === "confirm" ? "prospective-confirm" : "prospective";
   const source = "../../scripts/search_run.py";
   const sources = ["./run.mjs", "./collect.mjs", "./prospective.mjs", "./read_pages.mjs", "./select_pages.py",
     "../blind/article_url.mjs", "../../scripts/korean_portals.mjs"];
   const [cases, protocol, ranker, collectorFiles] = await Promise.all([
-    readFile(new URL("./prospective-cases.json", import.meta.url)),
-    readFile(new URL("./prospective-protocol.md", import.meta.url)),
+    readFile(new URL(`./${inputPrefix}-cases.json`, import.meta.url)),
+    readFile(new URL(`./${inputPrefix}-protocol.md`, import.meta.url)),
     readFile(new URL(source, import.meta.url)),
     Promise.all(sources.map(async path => [path, hash(await readFile(new URL(path, import.meta.url)))]))
   ]);
@@ -54,7 +55,7 @@ async function captureProspective(directory, name, followup) {
   await writeJson(referrals, [...links]);
   // This manifest is the completion marker and is written only after all search attempts finish.
   await writeJson(file("prospective-manifest.json"), {
-    schema: 1, stage: "prospective", run: name,
+    schema: 1, stage: "prospective", run: name, suite,
     collectorVersion: "prospective-rendered-v1", collectorFiles: Object.fromEntries(collectorFiles),
     searchPolicyVersion: POLICY_VERSION, followup,
     casesSha256: hash(cases), protocolSha256: hash(protocol),
@@ -92,6 +93,14 @@ async function openProspective(directory, name) {
   }
 }
 
+const suite = params.get("suite") ?? "default";
+if (params.has("suite") && (stage !== "prospective" || params.get("mode") !== "capture-only")) {
+  throw new Error("Set suite only for prospective mode=capture-only.");
+}
+if (params.getAll("suite").length > 1 || !["default", "confirm"].includes(suite)) {
+  throw new Error("Expected a single suite=default or suite=confirm.");
+}
+
 if (stage === "prospective") {
   const mode = params.get("mode");
   const run = params.get("run") ?? "replay";
@@ -103,7 +112,7 @@ if (stage === "prospective") {
   }
   const name = "prospective-" + run;
   const directory = new URL(name + "/", work);
-  if (mode === "capture-only") await captureProspective(directory, name, followup);
+  if (mode === "capture-only") await captureProspective(directory, name, followup, suite);
   else if (mode === "resume-select") {
     execFileSync("python", ["-B", "-X", "utf8", selector, "prospective", "prospective", "--capture",
       fileURLToPath(new URL("prospective.json", directory))], {stdio: "inherit"});

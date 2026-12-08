@@ -64,6 +64,9 @@ SERVICE_GUIDE = re.compile(
     r"전\s*\d+\s*(?:곳|가지|개|단계|항목)\s*(?:확인|점검)|"
     r"입문\s*[,，:]|후기\s*(?:모음|요약)")
 PROMOTIONAL_LISTING = re.compile(r"(?:지금\s*(?:주문|예약|신청)|(?:구매|예약)\s*(?:문의|상담)|(?:한정|즉시)\s*할인)")
+FIRST_EXPERIENCE = re.compile(r"(?<!\w)(?:첫(?!째)|처음)")
+EXPLICIT_GUIDE = re.compile(r"가이드|튜토리얼|체크리스트|사용법")
+FIRST_EXPERIENCE_BONUS = 0.5
 
 
 def firsthand_priority(path, topic_terms, subject_terms):
@@ -191,6 +194,52 @@ def planned_google_seed(searches, terms, subjects, required_channel):
     return None
 
 
+def experience_title(title, terms, subjects):
+    return relevant_title(title, terms, subjects) and not (
+        SERVICE_GUIDE.search(title) or EXPLICIT_GUIDE.search(title) or PROMOTIONAL_LISTING.search(title)
+    )
+
+
+def first_experience_match(title, terms, subjects):
+    return (FIRST_EXPERIENCE.search(title) and experience_title(title, terms, subjects)
+            and firsthand_cue(title, terms))
+
+
+def rich_first_experience_seed(searches, terms, subjects, required_channel):
+    """Enable qualifier scoring only when the seed has two credible distinct paths."""
+    if not searches or not terms or required_channel.strip():
+        return None
+    seed = searches[0]
+    if seed["provider"] != "google" or seed["status"] != "applied" or not FIRST_EXPERIENCE.search(seed["query"]):
+        return None
+    rows = seed["results"]
+    first = rows[0]
+    title = (first.get("title") or "").casefold() if isinstance(first.get("title"), str) else ""
+    if first["rank"] != 1 or not PERSONAL.search(title) or not experience_title(title, terms, subjects):
+        return None
+    first_key = source_key(first["url"])
+    for row in rows[1:3]:
+        title = row.get("title")
+        if (row["rank"] <= 3 and source_key(row["url"]) != first_key and isinstance(title, str)
+                and first_experience_match(title.casefold(), terms, subjects)):
+            plan = plan_followup(dict(query=seed["query"], results=rows, topic_terms=terms, subject_terms=subjects))
+            if plan["reason"] == "rich_firsthand":
+                return (seed["provider"], seed["query"], seed.get("scope", "")), first_key
+            return None
+    return None
+
+
+def read_priority(path, terms, subjects, first_experience_seed, key):
+    priority, reason = firsthand_priority(path, terms, subjects)
+    if first_experience_seed:
+        seed_identity, first_key = first_experience_seed
+        path_identity = (path["provider"], path["query"], path["scope"])
+        if (key != first_key and (path_identity != seed_identity or path["rank"] <= 3)
+                and first_experience_match(path.get("title", "").casefold(), terms, subjects)):
+            return priority + FIRST_EXPERIENCE_BONUS, "first_experience_match"
+    return priority, reason
+
+
 def analyze(run):
     lists = run["searches"]
     candidates = {}
@@ -258,7 +307,9 @@ def analyze(run):
         subjects = alternative_terms(run, "subject_terms")
         opened = {key for key, observations in evidence.items()
                   if any(r.get("read") in {"body", "comment", "attachment"} for r in observations)}
-        seed_key = planned_google_seed(lists, terms, subjects, run.get("required_channel", ""))
+        required_channel = run.get("required_channel", "")
+        seed_key = planned_google_seed(lists, terms, subjects, required_channel)
+        first_experience_seed = rich_first_experience_seed(lists, terms, subjects, required_channel)
         seed_row = None
         queue = []
         for item in ranked:
@@ -269,8 +320,11 @@ def analyze(run):
                 priority, _ = firsthand_priority(path, terms, subjects)
                 seed_row = {"url": path["url"], "path": path, "priority": priority, "reason": "planned_seed"}
                 continue
-            path = max(item["paths"], key=lambda p: firsthand_priority(p, terms, subjects)[0])
-            priority, reason = firsthand_priority(path, terms, subjects)
+            (priority, reason), path = max(
+                ((read_priority(path, terms, subjects, first_experience_seed, item["key"]), path)
+                 for path in item["paths"]),
+                key=lambda scored: scored[0][0],
+            )
             queue.append({"url": path["url"], "path": path, "priority": priority, "reason": reason})
         queue.sort(key=lambda row: -row["priority"])
         if seed_row:
