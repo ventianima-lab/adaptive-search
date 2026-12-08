@@ -5,6 +5,20 @@ MOBILE = "https://m.dcinside.com/board/example/14"
 DESKTOP = "https://gall.dcinside.com/mgallery/board/view/?id=example&no=14"
 
 
+def first_experience_run():
+    return dict(intent="firsthand", topic_terms=["조립", "보정"], subject_terms=["의자"], searches=[
+        dict(provider="google", scope="web", query="의자 첫조립 보정 후기", status="applied", results=[
+            dict(rank=1, url=MOBILE, title="의자 처음 조립했다"),
+            dict(rank=2, url="https://example.org/brief", title="첫 의자 조립/보정 ..."),
+            dict(rank=3, url="https://m.blog.naver.com/example/31", title="첫 의자 조립/보정후기"),
+            dict(rank=4, url="https://example.org/lower", title="처음 의자 보정 후기"),
+        ]),
+        dict(provider="naver", scope="blog", query="의자 조립 보정 결과 후기", status="applied", results=[
+            dict(rank=3, url="https://example.org/outcome", title="의자 보정 결과 받아본 후기"),
+        ]),
+    ])
+
+
 class SearchRunTest(unittest.TestCase):
     def test_aliases_preserve_provenance_without_extra_vote(self):
         rows = [{"url": MOBILE, "rank": 1}, {"url": DESKTOP, "rank": 3}]
@@ -132,6 +146,98 @@ class SearchRunTest(unittest.TestCase):
         self.assertEqual([evidence], output["evidence"][source_key(MOBILE)])
         self.assertEqual([], output["unverified_conditions"])
         self.assertEqual([MOBILE, DESKTOP], [path["url"] for path in output["ranked"][0]["paths"]])
+
+    def test_rich_seed_prefers_a_qualified_review_within_two_reads(self):
+        run = first_experience_run()
+        seed, followup = run["searches"]
+        result = analyze(run)
+        first, second = result["read_order"][:2]
+        self.assertEqual([MOBILE, seed["results"][2]["url"]], [first["url"], second["url"]])
+        self.assertEqual((3, "first_experience_match"), (second["path"]["rank"], second["reason"]))
+        self.assertAlmostEqual(2.05, second["priority"])
+        self.assertEqual(result["ranked"], analyze(dict(run, intent=None))["ranked"])
+        reasons = {row["url"]: row["reason"] for row in result["read_order"]}
+        self.assertEqual("subject_match", reasons[seed["results"][1]["url"]])
+        self.assertEqual("topic_review", reasons[seed["results"][3]["url"]])
+        self.assertEqual("personal_wording", reasons[followup["results"][0]["url"]])
+        self.assertEqual("rich_firsthand", plan_followup(dict(
+            seed, topic_terms=run["topic_terms"], subject_terms=run["subject_terms"]))["reason"])
+
+    def test_first_experience_bonus_requires_a_qualified_rich_seed(self):
+        for case in ("unqualified_query", "newness_query", "unqualified_review", "guide_review",
+                     "commercial_review", "unrelated_review", "weak_first", "advice_majority",
+                     "missing_topic_terms", "required_channel"):
+            with self.subTest(case=case):
+                run = first_experience_run()
+                seed = run["searches"][0]
+                first, second, review, fourth = seed["results"]
+                if case == "unqualified_query":
+                    seed["query"] = "의자 조립 보정 후기"
+                elif case == "newness_query":
+                    seed["query"] = "새 의자 조립 보정 후기"
+                elif case == "unqualified_review":
+                    review["title"] = "의자 조립/보정후기"
+                elif case == "guide_review":
+                    review["title"] = "첫 의자 보정 가이드, 직접 해보니"
+                elif case == "commercial_review":
+                    review["title"] = "첫 의자 보정 후기, 지금 예약"
+                elif case == "unrelated_review":
+                    review["title"] = "첫 책상 조립/보정후기"
+                elif case == "weak_first":
+                    first["title"] = "처음 의자 보정 후기"
+                elif case == "advice_majority":
+                    guide = "처음 의자 보정하는 법"
+                    second["title"] = fourth["title"] = guide
+                    seed["results"].append(dict(rank=5, url="https://example.org/guide", title=guide))
+                elif case == "missing_topic_terms":
+                    run["topic_terms"] = []
+                elif case == "required_channel":
+                    run["required_channel"] = "지정 채널"
+                reasons = {row["url"]: row["reason"] for row in analyze(run)["read_order"]}
+                self.assertNotIn("first_experience_match", reasons.values())
+                if case == "guide_review":
+                    self.assertEqual("personal_wording", reasons[review["url"]])
+
+    def test_alias_does_not_activate_first_experience_bonus(self):
+        run = first_experience_run()
+        review = run["searches"][0]["results"][2]
+        review["url"] = DESKTOP
+        order = analyze(run)["read_order"]
+        self.assertNotIn("first_experience_match", [row["reason"] for row in order])
+        self.assertEqual([MOBILE, run["searches"][1]["results"][0]["url"]],
+                         [row["url"] for row in order[:2]])
+
+    def test_first_experience_queue_excludes_opened_articles_and_their_aliases(self):
+        run = first_experience_run()
+        run["evidence"] = [dict(url=DESKTOP, kind="lead", read="body")]
+        review = run["searches"][0]["results"][2]["url"]
+        self.assertEqual(review, analyze(run)["read_order"][0]["url"])
+        run["evidence"].append(dict(url="https://blog.naver.com/example/31?viewType=pc",
+                                    kind="lead", read="body"))
+        self.assertEqual(run["searches"][1]["results"][0]["url"], analyze(run)["read_order"][0]["url"])
+
+    def test_stronger_followup_can_win_with_or_without_the_first_qualifier(self):
+        for title, rank, expected_position, reason in [
+            ("처음 의자 보정 결과 받아봤어요", 4, 1, "first_experience_match"),
+            ("의자 보정 수리 후기", 1, 0, "reported_event"),
+        ]:
+            with self.subTest(title=title):
+                run = first_experience_run()
+                followup = run["searches"][1]["results"][0]
+                followup.update(title=title, rank=rank)
+                order = analyze(run)["read_order"]
+                self.assertEqual(followup["url"], order[expected_position]["url"])
+                self.assertEqual(reason, order[expected_position]["reason"])
+
+    def test_mixed_guide_in_a_followup_keeps_only_its_base_personal_score(self):
+        run = first_experience_run()
+        followup = run["searches"][1]["results"][0]
+        followup["title"] = "처음 의자 보정 가이드, 결과물을 받아봤어요"
+        order = analyze(run)["read_order"]
+        self.assertEqual("first_experience_match", order[1]["reason"])
+        guide = next(row for row in order if row["url"] == followup["url"])
+        self.assertEqual("personal_wording", guide["reason"])
+        self.assertAlmostEqual(1.95, guide["priority"])
 
     def test_sales_language_alone_is_weak_but_explicit_outcomes_still_count(self):
         titles = ["그릇 복원 / 지금 예약", "그릇 복원 / 지금 예약 가능, 결과물을 받아봤어요",
