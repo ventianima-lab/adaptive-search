@@ -1,5 +1,5 @@
 import unittest
-from scripts.search_run import analyze, source_key
+from scripts.search_run import analyze, plan_followup, source_key
 
 MOBILE = "https://m.dcinside.com/board/example/14"
 DESKTOP = "https://gall.dcinside.com/mgallery/board/view/?id=example&no=14"
@@ -94,3 +94,99 @@ class SearchRunTest(unittest.TestCase):
         rows = analyze(dict(intent="firsthand", searches=[search], subject_terms=["배송"],
                             topic_terms=["지연"]))["read_order"]
         self.assertEqual(["personal_wording", "service_guidance"], [r["reason"] for r in rows])
+
+    def test_compact_topic_review_and_completed_action_take_priority_over_a_guide(self):
+        rows = [dict(rank=1, url=MOBILE, title="의자 조립, 보정 전 3곳 확인"),
+                dict(rank=3, url="https://example.org/review", title="의자 조립/보정후기"),
+                dict(rank=4, url="https://example.org/outcome", title="의자 조립해서 받아봤어요")]
+        search = dict(provider="google", scope="web", query="의자 조립 조건", status="applied", results=rows)
+        record = dict(intent="firsthand", topic_terms=["조립", "보정"], subject_terms=["의자"],
+                      conditions=["결과"], searches=[search])
+        result = analyze(record)
+        order = result["read_order"]
+        self.assertEqual(["personal_wording", "topic_review", "service_guidance"],
+                         [item["reason"] for item in order])
+        self.assertEqual(dict(rows[1], provider="google", scope="web", query=search["query"]), order[1]["path"])
+        self.assertEqual([1, 3, 4], [item["paths"][0]["rank"] for item in result["ranked"]])
+        self.assertEqual(["결과"], result["unverified_conditions"])
+
+    def test_followup_preserves_read_seed_and_skips_its_alias(self):
+        seed = dict(provider="google", query="가구 교환", status="applied",
+                    results=[dict(rank=1, url=MOBILE, title="가구 교환하고 재설치하기")])
+        followup = dict(seed, query="가구 교환 후기", results=[
+            dict(rank=1, url="https://example.org/followup", title="가구 교환 후기"),
+            dict(rank=2, url=DESKTOP, title="가구 교환 후기"),
+            dict(rank=3, url="https://example.org/other", title="가구 교환 후기")])
+        run = dict(searches=[seed, followup], intent="firsthand", topic_terms=["교환"], subject_terms=["가구"])
+        order = analyze(run)["read_order"]
+        self.assertEqual((MOBILE, seed["query"], 1, "planned_seed"),
+                         (order[0]["url"], order[0]["path"]["query"], order[0]["path"]["rank"], order[0]["reason"]))
+        self.assertEqual(followup["results"][0]["url"], order[1]["url"])
+        self.assertEqual(followup["results"][0]["url"],
+                         analyze(dict(run, required_channel="지정 채널"))["read_order"][0]["url"])
+        unrelated = dict(run, searches=[seed, dict(followup, query="가구 교환 비용")])
+        self.assertEqual(followup["results"][0]["url"], analyze(unrelated)["read_order"][0]["url"])
+        evidence = dict(url=MOBILE, kind="direct", read="body", observation="직접 교환함", conditions=["교환"])
+        output = analyze(dict(run, evidence=[evidence], conditions=["교환"]))
+        self.assertEqual([r["url"] for r in followup["results"][::2]], [r["url"] for r in output["read_order"]])
+        self.assertEqual([evidence], output["evidence"][source_key(MOBILE)])
+        self.assertEqual([], output["unverified_conditions"])
+        self.assertEqual([MOBILE, DESKTOP], [path["url"] for path in output["ranked"][0]["paths"]])
+
+    def test_sales_language_alone_is_weak_but_explicit_outcomes_still_count(self):
+        titles = ["그릇 복원 / 지금 예약", "그릇 복원 / 지금 예약 가능, 결과물을 받아봤어요",
+                  "그릇 복원 후기"]
+        results = [dict(rank=i, url=f"https://example.org/{i}", title=title)
+                   for i, title in enumerate(titles, 1)]
+        record = dict(query="그릇 복원", topic_terms=["복원"], subject_terms=["그릇"], results=results)
+        output = analyze(dict(intent="firsthand", topic_terms=record["topic_terms"],
+                              subject_terms=record["subject_terms"],
+                              searches=[dict(provider="google", status="applied", **record)]))
+        self.assertEqual(["personal_wording", "topic_review", "service_guidance"],
+                         [r["reason"] for r in output["read_order"]])
+        self.assertEqual("rich_firsthand", plan_followup(record)["reason"])
+
+    def test_followup_requires_distinct_relevant_review_candidates(self):
+        review = dict(url=MOBILE, title="의자 조립/보정후기")
+        record = dict(query="의자 조립", topic_terms=["조립", "보정"], subject_terms=["의자"], results=[
+            review, dict(review, url=DESKTOP),
+            dict(url="https://example.org/unrelated", title="책상 조립 후기")])
+        self.assertEqual(dict(use_broad_google=True, query="의자 조립 후기", reason="sparse_firsthand"),
+                         plan_followup(record))
+        record["results"].append(dict(url="https://example.org/review", title="의자 조립했다"))
+        self.assertEqual(dict(use_broad_google=False, query=None, reason="rich_firsthand"),
+                         plan_followup(record))
+
+    def test_followup_favors_breadth_when_advice_is_the_majority(self):
+        titles = ["가구 교환 후기", "가구 교환해봤어요", "가구 교환 방법 후기",
+                  "가구 교환 전 3곳 점검", "가구 교환 순서"]
+        record = dict(query="가구 교환", topic_terms=["교환"], subject_terms=["가구"], results=[
+            dict(url=f"https://example.org/{i}", title=title) for i, title in enumerate(titles)])
+        self.assertEqual(dict(use_broad_google=True, query="가구 교환 후기", reason="advice_dominates"),
+                         plan_followup(record))
+
+    def test_generic_review_marker_does_not_turn_a_guide_into_a_planned_seed(self):
+        seed = dict(provider="google", query="가구 교환", status="applied",
+                    results=[dict(rank=1, url=MOBILE, title="가구 교환 방법 후기")])
+        followup = dict(seed, query="가구 교환 후기", results=[
+            dict(rank=1, url="https://example.org/guide", title="가구 교환 방법 후기"),
+            dict(rank=2, url="https://example.org/review", title="가구 교환했다, 받은 뒤 확인하는 법")])
+        order = analyze(dict(searches=[seed, followup], intent="firsthand", topic_terms=["교환"]))["read_order"]
+        self.assertEqual(["personal_wording", "service_guidance", "service_guidance"],
+                         [row["reason"] for row in order])
+        self.assertEqual(followup["results"][1]["url"], order[0]["url"])
+
+    def test_followup_preserves_required_channel_even_without_candidates(self):
+        self.assertEqual(dict(use_broad_google=False, query=None, reason="required_channel"),
+                         plan_followup(dict(query="가구 교환", results=[], required_channel="지정 카페")))
+
+    def test_followup_only_replaces_a_standalone_review_suffix(self):
+        for query, expected in [
+            ("가구 교환 후기", "가구 교환 경험담"),
+            ("가구  교환 경험담 ", "가구  교환 후기"),
+            ("후기", "경험담"),
+            ("가구 조선후기", "가구 조선후기 후기"),
+            ('가구 "후기"', '가구 "후기" 후기'),
+        ]:
+            with self.subTest(query=query):
+                self.assertEqual(expected, plan_followup(dict(query=query, results=[]))["query"])

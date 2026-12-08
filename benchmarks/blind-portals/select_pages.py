@@ -8,7 +8,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.search_run import analyze, source_key
+ARMS = ("google", "naver", "adaptive")
 
 
 def load(path):
@@ -16,6 +16,8 @@ def load(path):
 
 
 def select(rows, case):
+    from scripts.search_run import analyze, source_key
+
     selected = {}
     for arm in ("google", "naver", "adaptive"):
         lists = [r for r in rows if r["arm"] == arm and r["case"] == case["id"]]
@@ -40,6 +42,8 @@ def select(rows, case):
 
 
 def page_id(case, url):
+    from scripts.search_run import source_key
+
     return hashlib.sha256((case+"|"+source_key(url)).encode()).hexdigest()[:14]
 
 
@@ -64,11 +68,100 @@ def prepare(stage, name, capture=None, archive=HERE):
     (work/(name+"-opens.json")).write_text(json.dumps([pages[k] for k in sorted(pages)],ensure_ascii=False),encoding="utf8")
 
 
+def verified_bytes(path, expected):
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != expected:
+        raise ValueError(f"Snapshot integrity check failed for {path.name}")
+    return data
+
+
+def prospective_select(capture):
+    """Use an explicit, completed capture and its own immutable ranking source."""
+    capture = Path(capture).resolve()
+    work = capture.parent
+    run_root = ROOT / "runs" / "blind-portals"
+    if work.parent != run_root or not work.name.startswith("prospective-") or capture.name != "prospective.json":
+        raise ValueError("Expected a prospective capture in runs/blind-portals/prospective-<run>/")
+    meta = load(work / "prospective-manifest.json")
+    if meta["schema"] != 1 or meta["stage"] != "prospective" or meta["run"] != work.name:
+        raise ValueError("Invalid prospective capture manifest")
+    if (work / "open.lock").exists():
+        raise ValueError("Prospective opening has already started")
+    rows = json.loads(verified_bytes(capture, meta["captureSha256"]))
+    cases = json.loads(verified_bytes(work / "cases.snapshot.json", meta["casesSha256"]).decode("utf-8-sig"))
+    ranker = verified_bytes(work / "search_run.snapshot.py", meta["ranker"]["sha256"])
+    paths = {}
+    valid_states = {"applied", "empty", "blocked", "unverified"}
+    for row in rows:
+        key = (row["case"], row["arm"], row["step"])
+        status = row["status"]
+        results = row["results"]
+        if (key in paths or status not in valid_states or row["verified"] != (status in {"applied", "empty"})
+                or bool(results) != (status == "applied") or len(results) > 10):
+            raise ValueError("Invalid prospective search observation")
+        paths[key] = row
+    expected = {(c["id"], arm, step) for c in cases for arm in ARMS for step in range(2)}
+    if len(expected) != len(cases) * 6 or set(paths) != expected:
+        raise ValueError("Incomplete prospective capture")
+
+    frozen = {"__name__": "prospective_ranker", "__file__": str(work / "search_run.snapshot.py")}
+    exec(compile(ranker, frozen["__file__"], "exec"), frozen)
+    frozen_key = frozen["source_key"]
+    selections, opens = {}, []
+    for c in cases:
+        case_id = c["id"]
+        selections[case_id] = {}
+        for arm in ARMS:
+            lists = [paths[case_id, arm, step] for step in range(2)]
+            seen, chosen = set(), []
+            if arm == "adaptive":
+                searches = [dict(provider=r["portal"], scope=r["channel"], query=r["query"],
+                                 status=r["status"], results=r["results"]) for r in lists]
+                order = frozen["analyze"](dict(intent="firsthand", searches=searches,
+                                                subject_terms=c["subject"], topic_terms=c["terms"]))["read_order"]
+                for item in order:
+                    path = item["path"]
+                    row = next(r for r in lists if (r["portal"], r["channel"], r["query"]) ==
+                               (path["provider"], path["scope"], path["query"]) and
+                               any(hit["url"] == item["url"] and hit["rank"] == path["rank"] for hit in r["results"]))
+                    chosen.append((item["url"], row["step"]))
+                    if len(chosen) == 2:
+                        break
+            else:
+                for row in lists:
+                    for hit in row["results"]:
+                        url = hit["url"]
+                        key = frozen_key(url)
+                        if key not in seen:
+                            seen.add(key)
+                            chosen.append((url, row["step"]))
+                            break
+            selections[case_id][arm] = []
+            for slot, (url, step) in enumerate(chosen):
+                # Distinct blind IDs preserve arm-specific access, even when a URL repeats across arms.
+                identity = json.dumps([case_id, arm, frozen_key(url)], ensure_ascii=False)
+                doc_id = hashlib.sha256(identity.encode()).hexdigest()[:14]
+                selections[case_id][arm].append(doc_id)
+                opens.append(dict(id=doc_id, question=c["question"], url=url, arm=arm,
+                                  case=case_id, step=step, slot=slot))
+    digests = {"captureSha256": meta["captureSha256"]}
+    for suffix, value in [("opens", opens), ("selections", selections)]:
+        content = (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode()
+        (work / f"prospective-{suffix}.json").write_bytes(content)
+        digests[suffix] = hashlib.sha256(content).hexdigest()
+    (work / "selection-checkpoint.json").write_text(json.dumps(digests) + "\n", encoding="utf8")
+
+
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["initial","corrected","reserve","additional","live"])
+    ap.add_argument("stage", choices=["initial","corrected","reserve","additional","live","prospective"])
     ap.add_argument("name")
     ap.add_argument("--capture")
     ap.add_argument("--output-dir", type=Path, default=HERE)
     a=ap.parse_args()
-    prepare(a.stage,a.name,a.capture,a.output_dir)
+    if a.stage == "prospective":
+        if not a.capture or a.name != "prospective":
+            ap.error("prospective selection requires name 'prospective' and --capture")
+        prospective_select(a.capture)
+    else:
+        prepare(a.stage,a.name,a.capture,a.output_dir)

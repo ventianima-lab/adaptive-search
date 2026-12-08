@@ -47,35 +47,148 @@ def source_key(url):
 
 # Title cues choose which public document to open. Only its contents can establish authorship.
 PERSONAL = re.compile(
-    r"했더니|해봤|해보니|했는데|됐어요|갔어요|졌어요|졌는데요|겪었습니다|되더라|(?:일|주|달|개월|년)\s*만에\s*(?:다시|또)|더라구|더라고|같더니|겪은|겪었|"
+    r"했더니|해봤|해보니|했는데|됐어요|갔어요|졌어요|졌는데요|겪었습니다|되더라|"
+    r"했어요|했습니다|했다(?![가-힣])|받아\s*본|받아\s*봤|받았(?:다(?![가-힣])|어요|습니다)|"
+    r"(?:일|주|달|개월|년)\s*만에\s*(?:다시|또)|더라구|더라고|같더니|겪은|겪었|"
     r"경험담|실사용기|사용기|내돈내산|나만.{0,12}(?:그런|이런)|"
     r"\b(?:my|I (?:had|tried|fixed|replaced))\b", re.I)
-EVENT_REVIEW = re.compile(r"(?:교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청|이용|수령|대여|대출|체험).{0,12}(?:후기|경험|기록)")
+ACTION_WORDS = r"교체|교환|수리|수선|복구|실패|재발|사용|해결|방문|반품|환불|신청|이용|수령|대여|대출|체험"
+NAMED_ACTION = re.compile(ACTION_WORDS)
+EVENT_REVIEW = re.compile(rf"(?:{ACTION_WORDS}).{{0,12}}(?:후기|경험|기록)")
 
 
 SERVICE_GUIDE = re.compile(
     r"(?:신청|접수|이용|서비스)\s*안내|필요한 경우|주의사항|자주 묻는 질문|"
-    r"(?:받는|하는|고르는)\s*법\b|해야 할 일|(?:수리|교체|신청|예약)\s*방법|"
-    r"(?:성공|예약|예매)\s*꿀팁|전\s*확인할\s*\d+가지")
+    r"(?:받는|하는|고르는)\s*법\b|해야 할 일|(?:수리|교체|교환|신청|예약|해결)\s*(?:방법|순서|시기)|"
+    r"(?:성공|예약|예매)\s*꿀팁|전\s*확인할\s*\d+가지|"
+    r"전\s*\d+\s*(?:곳|가지|개|단계|항목)\s*(?:확인|점검)|"
+    r"입문\s*[,，:]|후기\s*(?:모음|요약)")
+PROMOTIONAL_LISTING = re.compile(r"(?:지금\s*(?:주문|예약|신청)|(?:구매|예약)\s*(?:문의|상담)|(?:한정|즉시)\s*할인)")
 
 
 def firsthand_priority(path, topic_terms, subject_terms):
-    title = path.get("title", "")
-    # Support alternative symptom spellings. A missing term keeps the original rank prior.
-    matches_topic = not topic_terms or any(term.casefold() in title.casefold() for term in topic_terms)
+    title = path.get("title", "").casefold()
     prior = 1 / math.log2(path["rank"] + 1)
-    matches_subject = not subject_terms or any(term.casefold() in title.casefold() for term in subject_terms)
-    if not title or not matches_topic or not matches_subject:
+    if not relevant_title(title, topic_terms, subject_terms):
         return prior, "source_rank"
     if subject_terms:
         prior += 0.5
-    if EVENT_REVIEW.search(title):
-        return prior + 1.4, "reported_event"
-    if PERSONAL.search(title):
-        return prior + 0.95, "personal_wording"
-    if SERVICE_GUIDE.search(title):
-        return prior - 0.65, "service_guidance"
+    cue = firsthand_cue(title, topic_terms)
+    if cue == "reported_event":
+        return prior + 1.4, cue
+    if cue == "personal_wording":
+        return prior + 0.95, cue
+    if cue == "service_guidance":
+        return prior - 0.65, cue
+    if cue == "topic_review":
+        return prior + 0.55, cue
     return prior, "subject_match" if subject_terms else "source_rank"
+
+
+def relevant_title(title, topic_terms, subject_terms):
+    return bool(title.strip()) and all(
+        not terms or any(term.casefold() in title for term in terms)
+        for terms in (topic_terms, subject_terms)
+    )
+
+
+def firsthand_cue(title, topic_terms):
+    personal = PERSONAL.search(title)
+    if not personal and (SERVICE_GUIDE.search(title) or PROMOTIONAL_LISTING.search(title)):
+        return "service_guidance"
+    if EVENT_REVIEW.search(title):
+        return "reported_event"
+    if personal:
+        return "personal_wording"
+    # A review marker attached to a task term helps with compact titles across domains.
+    if any(re.search(re.escape(term.casefold()) + r"[\s/·&+–-]*후기", title)
+           for term in topic_terms):
+        return "topic_review"
+    return None
+
+
+def alternative_terms(record, field):
+    values = record.get(field, [])
+    if not isinstance(values, list) or any(not isinstance(v, str) or not v.strip() for v in values):
+        raise ValueError(f"{field} must be a list of nonempty alternative strings")
+    return values
+
+
+def plan_followup(record):
+    """Choose how to spend a second search after an observed Google first page."""
+    if not isinstance(record, dict):
+        raise ValueError("expected a JSON object")
+    query = record["query"]
+    rows = record["results"]
+    required_channel = record.get("required_channel", "")
+    if not isinstance(query, str) or not query.strip():
+        raise ValueError("query must be a nonempty string")
+    if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+        raise ValueError("results must be a list of result objects")
+    if not isinstance(required_channel, str):
+        raise ValueError("required_channel must be a string")
+    terms = alternative_terms(record, "topic_terms")
+    subjects = alternative_terms(record, "subject_terms")
+    if required_channel.strip():
+        return dict(use_broad_google=False, query=None, reason="required_channel")
+
+    relevant, reviews, guides = set(), set(), set()
+    for row in rows:
+        title = row.get("title")
+        if not isinstance(title, str):
+            continue
+        title = title.casefold()
+        if not relevant_title(title, terms, subjects):
+            continue
+        key = source_key(row["url"])
+        relevant.add(key)
+        cue = firsthand_cue(title, terms)
+        if cue == "service_guidance":
+            guides.add(key)
+        elif cue:
+            reviews.add(key)
+
+    if len(guides) * 2 > len(relevant):
+        reason = "advice_dominates"
+    elif len(reviews - guides) < 2:
+        reason = "sparse_firsthand"
+    else:
+        return dict(use_broad_google=False, query=None, reason="rich_firsthand")
+
+    query = query.strip()
+    suffix = re.search(r"(?<!\S)(경험담|후기)$", query)
+    if suffix:
+        replacement = "경험담" if suffix[0] == "후기" else "후기"
+        query = " ".join(part for part in (query[:suffix.start()].rstrip(), replacement) if part)
+    else:
+        query += " 후기"
+    return dict(use_broad_google=True, query=query, reason=reason)
+
+
+def planned_google_seed(searches, terms, subjects, required_channel):
+    """Keep a plausible organic #1 when the observed second query matches the broad plan."""
+    if len(searches) != 2:
+        return None
+    seed, followup = searches
+    if any(s["provider"] != "google" or s["status"] != "applied" for s in searches):
+        return None
+    if seed.get("scope", "") != followup.get("scope", ""):
+        return None
+    first = seed["results"][0]
+    title = first.get("title")
+    if first["rank"] != 1 or not isinstance(title, str):
+        return None
+    title = title.casefold()
+    cue = firsthand_cue(title, terms)
+    if not relevant_title(title, terms, subjects) or cue == "service_guidance":
+        return None
+    if not cue and not NAMED_ACTION.search(title):
+        return None
+    plan = plan_followup(dict(query=seed["query"], results=seed["results"],
+                              topic_terms=terms, subject_terms=subjects, required_channel=required_channel))
+    if plan["use_broad_google"] and plan["query"] == followup["query"]:
+        return source_key(first["url"])
+    return None
 
 
 def analyze(run):
@@ -141,30 +254,43 @@ def analyze(run):
             "pending_queries": [dict(provider=p, query=q, scope=s) for p, q, s in next_queries],
             "evidence": dict(evidence)}
     if run.get("intent") == "firsthand":
-        terms = run.get("topic_terms", [])
-        subjects = run.get("subject_terms", [])
-        for field, values in [("topic_terms", terms), ("subject_terms", subjects)]:
-            if not isinstance(values, list) or any(not isinstance(v, str) or not v.strip() for v in values):
-                raise ValueError(f"{field} must be a list of nonempty alternative strings")
+        terms = alternative_terms(run, "topic_terms")
+        subjects = alternative_terms(run, "subject_terms")
         opened = {key for key, observations in evidence.items()
                   if any(r.get("read") in {"body", "comment", "attachment"} for r in observations)}
+        seed_key = planned_google_seed(lists, terms, subjects, run.get("required_channel", ""))
+        seed_row = None
         queue = []
         for item in ranked:
             if item["key"] in opened:
                 continue
+            if item["key"] == seed_key:
+                path = next(p for p in item["paths"] if p["query"] == lists[0]["query"] and p["rank"] == 1)
+                priority, _ = firsthand_priority(path, terms, subjects)
+                seed_row = {"url": path["url"], "path": path, "priority": priority, "reason": "planned_seed"}
+                continue
             path = max(item["paths"], key=lambda p: firsthand_priority(p, terms, subjects)[0])
             priority, reason = firsthand_priority(path, terms, subjects)
             queue.append({"url": path["url"], "path": path, "priority": priority, "reason": reason})
-        result["read_order"] = sorted(queue, key=lambda row: -row["priority"])
+        queue.sort(key=lambda row: -row["priority"])
+        if seed_row:
+            queue.insert(0, seed_row)
+        result["read_order"] = queue
     return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("run", type=Path, help="UTF-8 JSON research record")
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("run", nargs="?", type=Path, help="UTF-8 JSON research record")
+    mode.add_argument("--plan-followup", action="store_true",
+                      help="Read a UTF-8 Google first-page JSON record from stdin and propose the next query")
     args = parser.parse_args()
     try:
-        result = analyze(json.loads(args.run.read_text(encoding="utf-8-sig")))
+        if args.plan_followup:
+            result = plan_followup(json.loads(sys.stdin.buffer.read().decode("utf-8-sig")))
+        else:
+            result = analyze(json.loads(args.run.read_text(encoding="utf-8-sig")))
     except (OSError, ValueError, KeyError, TypeError) as err:
         parser.exit(2, f"invalid run: {err}\n")
     sys.stdout.reconfigure(encoding="utf-8")

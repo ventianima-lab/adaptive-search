@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d38c5c38824a80",
+    "case": "rice",
+    "url": "https://blog.naver.com/dlalsk26/223626733298",
+    "status": "direct",
+    "note": "옆으로 증기가 새는 밥솥의 패킹을 교체한 뒤 다시 취사해 옆으로 새지 않는 것을 확인했다."
+  },
+  {
+    "id": "1d4d639faaa3ab",
+    "case": "rice",
+    "url": "https://m.blog.naver.com/wooden_chair/223046173276",
+    "status": "direct",
+    "note": "밥솥 뚜껑에서 증기가 새자 새 패킹을 끼웠고, 다시 밥을 지어 누출이 멎은 것을 확인했다."
+  },
+  {
+    "id": "2c4136979aadc4",
+    "case": "film",
+    "url": "https://gall.dcinside.com/mgallery/board/view/?id=filmcamera&no=5190",
+    "status": "direct",
+    "note": "촬영한 필름을 포토닉스에 맡겼고 한 시간이 채 되기 전에 스캔한 결과를 메일로 받았다."
+  },
+  {
+    "id": "4f30bcd82b9f50",
+    "case": "film",
+    "url": "https://blog.naver.com/24_7rainbow/223017080234?viewType=pc",
+    "status": "direct",
+    "note": "촬영한 첫 필름의 현상·스캔을 맡겼고 문자와 메일을 받은 뒤 결과물을 확인했다."
+  },
+  {
+    "id": "3d74f4fd8a473c",
+    "case": "film",
+    "url": "https://blog.naver.com/fouryourseason/223893672694",
+    "status": "direct",
+    "note": "작성자가 촬영한 필름을 택배로 보낸 뒤 이메일로 스캔본을 받고 사진을 확인했다."
+  },
+  {
+    "id": "15bec328b96401",
+    "case": "rice",
+    "url": "https://m.blog.naver.com/kimna2007/224435306831",
+    "status": "other",
+    "note": "작성자의 증상은 증기가 배출되지 않는 것이었고 패킹 교체 후 배출이 정상화됐다. 김이 샜다는 자기 경험은 확인되지 않았다."
+  }
+]

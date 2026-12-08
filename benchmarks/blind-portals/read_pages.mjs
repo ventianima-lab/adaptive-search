@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import {createHash} from "node:crypto";
+import {cafeIdentity, parseJson, prospectiveKey, referralKey, writeJson} from "./prospective.mjs";
 const work=new URL("../../runs/blind-portals/",import.meta.url);
 
 export async function prepareBlindPacket(name, separateAccess) {
@@ -69,4 +70,95 @@ export async function readPages(task,name,exclude=[],readLinks=new Map()){
     await fs.writeFile(new URL(name+"-packet.json",work),JSON.stringify(out,null,2));
   }
   console.log(name,out.length,"masked pages");
+}
+
+function renderedArticle({kind, ready = false}) {
+  const chrome = "header,footer,aside,nav,script,style,template,noscript,[hidden],[aria-hidden=true],"
+    + ".CommentBox,.comment_box,#comments,.replies,shreddit-comment-tree,[class*='advertisement']";
+  const error = ".ArticleError,.error_content,.error_page,.error-page,#challenge-running,#captcha,"
+    + "form[action*='/login'],iframe[src*='recaptcha']";
+  const isVisible = el => el?.getClientRects().length &&
+    el.ownerDocument.defaultView.getComputedStyle(el).visibility === "visible" &&
+    !el.closest("[hidden],[aria-hidden=true]");
+  const frame = kind === "web" ? null : document.querySelector("#cafe_main,#mainFrame");
+  const selectors = kind === "web" ?
+    ".write_div,.post_article,.tt_article_useless_p_margin,.entry-content,.post-content,"
+    + "[slot='text-body'],[itemprop~='articleBody'],article" :
+    ".se-main-container,.ContentRenderer,.se_component_wrap";
+  const blockedText = /^(?:접근 권한이 없|권한이 없는|게시글을 볼 수 없|삭제되었거나|삭제된 게시|존재하지 않는 게시|로그인이 필요|비공개 게시|비공개 글|카페 멤버만|Access denied|Forbidden|Not found|Page not found|This page isn't available|Verify (?:that )?you are human|Just a moment)/iu;
+  const blocked = doc => [...doc.querySelectorAll(error)].some(isVisible) || blockedText.test(doc.title.trim()) ||
+    [...doc.querySelectorAll("h1,h2,[role=alert]")].some(el => isVisible(el) && blockedText.test(el.innerText.trim()));
+  const href = location.href;
+  for (const doc of [document, isVisible(frame) ? frame.contentDocument : null].filter(Boolean)) {
+    if (blocked(doc)) return ready || {href, status: "access-or-error-page"};
+    for (const content of doc.querySelectorAll(selectors)) {
+      if (!isVisible(content) || content.closest(chrome) || !content.innerText.trim() ||
+          (content.tagName === "ARTICLE" && !content.matches("[itemprop~='articleBody']") &&
+            ![...content.querySelectorAll("p")].some(p => isVisible(p) && p.innerText.trim() && !p.closest(chrome)))) continue;
+      const walker = doc.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const range = doc.createRange(), text = [];
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        if (!node.data.trim() || node.parentElement.closest(chrome) || !isVisible(node.parentElement)) continue;
+        range.selectNodeContents(node);
+        if ([...range.getClientRects()].some(rect => rect.width && rect.height)) text.push(node.data.trim());
+      }
+      const body = text.join(" ").replace(/\s+/g, " ").trim();
+      if (!body) continue;
+      if (blockedText.test(body)) return ready || {href, status: "access-or-error-page"};
+      return ready || {href, frameHref: doc === document ? null : doc.location.href, status: "body-read", body};
+    }
+  }
+  return ready ? false : {href, status: "body-unverified"};
+}
+
+function identityMatches(canonical, observed) {
+  const wanted = prospectiveKey(canonical), actual = prospectiveKey(observed);
+  if (!wanted || !actual) return false;
+  return wanted === actual || wanted.replace(/^http:/, "https:") === actual.replace(/^http:/, "https:");
+}
+
+function frameMatches(canonical, frameHref, kind) {
+  if (!frameHref) return true;
+  if (identityMatches(canonical, frameHref)) return true;
+  if (kind !== "cafe") return false;
+  const outer = cafeIdentity(canonical), inner = cafeIdentity(frameHref);
+  return !!(outer && inner && !/^\d+$/.test(outer[0]) && /^\d+$/.test(inner[0]) && outer[1] === inner[1]);
+}
+
+async function observeProspective(page, canonical, href) {
+  if (!href) return {status: "referral-unavailable"};
+  const kind = /^(?:m\.)?(cafe|blog)\.naver\.com$/.exec(new URL(canonical).hostname)?.[1] ?? "web";
+  try {
+    await page.goto(href);
+  } catch {
+    return {status: "navigation-error"};
+  }
+  try {
+    await page.waitForFunction(renderedArticle, {kind, ready: true}, {timeout: 5000}).catch(() => {});
+    const article = await page.evaluate(renderedArticle, {kind});
+    if (article.href !== await page.url()) return {status: "stale-dom"};
+    if (article.status === "access-or-error-page") return {status: article.status};
+    if (!identityMatches(canonical, article.href) || !frameMatches(canonical, article.frameHref, kind)) {
+      return {status: "identity-unverified"};
+    }
+    if (article.status !== "body-read") return {status: article.status};
+    const body = article.body.replace(/(?:https?:\/\/|www\.)[^\s<>]+/giu, "[링크]");
+    return {status: "body-read", body: body.length > 6500 ? body.slice(0, 3750) + " […] " + body.slice(-2750) : body};
+  } catch {
+    return {status: "render-error"};
+  }
+}
+
+export async function readProspectivePages(task, directory, readLinks) {
+  const opens = parseJson(await fs.readFile(new URL("prospective-opens.json", directory)));
+  const page = opens.length ? task.page("p1") : null;
+  const packet = [], audit = [];
+  for (const {id, question, url, arm, case: topic, step, slot} of opens) {
+    const observation = await observeProspective(page, url, readLinks.get(referralKey(topic, arm, step, url)));
+    packet.push({id, question, body: observation.body ?? ""});
+    audit.push({id, case: topic, arm, slot, status: observation.status});
+  }
+  await writeJson(new URL("prospective-blind.json", directory), packet.sort((a, b) => a.id.localeCompare(b.id)));
+  await writeJson(new URL("prospective-read-audit.json", directory), audit);
 }
