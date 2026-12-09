@@ -296,3 +296,170 @@ class SearchRunTest(unittest.TestCase):
         ]:
             with self.subTest(query=query):
                 self.assertEqual(expected, plan_followup(dict(query=query, results=[]))["query"])
+
+
+class QueryFeedbackTest(unittest.TestCase):
+    def setUp(self):
+        self.second = "https://example.org/post/2"
+        self.third = "https://example.org/post/3"
+        self.search = dict(provider="dcinside", scope="galaxy", query="KT 올갈이", status="applied",
+                           results=[dict(rank=1, url=MOBILE), dict(rank=2, url=self.second),
+                                    dict(rank=3, url=self.third)])
+        self.config = dict(seed="KT 올갈이", provider="dcinside", scope="galaxy")
+        self.run = dict(searches=[self.search], query_feedback=self.config,
+                        conditions=["Fold7 coverage"], evidence=[])
+
+    def evidence(self, url, observation, *, kind="lead", read="body"):
+        self.run["evidence"].append(dict(url=url, kind=kind, read=read, observation=observation))
+
+    def test_korean_feedback_counts_canonical_sources_without_changing_the_audit(self):
+        self.run["intent"] = "firsthand"
+        self.config["seed"] = "  KT  올갈이  "
+        self.evidence(MOBILE, "올갈이 자기부담금 자기부담금")
+        self.evidence(DESKTOP, "자기부담금 폰체인지폴드8", read="comment")
+        self.evidence(DESKTOP, "폰체인지폴드8", read="attachment")
+        self.assertEqual([], analyze(self.run)["suggested_queries"])
+        self.evidence(self.second, "자기부담금", read="attachment")
+
+        before = analyze({k: v for k, v in self.run.items() if k != "query_feedback"})
+        after = analyze(self.run)
+        self.assertEqual([dict(provider="dcinside", scope="galaxy", query="KT  올갈이 자기부담금",
+                               term="자기부담금", source_count=2, source_urls=[MOBILE, self.second])],
+                         after.pop("suggested_queries"))
+        self.assertEqual(before, after)
+        self.assertEqual(["Fold7 coverage"], after["unverified_conditions"])
+
+    def test_only_short_positive_observations_from_applied_in_scope_sources_vote(self):
+        self.config["source"] = dict(provider="dcinside", scope="galaxy")
+        for row in self.search["results"]:
+            row["title"] = "clickbait clickbait sponsored"
+        self.evidence(MOBILE, "갈라짐 the and click here 후기 확인", kind="direct")
+        self.evidence(self.second, "갈라짐 the and click here 후기 확인", read="comment")
+        for url in (MOBILE, self.second):
+            self.evidence(url, "추측용어", kind="unknown")
+            self.evidence(url, "불일치용어", kind="conflict", read="comment")
+            self.evidence(url, "검색미리보기", read="snippet")
+            self.evidence(url, "덤프용어 " * 101)
+        for provider, scope, status in (("google", "galaxy", "applied"),
+                                        ("dcinside", "other", "applied"),
+                                        ("dcinside", "galaxy", "unverified"),
+                                        ("dcinside", "galaxy", "blocked")):
+            url = f"https://example.org/{provider}/{scope}/{status}"
+            self.run["searches"].append(dict(provider=provider, scope=scope, status=status, query="별도 질의",
+                                             results=[dict(rank=1, url=url)]))
+            self.evidence(url, "범위밖용어 갈라짐")
+        self.evidence("https://example.org/unlisted", "범위밖용어 갈라짐")
+
+        result = analyze(self.run)["suggested_queries"]
+        self.assertEqual([("갈라짐", 2)], [(row["term"], row["source_count"]) for row in result])
+        self.run["required_channel"] = "other"
+        self.assertEqual([], analyze(self.run)["suggested_queries"])
+        self.run["required_channel"] = "galaxy"
+        self.assertEqual(result, analyze(self.run)["suggested_queries"])
+
+        self.search["scope"] = self.config["source"]["scope"] = "boards/galaxy"
+        self.assertEqual(result, analyze(self.run)["suggested_queries"])
+
+    def test_identifiers_and_english_keep_observed_spelling_and_distinct_counts(self):
+        self.config.update(seed="Router disconnect", max_suggestions=10)
+        self.evidence(MOBILE, "ROUTER watchdog SM-F966N ERR_CONN_RESET v1.2.3 0x80070005 12345")
+        self.evidence(self.second, "watchdog sm-f966n err_conn_reset V1.2.3 0X80070005 12345")
+        self.evidence(self.third, "watchdog")
+
+        result = analyze(self.run)["suggested_queries"]
+        self.assertEqual(("watchdog", 3), (result[0]["term"], result[0]["source_count"]))
+        self.assertEqual({"SM-F966N", "ERR_CONN_RESET", "v1.2.3", "0x80070005"},
+                         {row["term"] for row in result[1:]})
+        self.assertTrue(all(row["query"] == f"Router disconnect {row['term']}" for row in result))
+        self.config.update(min_sources=3, max_suggestions=1)
+        self.assertEqual(result[:1], analyze(self.run)["suggested_queries"])
+
+    def test_same_route_attempted_and_manual_queries_are_suppressed_before_the_limit(self):
+        self.config.update(seed="router", max_suggestions=1)
+        for url in (MOBILE, self.second, self.third):
+            self.evidence(url, "watchdog recovery")
+        for url in (MOBILE, self.second):
+            self.evidence(url, "telemetry checksum")
+        self.run["searches"].extend([
+            dict(self.search, status="empty", query=" ROUTER  Watchdog ", results=[]),
+            dict(self.search, status="empty", scope="other", query="router checksum", results=[]),
+        ])
+        self.run["terms"] = [dict(url=MOBILE, phrase="recovery", query="router  Recovery",
+                                  provider="dcinside", scope="galaxy")]
+
+        result = analyze(self.run)
+        self.assertEqual([dict(query="router  Recovery", provider="dcinside", scope="galaxy")],
+                         result["pending_queries"])
+        self.assertEqual(["router checksum"], [row["query"] for row in result["suggested_queries"]])
+
+    def test_invalid_feedback_config_is_rejected(self):
+        for changes in (None, [], {}, dict(self.config, seed=" \t "), dict(self.config, seed="a\nb"),
+                        dict(self.config, provider=""), dict(self.config, scope=None),
+                        dict(self.config, min_sources=True), dict(self.config, min_sources=1),
+                        dict(self.config, max_suggestions=0), dict(self.config, max_suggestions=11),
+                        dict(self.config, source=None), dict(self.config, source={"provider": "google"}),
+                        dict(self.config, source={"provider": "google", "scope": "", "unexpected": True}),
+                        dict(self.config, unexpected=True)):
+            with self.subTest(config=changes), self.assertRaises(ValueError):
+                analyze(dict(self.run, query_feedback=changes))
+
+    def test_urls_addresses_paths_and_credential_shapes_do_not_supply_terms(self):
+        observation = (r"checksum https://host.example/trackingCode supportBox@host.example "
+                       r"C:\builds\artifactName /tmp/pipelineName site:restricted.example "
+                       r"ghp_fakeToken github_pat_fakeToken GHS_fakeToken tvly-fakeToken "
+                       r"sk-proj-fakeToken sk-svcacct-fakeToken")
+        for url in (MOBILE, self.second):
+            self.evidence(url, observation)
+        result = analyze(self.run)["suggested_queries"]
+        self.assertEqual(["checksum"], [row["term"] for row in result])
+
+    def test_read_web_docs_can_inform_github_without_ranked_document_urls(self):
+        self.config.update(seed="query expansion", provider="github", scope="repositories")
+        self.run["searches"] = []
+        self.evidence("https://example.org/pyserini/docs", "Pyserini RM3 query expansion", read="attachment")
+        self.evidence("https://example.org/pyterrier/docs", "PyTerrier RM3 query expansion", read="body")
+        self.run["terms"] = [dict(url="https://example.org/pyterrier/docs", phrase="RM3",
+                                  query="RM3 examples", provider="github", scope="repositories")]
+
+        output = analyze(self.run)
+        self.assertEqual([], output["ranked"])
+        self.assertEqual([dict(provider="github", scope="repositories", query="query expansion RM3", term="RM3",
+                               source_count=2, source_urls=["https://example.org/pyserini/docs",
+                                                            "https://example.org/pyterrier/docs"])],
+                         output["suggested_queries"])
+        self.assertEqual(["RM3 examples"], [row["query"] for row in output["pending_queries"]])
+
+        seed = "query expansion for short technical documentation searches"
+        self.config["seed"] = seed
+        self.assertEqual([f"{seed} RM3"], [row["query"] for row in analyze(self.run)["suggested_queries"]])
+        self.config["source"] = dict(provider="google", scope="")
+        self.assertEqual([], analyze(self.run)["suggested_queries"])
+
+    def test_scoped_github_docs_can_inherit_an_applied_parent_in_the_same_repo(self):
+        repo = "https://github.com/example/tools"
+        self.config.update(seed="query expansion", provider="github", scope="code",
+                           source=dict(provider="google", scope="repo:example/tools"))
+        self.run["searches"] = [dict(provider="google", scope="repo:example/tools", query="tools",
+                                     status="applied", results=[dict(rank=1, url=repo)]),
+                                dict(provider="google", scope="repo:example/tools", query="other",
+                                     status="unverified", results=[dict(rank=1, url=f"{repo}/tree/dev")])]
+        for url, parent in ((f"{repo}/blob/main/docs/one.md", repo),
+                            (f"{repo}/blob/main/docs/one.md#heading", repo),
+                            (f"{repo}/blob/main/docs/two.md", repo),
+                            (f"{repo}/blob/dev/docs/unverified.md", f"{repo}/tree/dev"),
+                            (f"{repo}/blob/main/docs/orphan.md", f"{repo}/blob/main/README.md"),
+                            ("https://github.com/example/tools-other/blob/main/docs/one.md", repo),
+                            ("https://example.org/tools/docs/one", repo)):
+            self.evidence(url, "RM3")
+            self.run["evidence"][-1]["discovered_from"] = parent
+
+        output = analyze(self.run)
+        self.assertEqual([repo], [row["url"] for row in output["ranked"]])
+        self.assertEqual([dict(provider="github", scope="code", query="query expansion RM3",
+                               term="RM3", source_count=2,
+                               source_urls=[f"{repo}/blob/main/docs/one.md", f"{repo}/blob/main/docs/two.md"])],
+                         output["suggested_queries"])
+
+        self.config["source"]["scope"] = "repository documentation"
+        self.run["searches"][0]["scope"] = "repository documentation"
+        self.assertEqual([], analyze(self.run)["suggested_queries"])

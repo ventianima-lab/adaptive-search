@@ -1,0 +1,22 @@
+{
+  "searches": [],
+  "query_feedback": {
+    "seed": "query expansion",
+    "provider": "github",
+    "scope": "in:readme archived:false fork:false"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/terrier-org/pyterrier/blob/425c660e3dfa4d48ab192a2fb0f18b682cd45da5/docs/pipeline_examples.md",
+      "kind": "lead",
+      "read": "body",
+      "observation": "We also provide RM3 query expansion."
+    },
+    {
+      "url": "https://github.com/castorini/pyserini/blob/d963e5fac93f164a9734a42bc481a30e37506f72/docs/experiments-rm3-rocchio-python.md",
+      "kind": "lead",
+      "read": "body",
+      "observation": "RM3 Feedback: Python versus Java"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
 
 def source_key(url):
@@ -240,6 +240,157 @@ def read_priority(path, terms, subjects, first_experience_seed, key):
     return priority, reason
 
 
+# Feedback uses whole observed tokens so punctuation inside a technical name survives.
+FEEDBACK_WORD = re.compile(r"[a-zA-Z0-9가-힣]+(?:[-_][a-zA-Z0-9가-힣]+)*(?:\+\+|#)?|[vV]\d+(?:\.\d+)+")
+FEEDBACK_SEPARATOR = re.compile(r"""[,;!?()[\]{}<>"'`“”‘’·。，、]+""")
+FEEDBACK_OPERATOR = re.compile(r"[/\\@:=|&%*]")
+FEEDBACK_CREDENTIAL = re.compile(r"(?<![a-z0-9])(?:gh[pousr]_|github_pat_|tvly-|sk-)", re.I | re.ASCII)
+FEEDBACK_STOP_WORDS = frozenset("""
+    about after again all also am an and any are as at be been before being both but by can
+    click clickbait could did do does done each for from get got had has have here how if in
+    into is it its just like may more most much my new no not now of on one only or other our
+    out over same see should so some sponsored than that the their them then there these they
+    this those through to too up use used very was way we were what when where which who will
+    with would yes you your
+    그리고 그러나 그러면 그거 그냥 그런 그래서 내용 대한 대해 되는 되면 되어 됩니다 다시
+    많이 모든 무슨 방법 보면 사용 설명 아래 없는 없이 여기 여러 여부 먼저 어떤 어떻게
+    에서 위한 일반 이거 이런 이렇게 이미 이상 이전 이후 입니다 있는 있다 있어 있어요
+    정보 정말 정도 정리 조금 참고 확인 후기 하는 하면 해서 해당 했어요 했습니다
+""".split())
+
+GITHUB_REPOSITORY = r"[a-z0-9][a-z0-9-]*/(?!\.{1,2}(?=[/?#]|$))[a-z0-9_.-]+"
+GITHUB_REPO_SCOPE = re.compile(
+    rf"(?P<prefix>repo:|https://github\.com/)?(?P<repo>{GITHUB_REPOSITORY})", re.I | re.ASCII
+)
+GITHUB_REPO_URL = re.compile(rf"https?://github\.com/({GITHUB_REPOSITORY})(/[^\s?#]*)?(?=[?#]|$)", re.I | re.ASCII)
+
+
+def feedback_tokens(note):
+    for word in note.split():
+        # Discard the whole chunk before splitting, including any credential fragments.
+        if FEEDBACK_OPERATOR.search(word) or FEEDBACK_CREDENTIAL.search(word):
+            continue
+        for token in FEEDBACK_SEPARATOR.split(word):
+            term = token.rstrip(".")
+            if (2 <= len(term) <= 40 and FEEDBACK_WORD.fullmatch(term)
+                    and any(char.isalpha() for char in term) and term.casefold() not in FEEDBACK_STOP_WORDS):
+                yield term
+
+
+def feedback_route(config, label):
+    provider, scope = config.get("provider"), config.get("scope")
+    if not isinstance(provider, str) or not provider.strip() or not isinstance(scope, str):
+        raise ValueError(f"{label} requires a nonempty provider and a scope string")
+    return provider, scope
+
+
+def feedback_document(url, key):
+    """Keep existing canonical keys and also collapse GitHub blob anchors for feedback."""
+    match = GITHUB_REPO_URL.match(url)
+    if not match:
+        return key, None
+    path = match[2] or ""
+    decoded = unquote(path)
+    if "\\" in decoded or {".", ".."}.intersection(decoded.split("/")):
+        return key, None
+    if path.startswith("/blob/"):
+        key = url.partition("#")[0]
+    return key, match[1].casefold()
+
+
+def eligible_feedback_document(key, repo, parent, applied, source_repo):
+    if source_repo is not None and repo != source_repo:
+        return False
+    if applied is None or key in applied:
+        return True
+    if source_repo is None or not isinstance(parent, str):
+        return False
+    # The parent must itself be an applied hit. Evidence records cannot extend the chain.
+    parent_key, parent_repo = feedback_document(parent, parent)
+    return parent_repo == source_repo and parent_key in applied
+
+
+def normalized_query(query):
+    return " ".join(query.casefold().split())
+
+
+def suggest_queries(run, ranked, recorded_queries):
+    config = run["query_feedback"]
+    if not isinstance(config, dict) or config.keys() - {
+        "seed", "provider", "scope", "min_sources", "max_suggestions", "source"
+    }:
+        raise ValueError("query_feedback must be an object with supported keys")
+
+    seed = config.get("seed")
+    seed = seed.strip() if isinstance(seed, str) else ""
+    if len(seed.splitlines()) != 1:
+        raise ValueError("query_feedback.seed must be a nonblank single-line string")
+    provider, scope = feedback_route(config, "query_feedback")
+    min_sources = config.get("min_sources", 2)
+    max_suggestions = config.get("max_suggestions", 3)
+    if type(min_sources) is not int or min_sources < 2:
+        raise ValueError("query_feedback.min_sources must be an integer of at least 2")
+    if type(max_suggestions) is not int or not 1 <= max_suggestions <= 10:
+        raise ValueError("query_feedback.max_suggestions must be an integer from 1 to 10")
+
+    applied, source_repo = None, None
+    if "source" in config:
+        source = config["source"]
+        if not isinstance(source, dict) or source.keys() != {"provider", "scope"}:
+            raise ValueError("query_feedback.source must contain only provider and scope")
+        source_route = feedback_route(source, "query_feedback.source")
+        match = GITHUB_REPO_SCOPE.fullmatch(source_route[1])
+        if match and (match["prefix"] or source_route[0] == "github"):
+            source_repo = match["repo"].casefold()
+        applied = {
+            feedback_document(item["url"], item["key"])[0]
+            for item in ranked
+            if any((path["provider"], path["scope"]) == source_route for path in item["paths"])
+        }
+
+    required_channel = run.get("required_channel", "")
+    if required_channel and required_channel not in (provider, scope):
+        return []
+    recorded = {
+        normalized_query(query)
+        for p, query, s in recorded_queries
+        if (p, s) == (provider, scope) and isinstance(query, str)
+    }
+    seed_terms = {term.casefold() for term in feedback_tokens(seed)}
+    spellings = {}
+    supporting_urls = defaultdict(dict)
+    for record in run.get("evidence", []):
+        observation = record.get("observation")
+        if (record["kind"] not in ("direct", "lead")
+                or record.get("read") not in ("body", "comment", "attachment")
+                or not isinstance(observation, str) or not 0 < len(observation) <= 500):
+            continue
+        url = record["url"]
+        key, repo = feedback_document(url, source_key(url))
+        if not eligible_feedback_document(key, repo, record.get("discovered_from"), applied, source_repo):
+            continue
+        for term in feedback_tokens(observation):
+            normalized = term.casefold()
+            if normalized not in seed_terms:
+                spellings.setdefault(normalized, term)
+                supporting_urls[normalized].setdefault(key, url)
+
+    suggestions = []
+    for normalized in sorted(supporting_urls, key=lambda term: (-len(supporting_urls[term]), term)):
+        urls = supporting_urls[normalized]
+        if len(urls) < min_sources:
+            break
+        term = spellings[normalized]
+        query = f"{seed} {term}"
+        if normalized_query(query) in recorded:
+            continue
+        suggestions.append(dict(provider=provider, scope=scope, query=query, term=term,
+                                source_count=len(urls), source_urls=list(urls.values())))
+        if len(suggestions) == max_suggestions:
+            break
+    return suggestions
+
+
 def analyze(run):
     lists = run["searches"]
     candidates = {}
@@ -330,6 +481,8 @@ def analyze(run):
         if seed_row:
             queue.insert(0, seed_row)
         result["read_order"] = queue
+    if "query_feedback" in run:
+        result["suggested_queries"] = suggest_queries(run, ranked, attempted.union(next_queries))
     return result
 
 

@@ -39,6 +39,53 @@
 
 다른 물건에서 같은 증상을 겪은 글이 섞이면 `subject_terms`에 요청한 물건의 표기를 넣는다. 예를 들어 가방 지퍼 벌어짐은 `topic_terms: ["지퍼", "자크"]`와 `subject_terms: ["가방", "백팩", "배낭"]`으로 읽기 순서를 다시 정한다. 제목에서 대상이 생략된 후보도 원 순위로 남기고, 대상을 확인할 때는 본문을 읽는다.
 
+## 이미 읽은 근거에서 후속 질의 제안 받기
+
+`python scripts/search_run.py run.json`의 입력 또는 `analyze(run)`에 최상위 `query_feedback` 객체를 넣으면 `suggested_queries`가 추가된다. 객체를 생략하면 기존 출력 형식을 사용한다.
+
+| `query_feedback` 필드 | 입력 형식 |
+|---|---|
+| `seed` | 필수 문자열. 내용이 있는 한 줄이며 양끝 공백을 제거한다. 짧은 원 질의를 권장하며, 입력한 어절과 내부 공백을 모두 보존한다. |
+| `provider` | 필수 문자열. 제안 질의를 보낼 검색 제공자. |
+| `scope` | 필수 문자열. 제안 질의를 보낼 범위. 범위를 따로 주지 않으면 `""`를 쓴다. |
+| `source` | 선택 객체. 근거 출처를 제한하려면 `{"provider": "…", "scope": "…"}`로 지정한다. 두 값은 실제 `applied` 검색 기록과 정확히 일치해야 한다. |
+| `min_sources` | 선택 정수. 최소 2, 기본 2. |
+| `max_suggestions` | 선택 정수. 1~10, 기본 3. |
+
+알 수 없는 필드나 잘못된 값은 입력 오류다. `direct` 또는 `lead`로 기록한 `body`, `comment`, `attachment`의 짧은 `observation`(최대 500자)을 사용한다. 제목·검색 요약, `unknown`·`conflict` 기록은 제안 집계에서 빠진다. `required_channel`을 지정했다면 그 값이 제안 대상 `provider` 또는 `scope`와 일치할 때만 제안한다.
+
+`source`를 생략하면 README에서 따라간 문서나 사용자가 제공한 링크도 읽은 기록으로 사용할 수 있다. 이 경우 일반 웹 문서로 GitHub 질의를 제안할 수 있으며 입력의 `searches`는 빈 배열이어도 된다. `source`를 지정하면 그 경로의 `applied` 목록에서 확인한 출처만 사용한다. `source.scope`가 `repo:owner/repo`, `https://github.com/owner/repo` 또는 제공자가 `github`일 때 `owner/repo`이면 읽은 근거에 `discovered_from`으로 실제 목록의 부모 URL을 적을 수 있다. 부모 URL과 열린 문서가 지정한 GitHub 저장소에 속할 때만 근거를 인정한다. 검색 결과에는 실제 표시된 부모만 기록한다. 그 외 범위에서는 실제 결과 URL로 출처를 확인한다.
+
+한글·영문 어휘와 `SM-F966N`, `ERR_CONN_RESET` 같은 식별자를 추려 일반적인 표현과 알려진 API 키 접두사가 붙은 토큰을 거른다. 같은 글은 어휘당 한 표를 얻는다. 여러 글에서 관측된 어휘를 지지 출처 수 순으로 제안하며, 각 질의는 `seed` 뒤에 어휘 하나를 붙인다. `source_urls`에는 출처별로 입력에 기록한 URL 하나가 들어가며, `source_count`는 URL 배열의 길이다. 같은 대상 경로에서 이미 시도했거나 `pending_queries`에 들어간 질의는 건너뛴다. 한 출처에서 찾은 별칭은 기존 `terms`에 기록해 `pending_queries`로 다룰 수 있다. 제안이 없으면 빈 배열을 반환한다.
+
+아래 가상 기록을 UTF-8 `run.json`으로 저장해 같은 명령으로 실행한다.
+
+```json
+{
+  "conditions": ["Fold7 적용"],
+  "query_feedback": {"seed": "KT 올갈이", "provider": "forum", "scope": "galaxy"},
+  "searches": [
+    {"provider": "forum", "scope": "galaxy", "query": "KT 올갈이", "status": "applied",
+     "results": [{"rank": 1, "url": "https://example.org/1"}, {"rank": 2, "url": "https://example.org/2"}]}
+  ],
+  "evidence": [
+    {"url": "https://example.org/1", "kind": "lead", "read": "body", "observation": "Fold8 자기부담금"},
+    {"url": "https://example.org/2", "kind": "lead", "read": "comment", "observation": "자기부담금"}
+  ]
+}
+```
+
+```json
+{
+  "suggested_queries": [
+    {"provider": "forum", "scope": "galaxy", "query": "KT 올갈이 자기부담금", "term": "자기부담금",
+     "source_count": 2, "source_urls": ["https://example.org/1", "https://example.org/2"]}
+  ]
+}
+```
+
+검토할 질의만 추가하는 로컬 어휘 집계다. 검색을 실행하려면 호출자가 별도로 판단하고, 그 결과는 실행 후 관측한 상태로 기록한다. 예시의 `Fold7 적용`은 `unverified_conditions`에 남는다.
+
 ## Google 첫 페이지에서 두 번째 질의 고르기
 
 Google을 첫 경로로 쓰는 2회 검색 비교에서는 실제 적용된 첫 페이지의 자연 검색 결과를 UTF-8 JSON으로 `python scripts/search_run.py --plan-followup`의 표준 입력에 넘긴다. 입력에는 Google의 실제 `query`, 원래 순위·제목·URL을 담은 `results`, `topic_terms`, `subject_terms`를 넣는다. 사용자가 채널을 지정했으면 `required_channel`에 그 이름을 넣는다. 이 명령은 다음 질의만 제안하며 검색은 별도로 수행한다.

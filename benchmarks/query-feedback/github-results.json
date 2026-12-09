@@ -1,0 +1,118 @@
+[
+  {
+    "provider": "github",
+    "scope": "in:readme archived:false fork:false",
+    "query": "query expansion",
+    "status": "applied",
+    "results": [
+      {
+        "rank": 1,
+        "title": "tobi/qmd",
+        "url": "https://github.com/tobi/qmd"
+      },
+      {
+        "rank": 2,
+        "title": "MISP/misp-modules",
+        "url": "https://github.com/MISP/misp-modules"
+      },
+      {
+        "rank": 3,
+        "title": "shieldfy/API-Security-Checklist",
+        "url": "https://github.com/shieldfy/API-Security-Checklist"
+      },
+      {
+        "rank": 4,
+        "title": "darkoperator/dnsrecon",
+        "url": "https://github.com/darkoperator/dnsrecon"
+      },
+      {
+        "rank": 5,
+        "title": "Martian-Engineering/lossless-claw",
+        "url": "https://github.com/Martian-Engineering/lossless-claw"
+      },
+      {
+        "rank": 6,
+        "title": "adelsz/pgtyped",
+        "url": "https://github.com/adelsz/pgtyped"
+      },
+      {
+        "rank": 7,
+        "title": "RediSearch/RediSearch",
+        "url": "https://github.com/RediSearch/RediSearch"
+      },
+      {
+        "rank": 8,
+        "title": "pdichone/advanced-rag-techniques",
+        "url": "https://github.com/pdichone/advanced-rag-techniques"
+      },
+      {
+        "rank": 9,
+        "title": "scaledown-team/scaledown",
+        "url": "https://github.com/scaledown-team/scaledown"
+      },
+      {
+        "rank": 10,
+        "title": "geduldig/TwitterAPI",
+        "url": "https://github.com/geduldig/TwitterAPI"
+      }
+    ]
+  },
+  {
+    "provider": "github",
+    "scope": "in:readme archived:false fork:false",
+    "query": "query expansion RM3",
+    "status": "applied",
+    "results": [
+      {
+        "rank": 1,
+        "title": "Zleap-AI/SAG-Benchmark",
+        "url": "https://github.com/Zleap-AI/SAG-Benchmark"
+      },
+      {
+        "rank": 2,
+        "title": "caiyinqiong/Semantic-Retrieval-Models",
+        "url": "https://github.com/caiyinqiong/Semantic-Retrieval-Models"
+      },
+      {
+        "rank": 3,
+        "title": "diazf/indri",
+        "url": "https://github.com/diazf/indri"
+      },
+      {
+        "rank": 4,
+        "title": "biocaddie/uiuc-biocaddie-pilot",
+        "url": "https://github.com/biocaddie/uiuc-biocaddie-pilot"
+      },
+      {
+        "rank": 5,
+        "title": "dwaipayanroy/Relevance-Model",
+        "url": "https://github.com/dwaipayanroy/Relevance-Model"
+      },
+      {
+        "rank": 6,
+        "title": "elsevierlabs-os/anserini-solr-plugin",
+        "url": "https://github.com/elsevierlabs-os/anserini-solr-plugin"
+      },
+      {
+        "rank": 7,
+        "title": "laura-dietz/trec-car-methods",
+        "url": "https://github.com/laura-dietz/trec-car-methods"
+      },
+      {
+        "rank": 8,
+        "title": "JMMackenzie/RMQV",
+        "url": "https://github.com/JMMackenzie/RMQV"
+      },
+      {
+        "rank": 9,
+        "title": "uiucGSLIS/ir-tools",
+        "url": "https://github.com/uiucGSLIS/ir-tools"
+      },
+      {
+        "rank": 10,
+        "title": "ovidiu-eremia/mind-mem",
+        "url": "https://github.com/ovidiu-eremia/mind-mem"
+      }
+    ]
+  }
+]
