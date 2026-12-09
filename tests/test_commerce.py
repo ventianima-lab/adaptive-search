@@ -1,5 +1,7 @@
 import json
 import io
+import subprocess
+import sys
 import tempfile
 import unittest
 from contextlib import redirect_stdout
@@ -65,6 +67,61 @@ class StructuredListingTests(unittest.TestCase):
         self.assertEqual(listings[0]["listed_total"], {"status": "listed_total", "amount": "145500", "currency": "KRW"})
         self.assertEqual(listings[0]["price_conditions"][1]["priceType"], "https://schema.org/Discount")
         self.assertEqual(listings[1]["availability"], "OutOfStock")
+
+    def test_equal_price_and_status_do_not_merge_dated_offers(self):
+        product_url = "https://operator.example/tour"
+        offer = {
+            "@type": "Offer", "price": "49000", "priceCurrency": "KRW",
+            "availability": "InStock", "seller": {"name": "Tour operator"},
+        }
+        dec18 = {**offer, "@id": "dec18", "url": f"{product_url}?date=2026-12-18"}
+        dec27 = {**offer, "@id": "dec27", "url": f"{product_url}?date=2026-12-27"}
+        product = {
+            "@type": "Product", "name": "Kyoto bus tour", "url": product_url,
+            "offers": [dec18, dec27, dict(reversed(dec18.items()))],
+        }
+        html = '<script type="application/ld+json">' + json.dumps(product) + "</script>"
+
+        rows = extract_listings(html)
+
+        self.assertEqual([row["url"] for row in rows], [product_url, product_url])
+        self.assertEqual([row["offer_id"] for row in rows], ["dec18", "dec27"])
+        self.assertEqual([row["offer_url"] for row in rows], [dec18["url"], dec27["url"]])
+
+    def test_four_stop_and_two_stop_offers_keep_independent_date_states(self):
+        # Synthetic JSON-LD for the documented Kyoto comparison, with no live lookup.
+        four_stop = "https://operator.example/four-stop"
+        two_stop = "https://marketplace.example/two-stop"
+        observations = [
+            ("4 stops", four_stop, "Tour operator", "2026-12-18", "SoldOut", None),
+            ("4 stops", four_stop, "Tour operator", "2026-12-27", "InStock", "147000"),
+            ("2 stops, admission included", two_stop, "Marketplace seller", "2026-12-18", "InStock", "119400"),
+            ("2 stops, admission included", two_stop, "Marketplace seller", "2026-12-27", "SoldOut", None),
+        ]
+        products = [
+            {
+                "@type": "Product", "name": "Kyoto bus tour", "url": url,
+                "additionalProperty": [{"name": "option", "value": option}],
+                "offers": {
+                    "url": f"{url}?date={date}&party=3", "seller": {"name": seller},
+                    "availability": availability, "price": price, "priceCurrency": "KRW",
+                },
+            }
+            for option, url, seller, date, availability, price in observations
+        ]
+        html = '<script type="application/ld+json">' + json.dumps(products) + "</script>"
+
+        rows = extract_listings(html)
+
+        actual = [
+            (row["options"], row["url"], row["seller"], row["offer_url"], row["availability"], row["price"])
+            for row in rows
+        ]
+        expected = [
+            (option, url, seller, f"{url}?date={date}&party=3", availability, price)
+            for option, url, seller, date, availability, price in observations
+        ]
+        self.assertEqual(actual, expected)
 
     def test_conditional_shipping_does_not_produce_total(self):
         result = listed_total({"price": "100", "currency": "KRW", "shipping": {
@@ -194,6 +251,42 @@ class CliTests(unittest.TestCase):
         self.assertEqual(exit_code, 0)
         rows = json.loads(output.getvalue())
         self.assertEqual(rows[0]["url"], "https://example.test/item")
+
+    def test_html_cli_exposes_each_offer_discriminator_when_present(self):
+        offer = {
+            "@type": "Offer", "price": "49000", "priceCurrency": "KRW",
+            "availability": "InStock", "seller": {"name": "Tour operator"},
+            "description": "Offer details",
+        }
+        discriminators = (
+            ("name", "offer_name", ("Two stops", "Four stops")),
+            ("sku", "offer_sku", ("TOUR-2", "TOUR-4")),
+            ("availabilityStarts", "offer_availability_starts", ("2026-12-10", "2026-12-12")),
+            ("availabilityEnds", "offer_availability_ends", ("2026-12-18", "2026-12-27")),
+        )
+        script = Path(__file__).resolve().parents[1] / "scripts" / "commerce.py"
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "page.html"
+            for source, output, values in discriminators:
+                with self.subTest(source=source):
+                    product = {
+                        "@type": "Product", "name": "Kyoto bus tour", "sku": "TOUR",
+                        "offers": [offer, *({**offer, source: value} for value in values)],
+                    }
+                    html = '<script type="application/ld+json">' + json.dumps(product) + "</script>"
+                    path.write_text(html, encoding="utf-8")
+                    result = subprocess.run(
+                        [sys.executable, "-B", str(script), "--html", str(path)],
+                        check=True, capture_output=True, encoding="utf-8",
+                    )
+                    rows = json.loads(result.stdout)
+
+                    self.assertEqual(len(rows), 3)
+                    self.assertEqual([row[output] for row in rows[1:]], list(values))
+                    self.assertEqual([row["sku"] for row in rows], ["TOUR"] * 3)
+                    for index, row in enumerate(rows):
+                        offer_keys = {key for key in row if key.startswith("offer_")}
+                        self.assertEqual(offer_keys, {output} if index else set())
 
 
 if __name__ == "__main__":

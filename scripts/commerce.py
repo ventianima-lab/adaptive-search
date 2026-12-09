@@ -225,7 +225,7 @@ def listed_total(candidate: Mapping[str, Any]) -> dict[str, Any]:
 def extract_listings(html_text: str, page_url: str = "") -> list[dict[str, Any]]:
     """Extract Product/Car JSON-LD only; absent values remain None."""
     results: list[dict[str, Any]] = []
-    seen: set[tuple[str, ...]] = set()
+    seen: set[tuple[str, str]] = set()
     for document in _script_jsonld(html_text):
         for node in _objects(document):
             types = _type_names(node.get("@type"))
@@ -236,24 +236,21 @@ def extract_listings(html_text: str, page_url: str = "") -> list[dict[str, Any]]
             offers = _offers(node)
             if not offers:
                 offers = [{}]
+            product_key = json.dumps(
+                {field: value for field, value in node.items() if field != "offers"},
+                sort_keys=True,
+            )
             for offer in offers:
-                amount, currency = _price(offer)
-                url = node.get("url") or offer.get("url") or page_url
-                title = node.get("name")
-                # One Product node may contain many Offer nodes for the same page.
-                # Keep distinct seller/price/availability offers as separate rows.
-                key = (
-                    "product" if is_product else "vehicle", str(url), str(title),
-                    str(amount), str(currency), str(_name(offer.get("seller"))),
-                    str(_name(offer.get("availability"))),
-                )
+                # A listing page can have multiple variants with identical headline fields.
+                key = (product_key, json.dumps(offer, sort_keys=True))
                 if key in seen:
                     continue
                 seen.add(key)
+                amount, currency = _price(offer)
                 common = {
                     "kind": "product" if is_product else "vehicle",
-                    "title": title,
-                    "url": url,
+                    "title": node.get("name"),
+                    "url": node.get("url") or offer.get("url") or page_url,
                     "price": amount,
                     "currency": currency,
                     "availability": _name(offer.get("availability")),
@@ -262,6 +259,17 @@ def extract_listings(html_text: str, page_url: str = "") -> list[dict[str, Any]]
                     "shipping": offer.get("shippingDetails"),
                     "price_eligibility": _eligibility(offer),
                 }
+                for field, output_field in (
+                    ("url", "offer_url"),
+                    ("@id", "offer_id"),
+                    ("name", "offer_name"),
+                    ("sku", "offer_sku"),
+                    ("availabilityStarts", "offer_availability_starts"),
+                    ("availabilityEnds", "offer_availability_ends"),
+                ):
+                    value = offer.get(field)
+                    if isinstance(value, str) and value.strip():
+                        common[output_field] = value
                 if is_product:
                     specs = _price_specs(offer)
                     common.update({
