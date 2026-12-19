@@ -463,3 +463,48 @@ class QueryFeedbackTest(unittest.TestCase):
         self.config["source"]["scope"] = "repository documentation"
         self.run["searches"][0]["scope"] = "repository documentation"
         self.assertEqual([], analyze(self.run)["suggested_queries"])
+
+
+class ConditionGroupRegression(unittest.TestCase):
+    def check(self, entries, groups=None):
+        import search_run
+        run={"searches":[],"conditions":["course","date"],"evidence":entries}
+        if groups is not None:
+            run["condition_groups"]=groups
+        return search_run.analyze(run)
+
+    def evidence(self, suffix, cond, case=None, kind="direct"):
+        row=dict(url="https://example.org/"+suffix,kind=kind,read="body",observation="Verified excerpt",conditions=cond)
+        if case is not None:
+            row["case_id"]=case
+        return row
+
+    def test_different_documents_unkeyed_do_not_join(self):
+        g=[dict(id="booking",conditions=["course","date"])]
+        result=self.check([self.evidence("a",["course"]),self.evidence("b",["date"])],g)
+        self.assertEqual(result["unverified_conditions"],[])
+        self.assertEqual(result["unverified_groups"],["booking"])
+
+    def test_verified_case_id_can_join_across_sources(self):
+        g=[dict(id="booking",conditions=["course","date"])]
+        result=self.check([self.evidence("a",["course"],"A"),self.evidence("b",["date"],"A")],g)
+        self.assertEqual(result["group_checks"][0]["state"],"satisfied")
+
+    def test_conflict_does_not_poison_other_case_or_disappear(self):
+        g=[dict(id="booking",conditions=["course","date"])]
+        entries=[self.evidence("a",["course","date"],"A"),self.evidence("b",["date"],"A","conflict")]
+        self.assertEqual(self.check(entries,g)["group_checks"][0]["state"],"conflict")
+        entries.append(self.evidence("c",["course","date"],"B"))
+        out=self.check(entries,g)
+        self.assertEqual(out["group_checks"][0]["state"],"satisfied")
+        self.assertEqual(out["condition_conflicts"],["date"])
+        self.assertEqual(self.check(entries)["condition_conflicts"],["date"])
+
+    def test_group_schema_and_case_id_validation(self):
+        for groups in ({},[dict(id="bad",conditions=["course","unknown"])],
+                       [dict(id="bad",conditions=["course","course"])],
+                       [dict(id="",conditions=["course","date"])]):
+            with self.subTest(groups=groups),self.assertRaises(ValueError):
+                self.check([],groups)
+        with self.assertRaises(ValueError):
+            self.check([self.evidence("a",["course"]," ")])

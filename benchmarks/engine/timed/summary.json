@@ -1,0 +1,304 @@
+{
+  "questions": 20,
+  "slots_per_arm": 40,
+  "pooled_direct": 34,
+  "arms": {
+    "google": {
+      "direct": 14,
+      "topics": 11,
+      "reads": 31,
+      "queries": 38,
+      "opens": 36,
+      "credits": 0,
+      "routes": {
+        "google:web": 38
+      },
+      "search_status": {
+        "applied": 38
+      },
+      "access": {
+        "body-read": 31,
+        "blocked": 2,
+        "timeout": 1,
+        "body-unverified": 1,
+        "identity-unverified": 1
+      },
+      "pooled": {
+        "outside-lists": 16,
+        "hit": 14,
+        "not-selected": 4
+      },
+      "seconds": 127.47,
+      "median_s": 5.62,
+      "median_first_direct_s": 4.77,
+      "seconds_per_hit": 9.1,
+      "body_tokens": 54342,
+      "body_tokens_per_hit": 3882,
+      "selected_chars": null
+    },
+    "naver": {
+      "direct": 7,
+      "topics": 5,
+      "reads": 33,
+      "queries": 38,
+      "opens": 38,
+      "credits": 0,
+      "routes": {
+        "naver:integrated": 38
+      },
+      "search_status": {
+        "applied": 38
+      },
+      "access": {
+        "body-read": 33,
+        "frame-identity-unverified": 3,
+        "identity-unverified": 1,
+        "body-unverified": 1
+      },
+      "pooled": {
+        "hit": 7,
+        "outside-lists": 23,
+        "not-selected": 4
+      },
+      "seconds": 145.81,
+      "median_s": 6.73,
+      "median_first_direct_s": 5.83,
+      "seconds_per_hit": 20.83,
+      "body_tokens": 62267,
+      "body_tokens_per_hit": 8895,
+      "selected_chars": null
+    },
+    "tavily": {
+      "direct": 4,
+      "topics": 4,
+      "reads": 30,
+      "queries": 40,
+      "opens": 37,
+      "credits": 40,
+      "routes": {
+        "tavily:web": 40
+      },
+      "search_status": {
+        "applied": 40
+      },
+      "access": {
+        "body-read": 30,
+        "body-unverified": 3,
+        "navigation-or-render-error": 3,
+        "browser-adapter-error": 1
+      },
+      "pooled": {
+        "outside-lists": 29,
+        "hit": 4,
+        "not-selected": 1
+      },
+      "seconds": 143.42,
+      "median_s": 7.15,
+      "median_first_direct_s": 6.78,
+      "seconds_per_hit": 35.85,
+      "body_tokens": 45378,
+      "body_tokens_per_hit": 11344,
+      "selected_chars": null
+    },
+    "previous": {
+      "direct": 13,
+      "topics": 11,
+      "reads": 32,
+      "queries": 40,
+      "opens": 38,
+      "credits": 0,
+      "routes": {
+        "google:web": 40
+      },
+      "search_status": {
+        "applied": 40
+      },
+      "access": {
+        "body-read": 32,
+        "dialog-blocked": 1,
+        "identity-unverified": 2,
+        "body-unverified": 2,
+        "blocked": 1
+      },
+      "pooled": {
+        "outside-lists": 17,
+        "hit": 13,
+        "not-selected": 4
+      },
+      "seconds": 137.76,
+      "median_s": 6.02,
+      "median_first_direct_s": 4.86,
+      "seconds_per_hit": 10.6,
+      "body_tokens": 55967,
+      "body_tokens_per_hit": 4305,
+      "selected_chars": null
+    },
+    "engine": {
+      "direct": 18,
+      "topics": 11,
+      "reads": 37,
+      "queries": 38,
+      "opens": 38,
+      "credits": 0,
+      "routes": {
+        "google:web": 19,
+        "naver:blog": 19
+      },
+      "search_status": {
+        "applied": 38
+      },
+      "access": {
+        "body-read": 37,
+        "body-unverified": 1
+      },
+      "pooled": {
+        "outside-lists": 8,
+        "hit": 18,
+        "not-selected": 8
+      },
+      "seconds": 115.7,
+      "median_s": 5.84,
+      "median_first_direct_s": 4.07,
+      "seconds_per_hit": 6.43,
+      "body_tokens": 65311,
+      "body_tokens_per_hit": 3628,
+      "selected_chars": 88394
+    }
+  },
+  "paired": {
+    "google": {
+      "win": 7,
+      "tie": 9,
+      "loss": 4,
+      "sign_p": 0.548828,
+      "difference_per_question": 0.2,
+      "bootstrap_95": [
+        -0.15,
+        0.55
+      ]
+    },
+    "naver": {
+      "win": 8,
+      "tie": 11,
+      "loss": 1,
+      "sign_p": 0.039062,
+      "difference_per_question": 0.55,
+      "bootstrap_95": [
+        0.2,
+        0.95
+      ]
+    },
+    "tavily": {
+      "win": 9,
+      "tie": 11,
+      "loss": 0,
+      "sign_p": 0.003906,
+      "difference_per_question": 0.7,
+      "bootstrap_95": [
+        0.35,
+        1.1
+      ]
+    },
+    "previous": {
+      "win": 7,
+      "tie": 10,
+      "loss": 3,
+      "sign_p": 0.34375,
+      "difference_per_question": 0.25,
+      "bootstrap_95": [
+        -0.1,
+        0.6
+      ]
+    }
+  },
+  "caps": {
+    "primary": {
+      "google": [
+        14,
+        11
+      ],
+      "naver": [
+        7,
+        5
+      ],
+      "tavily": [
+        4,
+        4
+      ],
+      "previous": [
+        13,
+        11
+      ],
+      "engine": [
+        18,
+        11
+      ]
+    },
+    "20s": {
+      "google": [
+        14,
+        11
+      ],
+      "naver": [
+        7,
+        5
+      ],
+      "tavily": [
+        4,
+        4
+      ],
+      "previous": [
+        13,
+        11
+      ],
+      "engine": [
+        18,
+        11
+      ]
+    },
+    "40s": {
+      "google": [
+        14,
+        11
+      ],
+      "naver": [
+        7,
+        5
+      ],
+      "tavily": [
+        4,
+        4
+      ],
+      "previous": [
+        13,
+        11
+      ],
+      "engine": [
+        18,
+        11
+      ]
+    },
+    "20s_4k": {
+      "google": [
+        11,
+        8
+      ],
+      "naver": [
+        7,
+        5
+      ],
+      "tavily": [
+        2,
+        2
+      ],
+      "previous": [
+        11,
+        9
+      ],
+      "engine": [
+        15,
+        11
+      ]
+    }
+  }
+}

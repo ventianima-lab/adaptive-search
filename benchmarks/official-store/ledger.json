@@ -1,0 +1,109 @@
+{
+  "note": "이전 교토 사례를 이용한 오프라인 회귀 입력. 가격과 날짜 상태는 당시 관찰값이다.",
+  "required_fields": [
+    "price",
+    "availability",
+    "departure"
+  ],
+  "discovered": [
+    {
+      "id": "A2",
+      "operator": "여행 한 그릇",
+      "product": "교토 4곳",
+      "seller": "공식몰",
+      "date": "2026-12-27",
+      "option": "입장료 별도",
+      "party": "3인",
+      "url": "https://www.a-bowl-of-travel.com/shop/item.php?it_id=1745209893",
+      "direct_store": true
+    },
+    {
+      "id": "B1",
+      "operator": "여행 한 그릇",
+      "product": "교토 2곳",
+      "seller": "여기어때",
+      "date": "2026-12-18",
+      "option": "입장권 포함",
+      "party": "3인",
+      "url": "https://www.yeogi.com/experience/detail/투어-교토-일일버스투어-p2354"
+    }
+  ],
+  "official": [
+    {
+      "operator": "여행 한 그릇",
+      "authority": "운영사 공식 카탈로그에서 상품과 경유지를 대조",
+      "catalog": {
+        "status": "read",
+        "url": "https://www.a-bowl-of-travel.com/shop/",
+        "evidence": "교토 4곳 상품 목록"
+      },
+      "products": [
+        {
+          "product": "교토 4곳",
+          "status": "read",
+          "url": "https://www.a-bowl-of-travel.com/shop/item.php?it_id=1745209893",
+          "evidence": "아라시야마, 금각사, 후시미이나리, 청수사"
+        },
+        {
+          "product": "교토 2곳",
+          "status": "not-found",
+          "attempt": "같은 운영사의 공개 카탈로그에서 입장권 포함 2곳 상품 대조 미확인"
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "A2-price",
+      "operator": "여행 한 그릇",
+      "product": "교토 4곳",
+      "seller": "공식몰",
+      "date": "2026-12-27",
+      "option": "입장료 별도",
+      "party": "3인",
+      "url": "https://www.a-bowl-of-travel.com/shop/item.php?it_id=1745209893",
+      "direct_store": true,
+      "checked_at": "당시 관찰 기록, 정확한 시각 미상",
+      "evidence": "기본가 49,000원 × 3, 날짜 추가금 0원, 날짜 선택 허용",
+      "price": 147000,
+      "currency": "KRW",
+      "availability": "selectable"
+    },
+    {
+      "id": "B1-price",
+      "operator": "여행 한 그릇",
+      "product": "교토 2곳",
+      "seller": "여기어때",
+      "date": "2026-12-18",
+      "option": "입장권 포함",
+      "party": "3인",
+      "url": "https://www.yeogi.com/experience/detail/투어-교토-일일버스투어-p2354",
+      "checked_at": "당시 관찰 기록, 정확한 시각 미상",
+      "evidence": "3인 정상가와 조건부 쿠폰 표시",
+      "price": 119400,
+      "currency": "KRW",
+      "discount": 113430,
+      "eligibility": "해당 표시 쿠폰 5% 적용 가능 시"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "A2",
+      "state": "include",
+      "row": "4곳 일정",
+      "claims": {
+        "price": "A2-price",
+        "availability": "A2-price"
+      }
+    },
+    {
+      "id": "B1",
+      "state": "include",
+      "row": "2곳 일정",
+      "claims": {
+        "price": "B1-price",
+        "discount": "B1-price"
+      }
+    }
+  ]
+}

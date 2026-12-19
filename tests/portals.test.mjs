@@ -27,8 +27,10 @@ test("builds distinct portal and channel links without rewriting the query", () 
     assert.equal(url.searchParams.get(item.portal === "google" ? "q" : item.portal === "daum" ? "q" : "query"), query);
   }
   assert.equal(new URL(links[3].url).searchParams.get("ssc"), "tab.cafe.all");
-  assert.equal(new URL(links[4].url).searchParams.get("w"), "web");
-  assert.equal(new URL(links[5].url).searchParams.get("w"), "cafe");
+  for(const [i,scope] of [[4,"web"],[5,"cafe"]]){
+    assert.equal(new URL(links[i].url).searchParams.get("w"),"fusion");
+    assert.equal(new URL(links[i].url).searchParams.get("col"),scope);
+  }
 });
 
 test("does not mistake a requested legacy filter for actual Naver scope", () => {

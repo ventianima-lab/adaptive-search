@@ -78,7 +78,16 @@
 
 ## CLI
 
-검색 경로 JSON 출력:
+**공개 후보 찾기:** [검색 엔진](engine.md)은 지정된 브라우저 권한으로 검색 목록을 확인한다. `shopping:naver`와 `shopping:danawa`에서 검증된 직접 상품 카드만 후보로 받아들인다. 광고·경유 주소·보안 화면은 상품이나 빈 목록으로 세지 않는다. 다음 예시는 라이브 검색이며, 검색 카드의 가격 문자열로 최종 가격·재고를 판정하지 않는다.
+
+```powershell
+python scripts/engine.py "갤럭시 버즈3 프로 SM-R630N" --intent product --route shopping:naver --route shopping:danawa --searches 2 --opens 2
+python scripts/engine.py "교토 버스투어" --intent booking --operator "운영사 공개 명칭" --searches 4 --opens 4
+```
+
+예약에서 확인된 운영사 이름을 `--operator`에 넣으면 예산 안에서 공식몰 찾기에 검색을 배정한다. 답변에는 실제 상호를 사용한다. 정해진 공개 상세·동일 사이트 카탈로그 링크만 후보로 따라가며, `operators`의 `needs-authority-check`는 원문 후보를 열었다는 뜻이지 공식 판매 확인이 아니다. 별도 항공권 단계나 중고차 매물 검증을 일반 검색만으로 완료 처리하지 않는다.
+
+**경로 만들기/로컬 파싱:** 아래 `commerce.py` 실행은 네트워크를 호출하지 않는다. 검색 경로 JSON 출력:
 
 ```powershell
 python scripts/commerce.py --query "갤럭시 버즈3 프로" --category product
@@ -94,3 +103,15 @@ python scripts/commerce.py --html .\saved-listing.html --page-url "https://examp
 `--html`은 지정된 로컬 파일만 읽는다. JSON-LD에서 상품과 오퍼 내용이 모두 같은 반복 항목을 한 번만 반환한다. 표시 가격·판매자가 같아도 원문 구조화 데이터의 상품·오퍼 정보가 다르면 행을 각각 보존한다. 오퍼에 공개된 값이 있으면 `offer_url`, `offer_id`, `offer_name`, `offer_sku`, `offer_availability_starts`, `offer_availability_ends`를 제공한다. 가용 시작·종료 값은 원문 그대로 표시한다. 이용 날짜·좌석·출발 여부는 공개 예약 화면의 근거를 장부에 기록한다.
 
 가격 표본 함수는 ISO 4217 통화, 유한한 0 이상 가격, 동일한 차량/상품 식별 필드와 명시적인 `InStock`/`판매중` 상태만 표본에 넣는다. 판매완료·매진 행, NaN/Infinity·음수 가격, 통화 누락/오류, 계약중 또는 상태 미확인 행은 제외 이유와 함께 세고, 유효 행이 없으면 범위를 내지 않는다. 결과는 유효 행의 관측 범위일 뿐 일반 시세가 아니다.
+
+
+## 수동 오퍼 장부 검산
+
+`python scripts/offer_audit.py offers-ledger.json`은 이미 확보한 관측과 비교표의 일치를 로컬에서 검사한다. `commerce.py --range`의 가격 표본 입력이나 `engine.py`의 출력과는 다른 형식이다.
+
+- `discovered`: 후보별 고유 `id`·공개 `url`과 `operator`, `product`, `seller`, `date`, `option`, `party`를 남긴다. 포함 후보에서 비교 키는 모두 필요하다. 모르는 값을 다른 후보에서 복사하지 않는다.
+- `official`: 운영사별 `operator`, 공식임을 확인한 `authority`, `catalog`, `products`. `read`는 공개 URL과 근거를, `blocked` 또는 `not-found`는 실제 시도를 함께 기록한다. 공식몰에 비슷한 상품이 있다는 사실을 같은 상품으로 세지 않는다.
+- `observations`: 고유 `id`, 동일 비교 키와 URL, `checked_at`, 근거 위치 `evidence` 및 실제 확인한 필드를 기록한다. 가격·할인가(할인액이 아닌 조건부 최종 가격)는 유한한 0 이상 JSON 숫자와 세 글자 통화 표기, 할인 적용 조건을 적는다. 같은 비교 단위의 일반가와 할인가가 통화가 다르거나 동일 통화인데 할인가가 더 높으면 오류로 표시한다. 통화 표기 형식을 확인할 뿐 환율 변환·구매 가능 여부를 검증하지 않는다. 날짜 선택 가능과 좌석 확인, 출발 확정은 서로 다른 관측이다.
+- `decisions`: 각 후보 `id`의 `state`에 `include`, `exclude`, `unverified` 중 하나를 적는다. 포함은 비교표 행 `row`, 제외·미확인은 `reason`이 필요하다. 가격·할인·가용성·출발·포함 항목의 주장은 `claims`에서 해당 관측 ID를 가리킨다. 필요한 항목은 최상위 `required_fields`에 적는다.
+
+출력의 `needs-correction`은 장부 누락·불일치, `limited`는 확인이 더 필요한 항목, `reconciled`는 입력 장부의 일관성을 뜻한다. 이 도구는 사이트를 열어 사실을 새로 확인하거나 결제하지 않는다. 검색할 문구가 `follow_up`에 나와도 별도 실행과 검증이 필요하다. 장부에 회원정보·결제정보·비공개 식별자를 넣지 않는다.

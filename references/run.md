@@ -1,5 +1,7 @@
 # 검색 결과를 합치고 다음 질의 정하기
 
+실제 공개 질의를 보내고 후보 원문까지 열려면 [검색 엔진 CLI](engine.md)를 사용한다. `engine.py --replay`는 그 엔진용 관측 입력을 로컬에서 읽는다. 반면 이 문서의 `search_run.py run.json`은 직접 기록한 목록·근거를 **합치고 다음 질의를 제안**할 뿐, 웹을 열거나 결과를 새로 얻지 않는다. 두 입력 JSON은 호환 형식이 아니다.
+
 영문 원문 후보의 어휘와 질문 표현 차이가 크면 `scripts.retrieval.rank_candidates(query, candidates, method="hybrid")`를 사용할 수 있다. 선택적 의존성은 저장소의 benchmarks/public/requirements.txt에 있다. 개인 환경에 별도 런타임을 둔 경우 Windows에서는 `~/.codex/skill-runtimes/adaptive-search/Scripts/python.exe`를 사용한다. 최초 실행 시 공개 모델 파일을 내려받고 추론은 로컬 CPU에서 실행한다.
 
 이미 열람한 한국어 후보가 많다면 각 문서를 id·text가 있는 JSON 배열로 저장하고 `python scripts/korean_rank.py candidates.json "검색어"`로 본문 재정렬을 실행한다(scikit-learn 필요). 어절과 글자 2~4그램을 함께 써서 조사·띄어쓰기 차이를 일부 흡수한다. 반환 점수는 읽기 순서에 활용하고 상품 옵션·세대·날짜 같은 필수 조건은 원문과 대조한다.

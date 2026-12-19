@@ -39,7 +39,7 @@ def source_key(url):
             if re.fullmatch(r"[\w.-]+", blog) and re.fullmatch(r"[0-9]+", post):
                 return f"naver-blog:{blog}:{post}"
     if host in ("cafe.naver.com", "m.cafe.naver.com"):
-        match = re.fullmatch(r"/(?:ca-fe/web/|f-e/)?cafes/(\d+)/articles/(\d+)/?", u.path)
+        match = re.fullmatch(r"/(?:ca-fe/(?:web/)?|f-e/)?cafes/(\d+)/articles/(\d+)/?", u.path)
         if match:
             return "naver-cafe:" + ":".join(match.groups())
     return url
@@ -391,6 +391,47 @@ def suggest_queries(run, ranked, recorded_queries):
     return suggestions
 
 
+
+def check_condition_groups(groups, all_conditions, evidence):
+    """Inspect explicit case identities; unkeyed evidence can never join other records."""
+    if not isinstance(groups, list):
+        raise ValueError("condition_groups must be a list")
+    seen, checks = set(), []
+    for group in groups:
+        if not isinstance(group, dict):
+            raise ValueError("condition group must be an object")
+        ident, wanted = group.get("id"), group.get("conditions")
+        if not isinstance(ident, str) or not ident.strip() or ident in seen:
+            raise ValueError("condition group IDs must be unique nonempty strings")
+        if (not isinstance(wanted, list) or len(wanted) < 2
+                or any(not isinstance(c, str) or c not in all_conditions for c in wanted)
+                or len(set(wanted)) != len(wanted)):
+            raise ValueError("condition group requires distinct declared conditions")
+        seen.add(ident)
+        want = set(wanted)
+        clusters = {}
+        for key, records in evidence.items():
+            for index, rec in enumerate(records):
+                kind = rec["kind"]
+                relevant = want.intersection(rec.get("conditions", []))
+                if kind not in {"direct", "conflict"} or not relevant:
+                    continue
+                case = rec.get("case_id")
+                k = ("case", case) if case is not None else ("record", key, index)
+                cluster = clusters.setdefault(k, {"case_id":case,"sources":set(),"bound":set(),"conflict":set()})
+                cluster["sources"].add(key)
+                cluster["bound" if kind == "direct" else "conflict"].update(relevant)
+        cases=[]
+        for cluster in clusters.values():
+            state = ("conflict" if cluster["conflict"] else
+                     "satisfied" if want <= cluster["bound"] else "partial")
+            cases.append(dict(case_id=cluster["case_id"],state=state,sources=sorted(cluster["sources"]),
+                              confirmed=sorted(cluster["bound"]),conflicts=sorted(cluster["conflict"])))
+        state = ("satisfied" if any(c["state"]=="satisfied" for c in cases) else
+                 "conflict" if any(c["state"]=="conflict" for c in cases) else "unverified")
+        checks.append({"id":ident,"state":state,"conditions":wanted,"cases":cases})
+    return checks
+
 def analyze(run):
     lists = run["searches"]
     candidates = {}
@@ -436,6 +477,8 @@ def analyze(run):
             record.get("read") not in {"body", "comment", "attachment"} or not record.get("observation")
         ):
             raise ValueError("source location and observation required for direct or conflicting evidence")
+        if "case_id" in record and (not isinstance(record["case_id"], str) or not record["case_id"].strip()):
+            raise ValueError("case_id must be a nonempty string when provided")
         evidence[key].append(record)
     conditions = set(run.get("conditions", []))
     covered = {c for group in evidence.values() for rec in group if rec["kind"] == "direct"
@@ -453,6 +496,14 @@ def analyze(run):
     result = {"ranked": ranked, "search_notes": notes, "unverified_conditions": unknown,
             "pending_queries": [dict(provider=p, query=q, scope=s) for p, q, s in next_queries],
             "evidence": dict(evidence)}
+    if "condition_groups" in run:
+        checked = check_condition_groups(run["condition_groups"], conditions, evidence)
+        result["group_checks"] = checked
+        result["unverified_groups"] = [row["id"] for row in checked if row["state"] != "satisfied"]
+    conflicts = {condition for group in evidence.values() for rec in group if rec["kind"] == "conflict"
+                 for condition in rec.get("conditions", []) if condition in conditions}
+    if conflicts or "condition_groups" in run:
+        result["condition_conflicts"] = sorted(conflicts)
     if run.get("intent") == "firsthand":
         terms = alternative_terms(run, "topic_terms")
         subjects = alternative_terms(run, "subject_terms")

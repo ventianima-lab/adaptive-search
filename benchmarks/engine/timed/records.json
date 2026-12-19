@@ -1,0 +1,6020 @@
+[
+  {
+    "id": "t01",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "식기세척기 물때 린스 조절",
+            "elapsed_s": 1.0616,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "99e29e827850069e0179": 1,
+              "6db39914c037513c007f": 2,
+              "541f1bd3910c5031c253": 3,
+              "433ce41e76e47df95194": 4,
+              "fb4f36e8592d5e69bbd0": 5,
+              "d1067a3da97cbd3eed12": 6,
+              "b2edf8af09f703a4d3c8": 7,
+              "b2bc34db2dbfad90a556": 8,
+              "6e9108246546d9d4f562": 9,
+              "670a7d2ff0eda6233e2b": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 1.0534,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "9a8f338d4f2340ce0780": 1,
+              "f86d6fe6fefd6dafd28a": 2,
+              "f29582c354b5ddeaabd9": 3,
+              "a91f962bf1c1bf4cca71": 4,
+              "6e9108246546d9d4f562": 5,
+              "d503b7db05e48168740f": 6,
+              "9c6871c82e54f081faad": 7,
+              "da28c87e0a4a95cfd56a": 8,
+              "6db39914c037513c007f": 9,
+              "d1067a3da97cbd3eed12": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "99e29e827850069e0179",
+            "packet": "5e9b6818c8f279a8",
+            "elapsed_s": 2.0736,
+            "status": "body-read",
+            "tokens": 1051,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "9a8f338d4f2340ce0780",
+            "packet": "684a46897f2ee8fa",
+            "elapsed_s": 1.7136,
+            "status": "body-read",
+            "tokens": 1489,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.9022
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "식기세척기 물때 린스 조절",
+            "elapsed_s": 1.9614,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0630ce37ebb28bcaea74": 1,
+              "0dce04eb2122a0edf71d": 2,
+              "da83e4d932323061956a": 3,
+              "d7b9e28534e5d3fa45a7": 4,
+              "6f8c3f3e250712569154": 5,
+              "ae17a1c4e7573cca0de4": 6,
+              "f37557bb84284462a45a": 7,
+              "2bbef1612187e6a3006c": 8,
+              "d7d812dd2d49f284fe58": 9,
+              "ec0b97aa583348fb93c5": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 1.2988,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fe5394b1d7c003fe66df": 1,
+              "956a38d466c90061ac6e": 2,
+              "5e203757fbaeab7ecf51": 3,
+              "b111681dd8ce0304e92f": 4,
+              "d150a4bf45ff541e34e8": 5,
+              "ed676b05c9445d8a7755": 6,
+              "a522cca24c0560b6e651": 7,
+              "16e5b4f0e4e3d52a45ce": 8,
+              "f9e3e0bd15b816b9146b": 9,
+              "0ec2839d1d62d1baaa91": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0630ce37ebb28bcaea74",
+            "packet": "fdd66e3cdde9a481",
+            "elapsed_s": 1.4954,
+            "status": "body-read",
+            "tokens": 1513,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "fe5394b1d7c003fe66df",
+            "packet": "057ea84ece9ecf68",
+            "elapsed_s": 1.0708,
+            "status": "body-read",
+            "tokens": 1550,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.8264
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "식기세척기 물때 린스 조절",
+            "elapsed_s": 1.455,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25fb921e818bc72df66a": 1,
+              "100828d3a1e5d04f1f08": 2,
+              "34a8b57cbc4e9bdb3706": 3,
+              "20023ef54eb149e7ca7f": 4,
+              "37bb8901d4c0f986afdf": 5,
+              "fb4f36e8592d5e69bbd0": 6,
+              "29dea218eaa9c8397a3f": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 1.6783,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25fb921e818bc72df66a": 1,
+              "78ad9902f9a0019ef493": 2,
+              "52957f6250ed06e945ae": 3,
+              "16d9a8781ee9ba181b5a": 4,
+              "fb4b47ea977b00ced440": 5,
+              "dcf883530cb357e0d662": 6,
+              "7cf6cd7428fb6b50f69f": 7,
+              "9457f2a0e3022510bce5": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25fb921e818bc72df66a",
+            "packet": "8a7b9908009dce30",
+            "elapsed_s": 1.5802,
+            "status": "body-read",
+            "tokens": 2356,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "100828d3a1e5d04f1f08",
+            "packet": "b54bf0828767c6d6",
+            "elapsed_s": 4.3107,
+            "status": "body-read",
+            "tokens": 1455,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 9.0241
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 2.3783,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25fb921e818bc72df66a": 1,
+              "78ad9902f9a0019ef493": 2,
+              "3523f6241d19afeaddf2": 3,
+              "fb4b47ea977b00ced440": 4,
+              "52957f6250ed06e945ae": 5,
+              "dcf883530cb357e0d662": 6,
+              "7cf6cd7428fb6b50f69f": 7,
+              "dab2f14e5579ac3e6858": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 1.5094,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3d24e5e88e5a5594dc2c": 1,
+              "956a38d466c90061ac6e": 2,
+              "b4fb91bb7b66c6de8a66": 3,
+              "5897a23924ad420c43a6": 4,
+              "a4936f0d4a33d4e73982": 5,
+              "9cda8fcdba9384ba0bf9": 6,
+              "6e829373cfd3d8ac3366": 7,
+              "4c6778044bb36334cec4": 8,
+              "e5839f0c90e446f201e7": 9,
+              "12f738f7c82101cfcaa5": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25fb921e818bc72df66a",
+            "packet": "8a7b9908009dce30",
+            "elapsed_s": 1.267,
+            "status": "body-read",
+            "tokens": 2356,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "4c6778044bb36334cec4",
+            "packet": "5b66695b18c4267f",
+            "elapsed_s": 1.8207,
+            "status": "body-read",
+            "tokens": 1594,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 6.9754,
+        "context_chars": 5492,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "식기세척기 물때 린스 조절",
+            "elapsed_s": 2.112,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25fb921e818bc72df66a": 1,
+              "100828d3a1e5d04f1f08": 2,
+              "34a8b57cbc4e9bdb3706": 3,
+              "20023ef54eb149e7ca7f": 4,
+              "46854d25b4b73cdebb96": 5,
+              "29dea218eaa9c8397a3f": 6,
+              "0d1adbe2d5f28aaf103e": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "식기세척기 물때 린스 조절 후기",
+            "elapsed_s": 1.4945,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25fb921e818bc72df66a": 1,
+              "78ad9902f9a0019ef493": 2,
+              "3523f6241d19afeaddf2": 3,
+              "fb4b47ea977b00ced440": 4,
+              "52957f6250ed06e945ae": 5,
+              "dcf883530cb357e0d662": 6,
+              "7cf6cd7428fb6b50f69f": 7,
+              "dab2f14e5579ac3e6858": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25fb921e818bc72df66a",
+            "packet": "8a7b9908009dce30",
+            "elapsed_s": 1.1611,
+            "status": "body-read",
+            "tokens": 2356,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "78ad9902f9a0019ef493",
+            "packet": "e17dcfd015ebabac",
+            "elapsed_s": 1.6706,
+            "status": "body-read",
+            "tokens": 1261,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 6.4382
+      }
+    }
+  },
+  {
+    "id": "t02",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "공항철도 큰 짐 탑승",
+            "elapsed_s": 1.1072,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "662a0a60c382a2560d0f": 1,
+              "2e7d46d5b2756fa03f28": 2,
+              "c20ab741dcdd8488393a": 3,
+              "1a7c100285a7888004f2": 4,
+              "0c891aa7b5d1b345c33a": 5,
+              "139c6a55960bb94505ca": 6,
+              "7ca65b118d48d4f97869": 7,
+              "7112dc56838fe225defa": 8,
+              "ad01219d0da0b01c5ed7": 9,
+              "5a762c1e117b1b6d7751": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.0095,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "67faf5e4c35d80270155": 1,
+              "1712dc1d2f0fd9d8f339": 2,
+              "1a7c100285a7888004f2": 3,
+              "c20ab741dcdd8488393a": 4,
+              "2f14d46ed92b60482b13": 5,
+              "139c6a55960bb94505ca": 6,
+              "4c86614f571463adbe45": 7,
+              "217afe9cfead3ab93c1d": 8,
+              "f0e985d5c4648b8a2a5f": 9,
+              "ad01219d0da0b01c5ed7": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "662a0a60c382a2560d0f",
+            "packet": "47152ae552bbdacf",
+            "elapsed_s": 2.1235,
+            "status": "body-read",
+            "tokens": 3046,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "67faf5e4c35d80270155",
+            "packet": "1a0e059049e47f9d",
+            "elapsed_s": 2.5406,
+            "status": "body-read",
+            "tokens": 1805,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.7808
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "공항철도 큰 짐 탑승",
+            "elapsed_s": 1.72,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3b61976eb8b3a7edb6fd": 1,
+              "011c76f34082aec31b9d": 2,
+              "0132830cf9464b6a3697": 3,
+              "fea9161c0fab5219dd70": 4,
+              "1874b0f6de34c1cf9835": 5,
+              "e108a65a50914a6ec71c": 6,
+              "fe6a6ee5661cb5091e50": 7,
+              "8c6dfc526b8ba5cfdc5b": 8,
+              "3c4adc60c8bc39dd02a4": 9,
+              "f05ffe384c8e7d3d476e": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.3986,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3b61976eb8b3a7edb6fd": 1,
+              "0132830cf9464b6a3697": 2,
+              "180841b3efb2a8d5c46f": 3,
+              "a2a7ac58c1ed64495584": 4,
+              "acdf2d12c4d22ed35939": 5,
+              "1d91f25122712571f801": 6,
+              "56ffd7ebd5fc92bffb1d": 7,
+              "1d60299370abce11370a": 8,
+              "199b1d9e4c7b17d634e1": 9,
+              "8c6dfc526b8ba5cfdc5b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3b61976eb8b3a7edb6fd",
+            "packet": "c57ec205d17006c1",
+            "elapsed_s": 1.5695,
+            "status": "body-read",
+            "tokens": 2514,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "0132830cf9464b6a3697",
+            "packet": "7d7d9229af595150",
+            "elapsed_s": 1.2976,
+            "status": "body-read",
+            "tokens": 1481,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.9857
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항철도 큰 짐 탑승",
+            "elapsed_s": 1.399,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "180841b3efb2a8d5c46f": 1,
+              "8f5abd617ed428c94819": 2,
+              "cedf22a34886771257be": 3,
+              "465a0961a8be1be5e4a6": 4,
+              "98764a63006f0f116c12": 5,
+              "5c47e6b074ca62568814": 6,
+              "5c36bd54848754b70171": 7,
+              "20f913860f89186dee53": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.3751,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "180841b3efb2a8d5c46f": 1,
+              "67faf5e4c35d80270155": 2,
+              "cedf22a34886771257be": 3,
+              "d4942e93f37e53043a7b": 4,
+              "5d2d5eb7b5ddbb3620d7": 5,
+              "7eb7ef88e64a1a76d4ca": 6,
+              "eb11ca142698320c52fa": 7,
+              "7460b1b5fd83823618fa": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "180841b3efb2a8d5c46f",
+            "packet": "fa3ccd250383af44",
+            "elapsed_s": 1.4267,
+            "status": "body-read",
+            "tokens": 1300,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "8f5abd617ed428c94819",
+            "packet": "f5632c4a655ab318",
+            "elapsed_s": 3.3088,
+            "status": "body-read",
+            "tokens": 1035,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 7.5096
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항철도 큰 짐 탑승",
+            "elapsed_s": 1.6124,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "180841b3efb2a8d5c46f": 1,
+              "8f5abd617ed428c94819": 2,
+              "cedf22a34886771257be": 3,
+              "465a0961a8be1be5e4a6": 4,
+              "98764a63006f0f116c12": 5,
+              "5c47e6b074ca62568814": 6,
+              "5c36bd54848754b70171": 7,
+              "20f913860f89186dee53": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.3515,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "67faf5e4c35d80270155": 1,
+              "cedf22a34886771257be": 2,
+              "15fcd3500ed76718aa4a": 3,
+              "180841b3efb2a8d5c46f": 4,
+              "cfefd4a7c5d8851104cd": 5,
+              "7eb7ef88e64a1a76d4ca": 6,
+              "5d2d5eb7b5ddbb3620d7": 7,
+              "eb11ca142698320c52fa": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "180841b3efb2a8d5c46f",
+            "packet": "fa3ccd250383af44",
+            "elapsed_s": 0.9234,
+            "status": "body-read",
+            "tokens": 1300,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "67faf5e4c35d80270155",
+            "packet": "1a0e059049e47f9d",
+            "elapsed_s": 1.1577,
+            "status": "body-read",
+            "tokens": 1805,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.0451
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.4525,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "67faf5e4c35d80270155": 1,
+              "cedf22a34886771257be": 2,
+              "15fcd3500ed76718aa4a": 3,
+              "180841b3efb2a8d5c46f": 4,
+              "cfefd4a7c5d8851104cd": 5,
+              "7eb7ef88e64a1a76d4ca": 6,
+              "5d2d5eb7b5ddbb3620d7": 7,
+              "eb11ca142698320c52fa": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "공항철도 큰 짐 탑승 후기",
+            "elapsed_s": 1.3062,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0132830cf9464b6a3697": 1,
+              "7365914035b2a8fadded": 2,
+              "488e8d4c0be0fc1de5ce": 3,
+              "cd6b93829e126a838c2d": 4,
+              "fbc9694a564914fb583f": 5,
+              "f6850cff8a50b6238d77": 6,
+              "f650b9a8ea3ccb277b66": 7,
+              "1d91f25122712571f801": 8,
+              "3cfb664df3cdcf103082": 9,
+              "eab1d6adc2daa1644fbf": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "67faf5e4c35d80270155",
+            "packet": "1a0e059049e47f9d",
+            "elapsed_s": 1.0868,
+            "status": "body-read",
+            "tokens": 1805,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "f650b9a8ea3ccb277b66",
+            "packet": "e54c3d3a5e225d1d",
+            "elapsed_s": 1.8947,
+            "status": "body-read",
+            "tokens": 1162,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.7403,
+        "context_chars": 4275,
+        "stop": "open-budget"
+      }
+    }
+  },
+  {
+    "id": "t03",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "동네 도서관 무인예약 대출",
+            "elapsed_s": 2.3372,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ffdde4d73bcb68cbe68f": 1,
+              "8644ceef2364bf58d853": 2,
+              "28bf2129eb49a58cfc11": 3,
+              "0c15688a119a49db9b98": 4,
+              "9eabb3052aada684fe85": 5,
+              "7613eb2fa730d5fa39a1": 6,
+              "51b541e6e41007c994a0": 7,
+              "7bd69dd1f7cba4e37a4b": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.1112,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6a2091d15a1266427dd8": 1,
+              "73c6671763bdea05fc6b": 2,
+              "1fdeb552a04ff425aa2b": 3,
+              "68d24aef6ed0f67a2de8": 4,
+              "594abb57be385e618ab6": 5,
+              "80473b52a269ab9cb5bb": 6,
+              "9136956d3dc07f0b9fef": 7,
+              "ca3660ebda22e9a70aaa": 8,
+              "afb5314da1168affd0e2": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ffdde4d73bcb68cbe68f",
+            "packet": null,
+            "elapsed_s": 0.4781,
+            "status": "dialog-blocked",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 3.9266
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.26,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6a2091d15a1266427dd8": 1,
+              "73c6671763bdea05fc6b": 2,
+              "1fdeb552a04ff425aa2b": 3,
+              "68d24aef6ed0f67a2de8": 4,
+              "594abb57be385e618ab6": 5,
+              "80473b52a269ab9cb5bb": 6,
+              "9136956d3dc07f0b9fef": 7,
+              "ca3660ebda22e9a70aaa": 8,
+              "afb5314da1168affd0e2": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.2383,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a369aeda392c28bd6faa": 1,
+              "550b36e56ee65ff6b598": 2,
+              "9a25e3a5fb2e8e9c18e1": 3,
+              "94efecb5c1683bbff79d": 4,
+              "fc815dfcf6e6b63b82bc": 5,
+              "e9462dc1c35e33459be6": 6,
+              "2900fae40151909b2fbf": 7,
+              "7717ec3b6af31c776f8f": 8,
+              "b7c58425282b21c2bdf7": 9,
+              "406b2cd4f6e0f0a7b802": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a369aeda392c28bd6faa",
+            "packet": "4a721806238f0ace",
+            "elapsed_s": 1.6543,
+            "status": "body-read",
+            "tokens": 1283,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "6a2091d15a1266427dd8",
+            "packet": "913fe95e0902df6d",
+            "elapsed_s": 1.5928,
+            "status": "body-read",
+            "tokens": 737,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.7454,
+        "context_chars": 3043,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "동네 도서관 무인예약 대출",
+            "elapsed_s": 1.0538,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "8e76940836eb027e27a7": 1,
+              "b90a943c47e78b18099f": 2,
+              "0779369b18a81a9e2697": 3,
+              "d870246342b447144298": 4,
+              "53b568e2ab06fe420adb": 5,
+              "4e4fda558a9055ded868": 6,
+              "9b526113b618226e10fa": 7,
+              "5aec3abeb71dfb20ebb3": 8,
+              "9577c6b62b7499d9eaec": 9,
+              "53f9c089bf776ea62632": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.0292,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "2a0d6a97de6785065e5e": 1,
+              "d870246342b447144298": 2,
+              "246995c01b5926353b68": 3,
+              "8029aeed2ad2db9f54ea": 4,
+              "874d8b7e7aa114825ccf": 5,
+              "8e76940836eb027e27a7": 6,
+              "47923956be0736a137f8": 7,
+              "fb334cc84d336de075eb": 8,
+              "53b568e2ab06fe420adb": 9,
+              "3ef23c96437db3cd9ba0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "8e76940836eb027e27a7",
+            "packet": null,
+            "elapsed_s": 6.1912,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "2a0d6a97de6785065e5e",
+            "packet": "04b67db3f42401e7",
+            "elapsed_s": 2.8332,
+            "status": "body-read",
+            "tokens": 1326,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 11.1073
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "동네 도서관 무인예약 대출",
+            "elapsed_s": 2.1437,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ffdde4d73bcb68cbe68f": 1,
+              "8644ceef2364bf58d853": 2,
+              "28bf2129eb49a58cfc11": 3,
+              "0c15688a119a49db9b98": 4,
+              "9eabb3052aada684fe85": 5,
+              "7613eb2fa730d5fa39a1": 6,
+              "51b541e6e41007c994a0": 7,
+              "7bd69dd1f7cba4e37a4b": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.3309,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6a2091d15a1266427dd8": 1,
+              "73c6671763bdea05fc6b": 2,
+              "1fdeb552a04ff425aa2b": 3,
+              "68d24aef6ed0f67a2de8": 4,
+              "594abb57be385e618ab6": 5,
+              "80473b52a269ab9cb5bb": 6,
+              "9136956d3dc07f0b9fef": 7,
+              "ca3660ebda22e9a70aaa": 8,
+              "afb5314da1168affd0e2": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ffdde4d73bcb68cbe68f",
+            "packet": null,
+            "elapsed_s": 0.0,
+            "status": "blocked",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 3.4746
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "동네 도서관 무인예약 대출",
+            "elapsed_s": 1.6395,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "94efecb5c1683bbff79d": 1,
+              "d3162d389c38a9d848fd": 2,
+              "b7f2250eeecaa09ac3fe": 3,
+              "a263712f48a3f645deff": 4,
+              "9a25e3a5fb2e8e9c18e1": 5,
+              "688cfe9fb81f2bf2b045": 6,
+              "44bc99047f3ab0989946": 7,
+              "430b811b2a12b773133a": 8,
+              "926a1d163f58e2a38e39": 9,
+              "c3f1843cac860040f5b3": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "동네 도서관 무인예약 대출 후기",
+            "elapsed_s": 1.5436,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a369aeda392c28bd6faa": 1,
+              "6eed03a72d5c83e25355": 2,
+              "4ce44c80a92f1e2bcf31": 3,
+              "60041b9a3dde4b1ae64c": 4,
+              "9a25e3a5fb2e8e9c18e1": 5,
+              "aafda4ba5d98d8511727": 6,
+              "94efecb5c1683bbff79d": 7,
+              "406b2cd4f6e0f0a7b802": 8,
+              "f48929204256a8188750": 9,
+              "84dac13e2e9ef8f3728b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "94efecb5c1683bbff79d",
+            "packet": "cc7e7f8da7cb8b9c",
+            "elapsed_s": 1.6443,
+            "status": "body-read",
+            "tokens": 1360,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "a369aeda392c28bd6faa",
+            "packet": "4a721806238f0ace",
+            "elapsed_s": 1.7088,
+            "status": "body-read",
+            "tokens": 1283,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.5361
+      }
+    }
+  },
+  {
+    "id": "t04",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "재봉틀 실 엉킴 장력 조절",
+            "elapsed_s": 2.3672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c86109f4137d147902ee": 1,
+              "c81cc87fb7783c39caca": 2,
+              "96f03dbdfef61a81a4be": 3,
+              "1ecc77a2c9a2fc9465ac": 4,
+              "bb982db835625569c2cd": 5,
+              "de9f37cb521a30bbe4f4": 6,
+              "42ce0c38deef95a615e1": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 1.8295,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3ee48bf94f8a9725c808": 1,
+              "c81cc87fb7783c39caca": 2,
+              "42ce0c38deef95a615e1": 3,
+              "a2ac2fa2cbb3891de0d2": 4,
+              "5406acb26b6fc7fac2ca": 5,
+              "b1a96e26cd35e50ec8c7": 6,
+              "8ec6409e7cbbdd31a648": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c86109f4137d147902ee",
+            "packet": "12f62312c7701294",
+            "elapsed_s": 1.4181,
+            "status": "body-read",
+            "tokens": 2594,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "3ee48bf94f8a9725c808",
+            "packet": "9c58a20279e015a6",
+            "elapsed_s": 1.7906,
+            "status": "body-read",
+            "tokens": 1485,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.4055
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "재봉틀 실 엉킴 장력 조절",
+            "elapsed_s": 1.1548,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "e9d02df9102ec6229f8a": 1,
+              "acab7b447abbb29ee614": 2,
+              "e29b7e09d44818ceca41": 3,
+              "44fb41e6a9a4a2cc9156": 4,
+              "642148654283fd534c14": 5,
+              "5406acb26b6fc7fac2ca": 6,
+              "29c4ff63b2af2b09b9a3": 7,
+              "039a1826e562991c0a25": 8,
+              "04cf9a7dc6fd67b13cba": 9,
+              "77b4cf0a4d1a0a0c9f34": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 0.9995,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "e29b7e09d44818ceca41": 1,
+              "e9d02df9102ec6229f8a": 2,
+              "acab7b447abbb29ee614": 3,
+              "29c4ff63b2af2b09b9a3": 4,
+              "5406acb26b6fc7fac2ca": 5,
+              "44fb41e6a9a4a2cc9156": 6,
+              "039a1826e562991c0a25": 7,
+              "642148654283fd534c14": 8,
+              "323cd491c1f2090295ce": 9,
+              "1ecc77a2c9a2fc9465ac": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "e9d02df9102ec6229f8a",
+            "packet": "ffb4c08d7a15ca1f",
+            "elapsed_s": 4.2454,
+            "status": "body-read",
+            "tokens": 568,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "e29b7e09d44818ceca41",
+            "packet": "beb544640962e42a",
+            "elapsed_s": 5.0228,
+            "status": "body-read",
+            "tokens": 657,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 11.4225
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 1.9919,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3ee48bf94f8a9725c808": 1,
+              "c81cc87fb7783c39caca": 2,
+              "42ce0c38deef95a615e1": 3,
+              "a2ac2fa2cbb3891de0d2": 4,
+              "5406acb26b6fc7fac2ca": 5,
+              "b1a96e26cd35e50ec8c7": 6,
+              "8ec6409e7cbbdd31a648": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 1.18,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "57f9e8e4309dd4927c0c": 1,
+              "6aaf5fbbf662090d50bc": 2,
+              "846c281521632c426d43": 3,
+              "00186beef73ec24d3c12": 4,
+              "184eebe0124586f5774c": 5,
+              "e0e50513690706dda8ad": 6,
+              "bf7e3caae55db15fd8d9": 7,
+              "f509355aa6f5827df94c": 8,
+              "3502288768b938ce39bb": 9,
+              "64bd4b434f48b11a429f": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "57f9e8e4309dd4927c0c",
+            "packet": "732db28a926f829e",
+            "elapsed_s": 1.9689,
+            "status": "body-read",
+            "tokens": 1443,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "c81cc87fb7783c39caca",
+            "packet": "dedd766e7d415145",
+            "elapsed_s": 1.4708,
+            "status": "body-read",
+            "tokens": 1548,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 6.6116,
+        "context_chars": 4131,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "재봉틀 실 엉킴 장력 조절",
+            "elapsed_s": 1.8968,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "79c77655fca0bdf89f51": 1,
+              "5e5d911bc8eec9762247": 2,
+              "57f9e8e4309dd4927c0c": 3,
+              "2da05fb6481377297ed8": 4,
+              "b7b3eb71067a3360837f": 5,
+              "949e8e7c6a38db445af5": 6,
+              "24678b61cd5e90954b22": 7,
+              "43c7f8e5409062fe3566": 8,
+              "85356ec8e812db4bff49": 9,
+              "a8eb2576a5fe5c3db5a9": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 1.0705,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5e5d911bc8eec9762247": 1,
+              "57f9e8e4309dd4927c0c": 2,
+              "2da05fb6481377297ed8": 3,
+              "06309f3d6dd23f2510cf": 4,
+              "1885dab13fbcda1214b7": 5,
+              "24678b61cd5e90954b22": 6,
+              "6ef7a7e44696b58d378a": 7,
+              "51e5caaf5fd6b30a60aa": 8,
+              "85356ec8e812db4bff49": 9,
+              "ae4896c9078de29d6237": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "79c77655fca0bdf89f51",
+            "packet": null,
+            "elapsed_s": 5.8176,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "5e5d911bc8eec9762247",
+            "packet": "800ef614ba76776e",
+            "elapsed_s": 1.2582,
+            "status": "body-read",
+            "tokens": 30,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 10.0431
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "재봉틀 실 엉킴 장력 조절",
+            "elapsed_s": 2.3039,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "42ce0c38deef95a615e1": 1,
+              "c81cc87fb7783c39caca": 2,
+              "96f03dbdfef61a81a4be": 3,
+              "1ecc77a2c9a2fc9465ac": 4,
+              "bb982db835625569c2cd": 5,
+              "de9f37cb521a30bbe4f4": 6,
+              "5406acb26b6fc7fac2ca": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "재봉틀 실 엉킴 장력 조절 후기",
+            "elapsed_s": 1.9965,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3ee48bf94f8a9725c808": 1,
+              "c81cc87fb7783c39caca": 2,
+              "42ce0c38deef95a615e1": 3,
+              "a2ac2fa2cbb3891de0d2": 4,
+              "5406acb26b6fc7fac2ca": 5,
+              "b1a96e26cd35e50ec8c7": 6,
+              "8ec6409e7cbbdd31a648": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "42ce0c38deef95a615e1",
+            "packet": "b62dba449ab4579c",
+            "elapsed_s": 1.3083,
+            "status": "body-read",
+            "tokens": 1717,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "3ee48bf94f8a9725c808",
+            "packet": "9c58a20279e015a6",
+            "elapsed_s": 2.9061,
+            "status": "body-read",
+            "tokens": 1485,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 8.5148
+      }
+    }
+  },
+  {
+    "id": "t05",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "호텔 체크인 시간 늦게 변경",
+            "elapsed_s": 1.1934,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "0a64e6a8b717c656d916": 1,
+              "b36664f079058d669df2": 2,
+              "7eea28604a773106437e": 3,
+              "9f4a1115ee1717f48fba": 4,
+              "391f1790bc57a48dbedf": 5,
+              "9f5b0b330e43b7b65a04": 6,
+              "fda067031cc468280393": 7,
+              "4f641ed39067446d5ef1": 8,
+              "f9016a3b408e834868c7": 9,
+              "b7ad6f93c34c6ba203a2": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.1503,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "0a64e6a8b717c656d916": 1,
+              "f9016a3b408e834868c7": 2,
+              "0c6b2a6e6f1e691ba2ac": 3,
+              "fd4b01a6efc8b4fb2349": 4,
+              "57a46a0d875cb597584e": 5,
+              "e9a9f6a855e05490b498": 6,
+              "4f641ed39067446d5ef1": 7,
+              "b36664f079058d669df2": 8,
+              "9a9bc6f1dce30f7e9068": 9,
+              "9f5b0b330e43b7b65a04": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0a64e6a8b717c656d916",
+            "packet": "4d5a3fe161994344",
+            "elapsed_s": 2.7444,
+            "status": "body-read",
+            "tokens": 1962,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "f9016a3b408e834868c7",
+            "packet": "a9750ddd92f42d9d",
+            "elapsed_s": 3.7952,
+            "status": "body-read",
+            "tokens": 1029,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 8.8833
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "호텔 체크인 시간 늦게 변경",
+            "elapsed_s": 1.6928,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6c4fba32f7942a41c6c5": 1,
+              "15e274442a61ed68c196": 2,
+              "9b5de8d752ac86bcf9df": 3,
+              "9a217646a7319e84b611": 4,
+              "541f9bf728036371cccb": 5,
+              "26cfdf16197541fbfeb8": 6,
+              "0dae0f1367408f0e0c48": 7,
+              "c80bdbf7cc9ea45117fc": 8,
+              "1092cc42e3cce16f77c6": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.3357,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "efaaa6a87c7d56add8b3": 1,
+              "92c1581eaef35b8d52b3": 2,
+              "8a7c424ee32a98d2c390": 3,
+              "b786ede49a8dad405535": 4,
+              "1092cc42e3cce16f77c6": 5,
+              "58d4b6979131adfb9aa9": 6,
+              "9f5b0b330e43b7b65a04": 7,
+              "0a64e6a8b717c656d916": 8,
+              "0dae0f1367408f0e0c48": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6c4fba32f7942a41c6c5",
+            "packet": "b51eb55999f17388",
+            "elapsed_s": 1.8214,
+            "status": "body-read",
+            "tokens": 144,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "efaaa6a87c7d56add8b3",
+            "packet": null,
+            "elapsed_s": 15.1802,
+            "status": "timeout",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 20.0302
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "호텔 체크인 시간 늦게 변경",
+            "elapsed_s": 1.825,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c737de585fbba69e0b6e": 1,
+              "0395247fbea71b4e0684": 2,
+              "ea1e728ca56fc4d5dba9": 3,
+              "d84332eeb027d3a9063d": 4,
+              "600dcd7fca5cf822995f": 5,
+              "cfa30bf9cc8c64c07cb8": 6,
+              "42c82b1e0acaa9fb3a13": 7,
+              "888246f0ddeb991f5985": 8,
+              "5e0f8f53ba1ab67d1aec": 9,
+              "0a64e6a8b717c656d916": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.3283,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0395247fbea71b4e0684": 1,
+              "89340880132f9a9c7f7d": 2,
+              "600dcd7fca5cf822995f": 3,
+              "293b55077ce85a95cc9b": 4,
+              "d42d6c7504d5b6f3d63b": 5,
+              "8b993c97663996636079": 6,
+              "5e0f8f53ba1ab67d1aec": 7,
+              "0ef2b15d0cb9f57a26a3": 8,
+              "c737de585fbba69e0b6e": 9,
+              "a747444bdcf4996b5d61": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c737de585fbba69e0b6e",
+            "packet": null,
+            "elapsed_s": 3.3606,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "0395247fbea71b4e0684",
+            "packet": "db9f6c4a41b164da",
+            "elapsed_s": 1.8762,
+            "status": "body-read",
+            "tokens": 2612,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 8.3901
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.4672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "efaaa6a87c7d56add8b3": 1,
+              "92c1581eaef35b8d52b3": 2,
+              "8a7c424ee32a98d2c390": 3,
+              "b786ede49a8dad405535": 4,
+              "1092cc42e3cce16f77c6": 5,
+              "58d4b6979131adfb9aa9": 6,
+              "9f5b0b330e43b7b65a04": 7,
+              "0a64e6a8b717c656d916": 8,
+              "0dae0f1367408f0e0c48": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.2799,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "9988a7785f54a89626ea": 1,
+              "eb582b62b6809f3a6594": 2,
+              "f12aef28b134cbdc1e6f": 3,
+              "84ecc52d562b6119e2bd": 4,
+              "4b80247c665fd9dfed8c": 5,
+              "fb82e54b92713ad907b5": 6,
+              "f3d1ca626cf7c2cf9642": 7,
+              "4d0bf4156d88e319a510": 8,
+              "7960286515bd2701df37": 9,
+              "eeaf92fc38f6687ef062": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "9988a7785f54a89626ea",
+            "packet": "87d76a056cb4b924",
+            "elapsed_s": 1.7296,
+            "status": "body-read",
+            "tokens": 2963,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "1092cc42e3cce16f77c6",
+            "packet": "d63109bd9526efa3",
+            "elapsed_s": 2.4664,
+            "status": "body-read",
+            "tokens": 1382,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.943,
+        "context_chars": 6260,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "호텔 체크인 시간 늦게 변경",
+            "elapsed_s": 1.4122,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6c4fba32f7942a41c6c5": 1,
+              "15e274442a61ed68c196": 2,
+              "9b5de8d752ac86bcf9df": 3,
+              "9a217646a7319e84b611": 4,
+              "541f9bf728036371cccb": 5,
+              "26cfdf16197541fbfeb8": 6,
+              "0dae0f1367408f0e0c48": 7,
+              "c80bdbf7cc9ea45117fc": 8,
+              "1092cc42e3cce16f77c6": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "호텔 체크인 시간 늦게 변경 후기",
+            "elapsed_s": 1.2338,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "efaaa6a87c7d56add8b3": 1,
+              "92c1581eaef35b8d52b3": 2,
+              "8a7c424ee32a98d2c390": 3,
+              "b786ede49a8dad405535": 4,
+              "1092cc42e3cce16f77c6": 5,
+              "58d4b6979131adfb9aa9": 6,
+              "9f5b0b330e43b7b65a04": 7,
+              "0a64e6a8b717c656d916": 8,
+              "0dae0f1367408f0e0c48": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6c4fba32f7942a41c6c5",
+            "packet": "b51eb55999f17388",
+            "elapsed_s": 1.5498,
+            "status": "body-read",
+            "tokens": 144,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "efaaa6a87c7d56add8b3",
+            "packet": null,
+            "elapsed_s": 1.425,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 5.6208
+      }
+    }
+  },
+  {
+    "id": "t06",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "전자레인지 회전판 안 돌아감",
+            "elapsed_s": 1.2076,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "ac38f937269caff212a6": 1,
+              "bbb2f746a563b15cc0a7": 2,
+              "f6e4d736b24ffcbc24ce": 3,
+              "d775485c0e13d44ef968": 4,
+              "024fee217d217364d8c4": 5,
+              "4bb2c283246bf181baec": 6,
+              "86807d06e95b20ee5f83": 7,
+              "58d5d5fe2cdfc5ad906d": 8,
+              "03a8a7732cb493f7a389": 9,
+              "4bd70b6790af4209e70d": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 0.9774,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "ac38f937269caff212a6": 1,
+              "bbb2f746a563b15cc0a7": 2,
+              "024fee217d217364d8c4": 3,
+              "f6e4d736b24ffcbc24ce": 4,
+              "8d10bd47ace5f9ce8648": 5,
+              "4bb2c283246bf181baec": 6,
+              "3511c70d79c84e9d83a4": 7,
+              "03a8a7732cb493f7a389": 8,
+              "86807d06e95b20ee5f83": 9,
+              "42ce30faf601e6d78a97": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ac38f937269caff212a6",
+            "packet": "c530fc7bd4627970",
+            "elapsed_s": 3.1852,
+            "status": "body-read",
+            "tokens": 2149,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "bbb2f746a563b15cc0a7",
+            "packet": "cb918d4a2280c85a",
+            "elapsed_s": 4.1491,
+            "status": "body-read",
+            "tokens": 2504,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 9.5194
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 2.1018,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e2f28e48a4e219806860": 1,
+              "5ddb0eeea2ab458bc264": 2,
+              "ff8773c7cf0f257ab72b": 3,
+              "70a2f6b053bfb7692679": 4,
+              "03a8a7732cb493f7a389": 5,
+              "85051141ccf2722756f6": 6,
+              "24fec02194d92b384c0f": 7,
+              "50492fa5a902b3186cbf": 8,
+              "83a4e4b6459dd8017283": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 1.3495,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25edcc700f3cf8e4bc8c": 1,
+              "842e640ac043364a48a7": 2,
+              "bc197004ca4042775787": 3,
+              "fc829262aebcc02054e8": 4,
+              "44eed02153ab5bfccab1": 5,
+              "9c65d1d129cd478fb3f3": 6,
+              "55ab122d3a8ce57855d7": 7,
+              "05751848f2ef0fcc9108": 8,
+              "6b647112b9f6886d2b8b": 9,
+              "203eae0dc77267bb8e4b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fc829262aebcc02054e8",
+            "packet": "0380895a48304091",
+            "elapsed_s": 1.5863,
+            "status": "body-read",
+            "tokens": 1456,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "24fec02194d92b384c0f",
+            "packet": "619694d4b30df6f6",
+            "elapsed_s": 1.5788,
+            "status": "body-read",
+            "tokens": 1515,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 6.6165,
+        "context_chars": 4204,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전자레인지 회전판 안 돌아감",
+            "elapsed_s": 1.9564,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4c11d7b6fbce66c82b6f": 1,
+              "ff8773c7cf0f257ab72b": 2,
+              "03a8a7732cb493f7a389": 3,
+              "5ddb0eeea2ab458bc264": 4,
+              "83a4e4b6459dd8017283": 5,
+              "24fec02194d92b384c0f": 6,
+              "e2a7749642477008b971": 7,
+              "70a2f6b053bfb7692679": 8,
+              "f10c5d120cc2a575d06c": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 1.1651,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e2f28e48a4e219806860": 1,
+              "5ddb0eeea2ab458bc264": 2,
+              "ff8773c7cf0f257ab72b": 3,
+              "70a2f6b053bfb7692679": 4,
+              "85051141ccf2722756f6": 5,
+              "03a8a7732cb493f7a389": 6,
+              "24fec02194d92b384c0f": 7,
+              "50492fa5a902b3186cbf": 8,
+              "38e9158f6d9c6544ab57": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4c11d7b6fbce66c82b6f",
+            "packet": "8a986fe9db62d4b7",
+            "elapsed_s": 1.2172,
+            "status": "body-read",
+            "tokens": 1546,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "e2f28e48a4e219806860",
+            "packet": "dde8f16d97054463",
+            "elapsed_s": 2.35,
+            "status": "body-read",
+            "tokens": 1319,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.6887
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "전자레인지 회전판 안 돌아감",
+            "elapsed_s": 1.4982,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "03a5f2aeeb39281f8587": 1,
+              "660319afb63f69a9dac8": 2,
+              "7ba80387044a053e6f56": 3,
+              "d3e46a9dea11b37681d3": 4,
+              "e7e7157e263407258e9f": 5,
+              "a9aada7cc50b55a14f5d": 6,
+              "98c2a9cdd58d504ab2a1": 7,
+              "a314dd51bf6e441ecc8f": 8,
+              "dd9e86ec13af542a2ba9": 9,
+              "e59dd239b3e17f2b5696": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 1.3604,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e2f28e48a4e219806860": 1,
+              "e7e7157e263407258e9f": 2,
+              "aed5529c8641ff042478": 3,
+              "660319afb63f69a9dac8": 4,
+              "a94d6f01d1afa5bbdae7": 5,
+              "7f2bc2bde79f00c12b8a": 6,
+              "71872390d38d129ab9d9": 7,
+              "9218529d3af2864907c6": 8,
+              "040784624f24528995db": 9,
+              "79ba6ef66fc1e4c41cd6": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "03a5f2aeeb39281f8587",
+            "packet": "2d6aa767bf6dedbc",
+            "elapsed_s": 2.1216,
+            "status": "body-read",
+            "tokens": 2662,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "e2f28e48a4e219806860",
+            "packet": "dde8f16d97054463",
+            "elapsed_s": 1.2847,
+            "status": "body-read",
+            "tokens": 1319,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.265
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전자레인지 회전판 안 돌아감",
+            "elapsed_s": 1.7457,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4c11d7b6fbce66c82b6f": 1,
+              "ff8773c7cf0f257ab72b": 2,
+              "03a8a7732cb493f7a389": 3,
+              "5ddb0eeea2ab458bc264": 4,
+              "83a4e4b6459dd8017283": 5,
+              "24fec02194d92b384c0f": 6,
+              "e2a7749642477008b971": 7,
+              "70a2f6b053bfb7692679": 8,
+              "f10c5d120cc2a575d06c": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "전자레인지 회전판 안 돌아감 후기",
+            "elapsed_s": 1.1416,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e2f28e48a4e219806860": 1,
+              "5ddb0eeea2ab458bc264": 2,
+              "ff8773c7cf0f257ab72b": 3,
+              "70a2f6b053bfb7692679": 4,
+              "85051141ccf2722756f6": 5,
+              "03a8a7732cb493f7a389": 6,
+              "24fec02194d92b384c0f": 7,
+              "50492fa5a902b3186cbf": 8,
+              "38e9158f6d9c6544ab57": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4c11d7b6fbce66c82b6f",
+            "packet": "8a986fe9db62d4b7",
+            "elapsed_s": 1.0023,
+            "status": "body-read",
+            "tokens": 1546,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "e2f28e48a4e219806860",
+            "packet": "dde8f16d97054463",
+            "elapsed_s": 1.6539,
+            "status": "body-read",
+            "tokens": 1319,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 5.5435
+      }
+    }
+  },
+  {
+    "id": "t07",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "마을버스 휠체어 탑승",
+            "elapsed_s": 1.4757,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7979cf91ab90bb000560": 1,
+              "d66074520e6ac7759c05": 2,
+              "6596599911fa75445321": 3,
+              "e82286c97b4512a7a709": 4,
+              "d2811e92285f22c003c3": 5,
+              "fd7da47e84ad0ca1ad3d": 6,
+              "2ddb2190e17e72400db1": 7,
+              "7dac4ed73ce019fa71b5": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 1.7138,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6d36eb4eb945c75369aa": 1,
+              "7979cf91ab90bb000560": 2,
+              "ed56df6b9ec35e3b9128": 3,
+              "ed72e00c9c6ede1fd61a": 4,
+              "377b07b35e0f62bb7faa": 5,
+              "99268bbd409b5398985c": 6,
+              "764ef68c21f6daf0809e": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7979cf91ab90bb000560",
+            "packet": "d10116b3f3231917",
+            "elapsed_s": 1.2678,
+            "status": "body-read",
+            "tokens": 1563,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "6d36eb4eb945c75369aa",
+            "packet": null,
+            "elapsed_s": 8.1855,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 12.6428
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "마을버스 휠체어 탑승",
+            "elapsed_s": 2.3838,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7979cf91ab90bb000560": 1,
+              "d66074520e6ac7759c05": 2,
+              "6596599911fa75445321": 3,
+              "e82286c97b4512a7a709": 4,
+              "d2811e92285f22c003c3": 5,
+              "fd7da47e84ad0ca1ad3d": 6,
+              "2ddb2190e17e72400db1": 7,
+              "7dac4ed73ce019fa71b5": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 1.8434,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6d36eb4eb945c75369aa": 1,
+              "7979cf91ab90bb000560": 2,
+              "ed56df6b9ec35e3b9128": 3,
+              "ed72e00c9c6ede1fd61a": 4,
+              "377b07b35e0f62bb7faa": 5,
+              "99268bbd409b5398985c": 6,
+              "764ef68c21f6daf0809e": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7979cf91ab90bb000560",
+            "packet": "d10116b3f3231917",
+            "elapsed_s": 0.8863,
+            "status": "body-read",
+            "tokens": 1563,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "6d36eb4eb945c75369aa",
+            "packet": null,
+            "elapsed_s": 5.5488,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 10.6622
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 2.2608,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6d36eb4eb945c75369aa": 1,
+              "7979cf91ab90bb000560": 2,
+              "ed56df6b9ec35e3b9128": 3,
+              "ed72e00c9c6ede1fd61a": 4,
+              "377b07b35e0f62bb7faa": 5,
+              "99268bbd409b5398985c": 6,
+              "764ef68c21f6daf0809e": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 1.5148,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bfc8ae8a3e6acb475eea": 1,
+              "94c6d0009b73341fda85": 2,
+              "d7477a65da10c40f1285": 3,
+              "c69ff75d943ed9ef1a15": 4,
+              "e69713b44b12d1904b6c": 5,
+              "e5df40ce65ed5b21013a": 6,
+              "1e82cbf588329b40bbb4": 7,
+              "e2b6909707ca50b983ff": 8,
+              "70660bb9cbbb925fe731": 9,
+              "b15f09ea5674eeeacd84": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6d36eb4eb945c75369aa",
+            "packet": null,
+            "elapsed_s": 5.5648,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "94c6d0009b73341fda85",
+            "packet": "f71641f62ff1c71e",
+            "elapsed_s": 1.9103,
+            "status": "body-read",
+            "tokens": 2207,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 11.2508,
+        "context_chars": 3050,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "마을버스 휠체어 탑승",
+            "elapsed_s": 1.7824,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "16456a8a6189a3f0d4f0": 1,
+              "7dac4ed73ce019fa71b5": 2,
+              "af20b5c54c277ec3b704": 3,
+              "f93bd07100af4f881a08": 4,
+              "6750ba97019fb01264f3": 5,
+              "cd61441e967b719016eb": 6,
+              "583fac46d13289dcb18d": 7,
+              "c29776225c3bb69e064f": 8,
+              "81af2ad3124f78acb746": 9,
+              "4ef3bbace99375b25072": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 1.2076,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ed72e00c9c6ede1fd61a": 1,
+              "19fe857f4c26a5dc4de8": 2,
+              "77f43e78e774d4d60d92": 3,
+              "6a81b2eff95c4b96ef3f": 4,
+              "a017654f986fcad832eb": 5,
+              "81c140ebd81fb320868e": 6,
+              "dca784a873661c20486b": 7,
+              "7dac4ed73ce019fa71b5": 8,
+              "af20b5c54c277ec3b704": 9,
+              "f93bd07100af4f881a08": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "16456a8a6189a3f0d4f0",
+            "packet": "ff822f9c01279f3d",
+            "elapsed_s": 2.1889,
+            "status": "body-read",
+            "tokens": 7773,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "ed72e00c9c6ede1fd61a",
+            "packet": "fbd63b4a6173f12f",
+            "elapsed_s": 1.7413,
+            "status": "body-read",
+            "tokens": 1391,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.9203
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "마을버스 휠체어 탑승",
+            "elapsed_s": 1.0431,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "41e29fdb6e31dd581863": 1,
+              "e4999c1104eb1d3fad00": 2,
+              "02d07b22174efe165f34": 3,
+              "6ca5ec73fd78ab6f3133": 4,
+              "621b412bdccf5ac7f3dd": 5,
+              "5f3de5aa29b0647862d9": 6,
+              "bfd048eb3a2228b15116": 7,
+              "cec0440fcdc4a08edb7a": 8,
+              "53844c9dfe2593c02038": 9,
+              "c4d29e8764a1d7f6c273": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "마을버스 휠체어 탑승 후기",
+            "elapsed_s": 1.0429,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "02d07b22174efe165f34": 1,
+              "41e29fdb6e31dd581863": 2,
+              "1fbe573ec846845d45e9": 3,
+              "5f8743984e1d1a6e1014": 4,
+              "d7644a8085656a9d358d": 5,
+              "99a98a7b029a3e1e8a8f": 6,
+              "4e898b5249b4beae41f2": 7,
+              "997375d1cc63d38e50fa": 8,
+              "2a9837ef3de1758b0aac": 9,
+              "3d902fd238ffcba9e49e": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "41e29fdb6e31dd581863",
+            "packet": null,
+            "elapsed_s": 0.7605,
+            "status": "navigation-or-render-error",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 2.8465
+      }
+    }
+  },
+  {
+    "id": "t08",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 무인민원발급기 이용",
+            "elapsed_s": 1.5357,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "11250799450a97f084f1": 1,
+              "5034f3d784a2869b5ebd": 2,
+              "7cb6cbfaf7ff31cfa004": 3,
+              "bb158fc50b33b1c76a5a": 4,
+              "835b0c883865901b4278": 5,
+              "1b0ffaf1f4c94292962e": 6,
+              "dfaf1b73445aca5b5635": 7,
+              "2a3bc93094ebbfb8f4cb": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "주민센터 무인민원발급기 이용 후기",
+            "elapsed_s": 1.8085,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3ebaa61f092c82d617f7": 1,
+              "0660f868f242b3052665": 2,
+              "9a446a930d88cc2f3d63": 3,
+              "83942894ab6d10a0d43a": 4,
+              "4cacea690ccfef7d1cd6": 5,
+              "a33e184aa421f77c50a4": 6,
+              "207864420d305597a96b": 7,
+              "c687885814da23d30ce2": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "11250799450a97f084f1",
+            "packet": null,
+            "elapsed_s": 5.5789,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "3ebaa61f092c82d617f7",
+            "packet": "3cae96f7073f8ba4",
+            "elapsed_s": 1.2651,
+            "status": "body-read",
+            "tokens": 1162,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 10.1883
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "주민센터 무인민원발급기 이용",
+            "elapsed_s": 1.0124,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "393579e2d9bacfb0d1ac": 1,
+              "97758c36554d47ccfad6": 2,
+              "11250799450a97f084f1": 3,
+              "c28c29b129f97c65d8ad": 4,
+              "d69a6265cc828e55fb88": 5,
+              "752ce265e8a24adca7a0": 6,
+              "7fea0ab3012295f4463a": 7,
+              "ef65b0e3c9444ad94baa": 8,
+              "dc08b6c1f8fc2be5258a": 9,
+              "4047a72e6d3015d5e2ac": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "주민센터 무인민원발급기 이용 후기",
+            "elapsed_s": 0.9672,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "0d7fa33c17eb2fa3b99a": 1,
+              "c7fe48083f8788d4f76a": 2,
+              "c28c29b129f97c65d8ad": 3,
+              "225d358c354bf4ae9061": 4,
+              "1cf213d70a075ce744a5": 5,
+              "e7551039498d3b180b59": 6,
+              "d69a6265cc828e55fb88": 7,
+              "e2aecb582465c0dd43ef": 8,
+              "c6f4368a4bc251a2c097": 9,
+              "dc08b6c1f8fc2be5258a": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "393579e2d9bacfb0d1ac",
+            "packet": "9a39076aeece7d70",
+            "elapsed_s": 2.9436,
+            "status": "body-read",
+            "tokens": 809,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "0d7fa33c17eb2fa3b99a",
+            "packet": null,
+            "elapsed_s": 2.584,
+            "status": "browser-adapter-error",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 7.5073
+      },
+      "google": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0.0
+      },
+      "naver": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0.0
+      },
+      "engine": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0.0,
+        "context_chars": 0,
+        "stop": "not-run-after-user-control"
+      }
+    }
+  },
+  {
+    "id": "t09",
+    "arms": {
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "만년필 잉크 흐름 막힘 세척",
+            "elapsed_s": 1.9972,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c6a3e96f10495f0c65fa": 1,
+              "984ec3bb3878472e8197": 2,
+              "b4cdf2492968597521a7": 3,
+              "9148fcaab86fdb70e4c4": 4,
+              "98022685e8a63229c4c0": 5,
+              "1ee2b630a53eeb8d4730": 6,
+              "46bd8805ec277bc7baf3": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 1.1204,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c6a3e96f10495f0c65fa": 1,
+              "984ec3bb3878472e8197": 2,
+              "79520c9103c85a5c4169": 3,
+              "b4cdf2492968597521a7": 4,
+              "a550b8a0e154ce7c6cc2": 5,
+              "98022685e8a63229c4c0": 6,
+              "b71f1cc03d55addb8173": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c6a3e96f10495f0c65fa",
+            "packet": "868ccdcffd00417e",
+            "elapsed_s": 0.9747,
+            "status": "body-read",
+            "tokens": 685,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "984ec3bb3878472e8197",
+            "packet": "a18c312c381b3409",
+            "elapsed_s": 3.3261,
+            "status": "body-read",
+            "tokens": 117,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.4185
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 2.0289,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c6a3e96f10495f0c65fa": 1,
+              "984ec3bb3878472e8197": 2,
+              "79520c9103c85a5c4169": 3,
+              "b4cdf2492968597521a7": 4,
+              "a550b8a0e154ce7c6cc2": 5,
+              "98022685e8a63229c4c0": 6,
+              "a921a653c13448bce302": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 1.3515,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5d14294a9b1d599e70c0": 1,
+              "37f43c4fe7a9bdf1afd7": 2,
+              "481ad0bbd3931cbf1fed": 3,
+              "7e317fb18fedaf4f0452": 4,
+              "c6981dbd51543ee22eaf": 5,
+              "952c24215900d4c8c44c": 6,
+              "fdeeb1c418fa4de818ef": 7,
+              "3a671d7bf52297f88d4c": 8,
+              "aca57f675349d899933c": 9,
+              "3ba583086a75455f8cf4": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c6a3e96f10495f0c65fa",
+            "packet": "868ccdcffd00417e",
+            "elapsed_s": 0.8647,
+            "status": "body-read",
+            "tokens": 685,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "37f43c4fe7a9bdf1afd7",
+            "packet": "3f8b99dc457ce079",
+            "elapsed_s": 2.1644,
+            "status": "body-read",
+            "tokens": 2664,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 6.4095,
+        "context_chars": 4493,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "만년필 잉크 흐름 막힘 세척",
+            "elapsed_s": 1.6915,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ff5c50549689e41c4d1e": 1,
+              "18fe592426ea4b7f6d9e": 2,
+              "624afb351d8340d43799": 3,
+              "910aa2b0b9088521e7fe": 4,
+              "02575a25132af1f842c8": 5,
+              "d09a084ed70f4b53f024": 6,
+              "97ecdd224beefc7a66f1": 7,
+              "6335e44b400beb435ee1": 8,
+              "596e8f2b56a87d040164": 9,
+              "e73e94e46eafb883aa58": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 1.3984,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "59d38cb0a7c08c906fa4": 1,
+              "cd12ddc8dfb1600f2b4d": 2,
+              "d96233666d27ced52754": 3,
+              "cfd0b0122f81a4ebaece": 4,
+              "624afb351d8340d43799": 5,
+              "910aa2b0b9088521e7fe": 6,
+              "02575a25132af1f842c8": 7,
+              "d09a084ed70f4b53f024": 8,
+              "7c0640b00170bb785251": 9,
+              "6335e44b400beb435ee1": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ff5c50549689e41c4d1e",
+            "packet": "c7a47471b7156749",
+            "elapsed_s": 1.4959,
+            "status": "body-read",
+            "tokens": 1551,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "59d38cb0a7c08c906fa4",
+            "packet": "9e6e151dd4b0e78e",
+            "elapsed_s": 1.4842,
+            "status": "body-read",
+            "tokens": 1459,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 6.07
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "만년필 잉크 흐름 막힘 세척",
+            "elapsed_s": 1.9247,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c6a3e96f10495f0c65fa": 1,
+              "984ec3bb3878472e8197": 2,
+              "b4cdf2492968597521a7": 3,
+              "9148fcaab86fdb70e4c4": 4,
+              "98022685e8a63229c4c0": 5,
+              "1ee2b630a53eeb8d4730": 6,
+              "46bd8805ec277bc7baf3": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 1.9445,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c6a3e96f10495f0c65fa": 1,
+              "984ec3bb3878472e8197": 2,
+              "79520c9103c85a5c4169": 3,
+              "b4cdf2492968597521a7": 4,
+              "a550b8a0e154ce7c6cc2": 5,
+              "98022685e8a63229c4c0": 6,
+              "a921a653c13448bce302": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c6a3e96f10495f0c65fa",
+            "packet": "868ccdcffd00417e",
+            "elapsed_s": 0.8204,
+            "status": "body-read",
+            "tokens": 685,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "984ec3bb3878472e8197",
+            "packet": "a18c312c381b3409",
+            "elapsed_s": 3.2435,
+            "status": "body-read",
+            "tokens": 117,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.9332
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "만년필 잉크 흐름 막힘 세척",
+            "elapsed_s": 1.0851,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "f6b8fd077ed64a215ccd": 1,
+              "63e1f7ca20da8aa10631": 2,
+              "6733b219f344380cb5c9": 3,
+              "d54fbf3be8150656e74c": 4,
+              "24994acaf7d159e6eca8": 5,
+              "ef050ac5dfb8e1b4dc30": 6,
+              "77ebdcc0a91a31e59e90": 7,
+              "32c2e24d000cbbf2b0a6": 8,
+              "152c9ac68f26cd75e89b": 9,
+              "f2a903a25d17890628ae": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "만년필 잉크 흐름 막힘 세척 후기",
+            "elapsed_s": 1.0576,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "63e1f7ca20da8aa10631": 1,
+              "24994acaf7d159e6eca8": 2,
+              "77ebdcc0a91a31e59e90": 3,
+              "6733b219f344380cb5c9": 4,
+              "d54fbf3be8150656e74c": 5,
+              "f6b8fd077ed64a215ccd": 6,
+              "89fb4be56ed36c0974e0": 7,
+              "32c2e24d000cbbf2b0a6": 8,
+              "cd26a01c545600c2c2ff": 9,
+              "2e4fad398394a5447f67": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f6b8fd077ed64a215ccd",
+            "packet": null,
+            "elapsed_s": 0.5305,
+            "status": "navigation-or-render-error",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 2.6731
+      }
+    }
+  },
+  {
+    "id": "t10",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "항공권 영문 이름 오타 수정",
+            "elapsed_s": 1.35,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d7a95dd98cefdc8d1c0e": 1,
+              "2ef685a460be96bc9c00": 2,
+              "6c955972614b16cb7dec": 3,
+              "44722ea590c5037be00e": 4,
+              "5198319193f5d4c0acca": 5,
+              "cdb08ceeffe3e61832be": 6,
+              "365cf7afb82d3d360ddf": 7,
+              "5ae4532fa3565ef8ba08": 8,
+              "5bb279c4ce5978fff81e": 9,
+              "6f815bb99ef8d8881664": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 1.3493,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d7a95dd98cefdc8d1c0e": 1,
+              "5bb279c4ce5978fff81e": 2,
+              "c3f291df42ee106d2bdb": 3,
+              "fd79ff95310d94501a9c": 4,
+              "5c4491369720e2298dc8": 5,
+              "c70605661a893397224d": 6,
+              "b79599817d1cf140157e": 7,
+              "6bdfae53ac44c82cbfd2": 8,
+              "3b36cc8934863efa5976": 9,
+              "d7a3a3c422d16e6d15ba": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d7a95dd98cefdc8d1c0e",
+            "packet": "b3789f40035fbd3b",
+            "elapsed_s": 1.444,
+            "status": "body-read",
+            "tokens": 1402,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "5bb279c4ce5978fff81e",
+            "packet": "eab71a9c19bbf2dd",
+            "elapsed_s": 1.0347,
+            "status": "body-read",
+            "tokens": 3448,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 5.178
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 1.251,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c70605661a893397224d": 1,
+              "5ac45a4c46c90f5dce58": 2,
+              "2e7913c7b7471ff80c44": 3,
+              "d0f5a573a7150175b7f9": 4,
+              "c3bbc5fa704601823b1c": 5,
+              "a257799eecff3a4374e0": 6,
+              "e8025ae22637844671ec": 7,
+              "9ce33f6acf52e3410457": 8,
+              "25cb2e61287d377069d8": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 1.2451,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7407ab892116cd5331bd": 1,
+              "e87319c36b6a6b12cc29": 2,
+              "3e15bc643e7c0c1ef9fa": 3,
+              "b4347621192f0ce760b0": 4,
+              "6bd43555573ad3b1e186": 5,
+              "2b715eabb136ec66422f": 6,
+              "1927b55005954e1ce80b": 7,
+              "e4fe1b474c363c0ca23e": 8,
+              "7076d8e9e5f29bac5cbc": 9,
+              "c70605661a893397224d": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c70605661a893397224d",
+            "packet": "3684b1f16c828fae",
+            "elapsed_s": 1.5712,
+            "status": "body-read",
+            "tokens": 2447,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "e4fe1b474c363c0ca23e",
+            "packet": "b6f86932e419e0dc",
+            "elapsed_s": 2.8739,
+            "status": "body-read",
+            "tokens": 1784,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.9411,
+        "context_chars": 6268,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "항공권 영문 이름 오타 수정",
+            "elapsed_s": 1.1544,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25b6cc97a23f82f8b11d": 1,
+              "a72a131472bf567d9a80": 2,
+              "c3bbc5fa704601823b1c": 3,
+              "f5e7fbb9ba17f5e3df78": 4,
+              "98e6bd3b49e1c3242a7e": 5,
+              "d9fa90514d6e874fd3c3": 6,
+              "e1a07219a19599775768": 7,
+              "66438ba2b07bd2fac1e6": 8,
+              "e752b459a97cc242a451": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 0.9946,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c70605661a893397224d": 1,
+              "5ac45a4c46c90f5dce58": 2,
+              "2e7913c7b7471ff80c44": 3,
+              "d0f5a573a7150175b7f9": 4,
+              "c3bbc5fa704601823b1c": 5,
+              "a257799eecff3a4374e0": 6,
+              "e8025ae22637844671ec": 7,
+              "9ce33f6acf52e3410457": 8,
+              "25cb2e61287d377069d8": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25b6cc97a23f82f8b11d",
+            "packet": "2818e8a6755802a6",
+            "elapsed_s": 1.8189,
+            "status": "body-read",
+            "tokens": 1166,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "c70605661a893397224d",
+            "packet": "3684b1f16c828fae",
+            "elapsed_s": 1.1038,
+            "status": "body-read",
+            "tokens": 2447,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.0718
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "항공권 영문 이름 오타 수정",
+            "elapsed_s": 1.3645,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25b6cc97a23f82f8b11d": 1,
+              "a72a131472bf567d9a80": 2,
+              "c3bbc5fa704601823b1c": 3,
+              "f5e7fbb9ba17f5e3df78": 4,
+              "98e6bd3b49e1c3242a7e": 5,
+              "d9fa90514d6e874fd3c3": 6,
+              "e1a07219a19599775768": 7,
+              "66438ba2b07bd2fac1e6": 8,
+              "e752b459a97cc242a451": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 1.0142,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c70605661a893397224d": 1,
+              "5ac45a4c46c90f5dce58": 2,
+              "2e7913c7b7471ff80c44": 3,
+              "d0f5a573a7150175b7f9": 4,
+              "c3bbc5fa704601823b1c": 5,
+              "a257799eecff3a4374e0": 6,
+              "e8025ae22637844671ec": 7,
+              "9ce33f6acf52e3410457": 8,
+              "25cb2e61287d377069d8": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25b6cc97a23f82f8b11d",
+            "packet": "2818e8a6755802a6",
+            "elapsed_s": 1.7221,
+            "status": "body-read",
+            "tokens": 1166,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "c70605661a893397224d",
+            "packet": "3684b1f16c828fae",
+            "elapsed_s": 1.3155,
+            "status": "body-read",
+            "tokens": 2447,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.4163
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "항공권 영문 이름 오타 수정",
+            "elapsed_s": 1.1819,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "0fbe646e07b0eeaa7210": 1,
+              "c3bbc5fa704601823b1c": 2,
+              "a72a131472bf567d9a80": 3,
+              "9c1f1365d4e819e862a1": 4,
+              "9b8c2d8cacbb4da7636b": 5,
+              "682f0b102221794dde6e": 6,
+              "86b3023abafb3e0489ac": 7,
+              "7d0ab63d8b108fd4d06c": 8,
+              "3609677aee84f88f3c4f": 9,
+              "191d1ba8d7cb653cb649": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "항공권 영문 이름 오타 수정 후기",
+            "elapsed_s": 1.0947,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "a72a131472bf567d9a80": 1,
+              "eb16ca650f63c3d1d903": 2,
+              "682f0b102221794dde6e": 3,
+              "e1a07219a19599775768": 4,
+              "406ec29c7b9122e570f4": 5,
+              "9b8c2d8cacbb4da7636b": 6,
+              "7d0ab63d8b108fd4d06c": 7,
+              "0fbe646e07b0eeaa7210": 8,
+              "3609677aee84f88f3c4f": 9,
+              "191d1ba8d7cb653cb649": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0fbe646e07b0eeaa7210",
+            "packet": "bfbd2bb7a1940627",
+            "elapsed_s": 4.313,
+            "status": "body-read",
+            "tokens": 517,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "a72a131472bf567d9a80",
+            "packet": "aa3e2f0307eede51",
+            "elapsed_s": 1.0251,
+            "status": "body-read",
+            "tokens": 69,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 7.6147
+      }
+    }
+  },
+  {
+    "id": "t11",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "서랍 레일 뻑뻑함 교체",
+            "elapsed_s": 1.7296,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c76fa41e51487f7ec362": 1,
+              "f417d1f92251481ce7ed": 2,
+              "3bde0c1f4b001214f9b2": 3,
+              "26feff416130f961adf8": 4,
+              "f4e8b78e360f57e6207e": 5,
+              "d1866823a5652c40427f": 6,
+              "8346c96d3df9ca53ad0e": 7,
+              "a402fe71e8c20040e06f": 8,
+              "209e26e815994535a86e": 9,
+              "e34a54739fa002899ad0": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 1.1268,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3bde0c1f4b001214f9b2": 1,
+              "ef9585dff7b4b66468ee": 2,
+              "d1866823a5652c40427f": 3,
+              "8ef35011d766a93c1c04": 4,
+              "a402fe71e8c20040e06f": 5,
+              "7de7d757913e091322ef": 6,
+              "e84bbbb2d56a3d236da6": 7,
+              "d08b766cf7b2db633342": 8,
+              "847cd7b7e3a3b7043b53": 9,
+              "209e26e815994535a86e": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c76fa41e51487f7ec362",
+            "packet": "4dc6c6e35476f3c3",
+            "elapsed_s": 1.4738,
+            "status": "body-read",
+            "tokens": 237,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "3bde0c1f4b001214f9b2",
+            "packet": null,
+            "elapsed_s": 5.836,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 10.1661
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "서랍 레일 뻑뻑함 교체",
+            "elapsed_s": 2.4195,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fe8e91106fc69865ccab": 1,
+              "b8f42c7416dbce3bb47c": 2,
+              "9edf82e79d4ff08cd942": 3,
+              "0db4710f4bab84b35f50": 4,
+              "32dc3139abb8b32d69d7": 5,
+              "72875c198da55ac460dc": 6,
+              "147d7d7af5a637936ccc": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 1.5981,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6bf0104edde80fe22b39": 1,
+              "dc111bb7b308cbfc6e8f": 2,
+              "fef5a6326b0f6e118095": 3,
+              "b4efa07a19bd200478f5": 4,
+              "8961183e5b8fe9eb39bd": 5,
+              "b8f42c7416dbce3bb47c": 6,
+              "6af8424a94f592226faa": 7,
+              "ade6f76133cde041b9c1": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fe8e91106fc69865ccab",
+            "packet": "85b6fb4e6dde7bc3",
+            "elapsed_s": 1.1532,
+            "status": "body-read",
+            "tokens": 4156,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "6bf0104edde80fe22b39",
+            "packet": "3170eb12a8e3d455",
+            "elapsed_s": 1.4032,
+            "status": "body-read",
+            "tokens": 1490,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.5739
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "서랍 레일 뻑뻑함 교체",
+            "elapsed_s": 3.0904,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fe8e91106fc69865ccab": 1,
+              "b8f42c7416dbce3bb47c": 2,
+              "9edf82e79d4ff08cd942": 3,
+              "0db4710f4bab84b35f50": 4,
+              "32dc3139abb8b32d69d7": 5,
+              "72875c198da55ac460dc": 6,
+              "147d7d7af5a637936ccc": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 1.1483,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6bf0104edde80fe22b39": 1,
+              "dc111bb7b308cbfc6e8f": 2,
+              "fef5a6326b0f6e118095": 3,
+              "b4efa07a19bd200478f5": 4,
+              "8961183e5b8fe9eb39bd": 5,
+              "b8f42c7416dbce3bb47c": 6,
+              "6af8424a94f592226faa": 7,
+              "ade6f76133cde041b9c1": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fe8e91106fc69865ccab",
+            "packet": "85b6fb4e6dde7bc3",
+            "elapsed_s": 1.0032,
+            "status": "body-read",
+            "tokens": 4156,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "6bf0104edde80fe22b39",
+            "packet": "3170eb12a8e3d455",
+            "elapsed_s": 0.9879,
+            "status": "body-read",
+            "tokens": 1490,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.2298
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 2.1953,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6bf0104edde80fe22b39": 1,
+              "dc111bb7b308cbfc6e8f": 2,
+              "fef5a6326b0f6e118095": 3,
+              "b8f42c7416dbce3bb47c": 4,
+              "8961183e5b8fe9eb39bd": 5,
+              "a844713c8c8a5d4ba312": 6,
+              "2a3b9275496a4ceb2f67": 7,
+              "9d081ad8431622369844": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 1.0969,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e8e8a78c0b8155399033": 1,
+              "3fbce5d038e0e1951de4": 2,
+              "e607046b77d02ac53e52": 3,
+              "02d25b91b80c5ae88651": 4,
+              "4ed83ed3b4c43fd7cdf6": 5,
+              "b4e1c19bd1f7fe99f959": 6,
+              "421481f770382c1eeb38": 7,
+              "d42b89c58b98859baa9c": 8,
+              "1e531c5ac56588f16f9a": 9,
+              "da0cbea7ca09a70e944c": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6bf0104edde80fe22b39",
+            "packet": "3170eb12a8e3d455",
+            "elapsed_s": 0.9651,
+            "status": "body-read",
+            "tokens": 1490,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "e8e8a78c0b8155399033",
+            "packet": "9eaf9db9a93a86af",
+            "elapsed_s": 1.7186,
+            "status": "body-read",
+            "tokens": 1974,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.9758,
+        "context_chars": 5154,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "서랍 레일 뻑뻑함 교체",
+            "elapsed_s": 1.0951,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "bb1dcfc51491adae1dcc": 1,
+              "52d0e43b03b510e494e6": 2,
+              "fef5a6326b0f6e118095": 3,
+              "529e9d0d66e678f8f3d7": 4,
+              "20edafdc8dea75cf645b": 5,
+              "14d029f8847b02bebc0f": 6,
+              "6f176058fafa2c2b2851": 7,
+              "2eadb8adffd856f8ab21": 8,
+              "30b723365737eab91a37": 9,
+              "b8f42c7416dbce3bb47c": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "서랍 레일 뻑뻑함 교체 후기",
+            "elapsed_s": 1.0011,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "223888e1c5ced25bf609": 1,
+              "fef5a6326b0f6e118095": 2,
+              "6f176058fafa2c2b2851": 3,
+              "529e9d0d66e678f8f3d7": 4,
+              "124a0be3f78e7460f5ac": 5,
+              "2eadb8adffd856f8ab21": 6,
+              "bb1dcfc51491adae1dcc": 7,
+              "20edafdc8dea75cf645b": 8,
+              "b8f42c7416dbce3bb47c": 9,
+              "14d029f8847b02bebc0f": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "bb1dcfc51491adae1dcc",
+            "packet": "6e420e73954337fb",
+            "elapsed_s": 1.9475,
+            "status": "body-read",
+            "tokens": 4375,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "223888e1c5ced25bf609",
+            "packet": "3f5aba3b76a852b1",
+            "elapsed_s": 1.2156,
+            "status": "body-read",
+            "tokens": 1123,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 5.2593
+      }
+    }
+  },
+  {
+    "id": "t12",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "지하철 환승 엘리베이터 이동",
+            "elapsed_s": 1.9182,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "9d467bf1f2fcef1ef9fc": 1,
+              "3c346d40911a8c837414": 2,
+              "63823f629d077aaf3ee2": 3,
+              "13332ecac596da5e8b88": 4,
+              "c0f06659690ec488d259": 5,
+              "556625fb8a8bf4062dc8": 6,
+              "3d0b49cfe7193bd47867": 7,
+              "2c2f8c2b484cfe9aded2": 8,
+              "256e8dd468241a6a9634": 9,
+              "a16a81c963b60df07870": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 1.2168,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c346d40911a8c837414": 1,
+              "63823f629d077aaf3ee2": 2,
+              "6e9b88ae9f07f4af1a40": 3,
+              "e8ef72b47a40efa2b566": 4,
+              "f44ab8ad4421003b1bb8": 5,
+              "7cfff4dcbeab38207253": 6,
+              "a1cdc35bac0c466e248f": 7,
+              "6273e9fb96cf7d8a1e34": 8,
+              "46b4c6ec189bb0d6378f": 9,
+              "851552232eb0da67add5": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "9d467bf1f2fcef1ef9fc",
+            "packet": "c30a09b89230ef93",
+            "elapsed_s": 4.0612,
+            "status": "body-read",
+            "tokens": 400,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "3c346d40911a8c837414",
+            "packet": "655bb5d98843cdbc",
+            "elapsed_s": 1.8399,
+            "status": "body-read",
+            "tokens": 3246,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 9.0361
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "지하철 환승 엘리베이터 이동",
+            "elapsed_s": 0.9875,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "37b34c35582baf65e4b1": 1,
+              "87a05b25971bcd7b43eb": 2,
+              "924eb1127f72b5e46d8d": 3,
+              "4fc5ce9bbeaa72d638b1": 4,
+              "592b6d77cae8634fd914": 5,
+              "3e070e40007b258ac13c": 6,
+              "21b943475dd4d4b004a5": 7,
+              "d6ac5a3f3a298e647801": 8,
+              "2de4623cdb7871c1d667": 9,
+              "a3e860f6dcc331abc767": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 1.0738,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "d6ac5a3f3a298e647801": 1,
+              "0ec5899c509211462591": 2,
+              "2de4623cdb7871c1d667": 3,
+              "9af44d65902517d8fc0e": 4,
+              "73d477fc1a858475069e": 5,
+              "37b34c35582baf65e4b1": 6,
+              "630be0b6fdb202c6932a": 7,
+              "f09383a26168ad216a19": 8,
+              "7a9676cb4072f3eea06e": 9,
+              "4ce9e93afad262296c17": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "37b34c35582baf65e4b1",
+            "packet": "6505be3599a4b5b3",
+            "elapsed_s": 1.8704,
+            "status": "body-read",
+            "tokens": 728,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "d6ac5a3f3a298e647801",
+            "packet": "31b7afdadf87066d",
+            "elapsed_s": 2.8515,
+            "status": "body-read",
+            "tokens": 3710,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.7832
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "지하철 환승 엘리베이터 이동",
+            "elapsed_s": 1.8341,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "786481a27e80195a7422": 1,
+              "0153cc3416f42ebda237": 2,
+              "8a7e62b5b5af935060a7": 3,
+              "0d5540289581835db440": 4,
+              "b3f1b420649f590a31c9": 5,
+              "bee96b39655281f5122c": 6,
+              "49962f6287ebffc2f5b6": 7,
+              "59e5b2e65e7165b519e6": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 4.6145,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0153cc3416f42ebda237": 1,
+              "7a816f85b65a5f7ba6ed": 2,
+              "20296a463699b5e9c516": 3,
+              "bb27ba23db99eea37921": 4,
+              "f6954bb37ff3ac8ab2ed": 5,
+              "786481a27e80195a7422": 6,
+              "6273e9fb96cf7d8a1e34": 7,
+              "46c0e23ff981c7f89374": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0153cc3416f42ebda237",
+            "packet": "3ae82132640f7a25",
+            "elapsed_s": 2.142,
+            "status": "body-read",
+            "tokens": 2971,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "786481a27e80195a7422",
+            "packet": "d680150ca3873974",
+            "elapsed_s": 1.3875,
+            "status": "body-read",
+            "tokens": 2259,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 9.978
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "지하철 환승 엘리베이터 이동",
+            "elapsed_s": 1.3099,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "786481a27e80195a7422": 1,
+              "0153cc3416f42ebda237": 2,
+              "8a7e62b5b5af935060a7": 3,
+              "0d5540289581835db440": 4,
+              "b3f1b420649f590a31c9": 5,
+              "bee96b39655281f5122c": 6,
+              "49962f6287ebffc2f5b6": 7,
+              "59e5b2e65e7165b519e6": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 1.2982,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0153cc3416f42ebda237": 1,
+              "20296a463699b5e9c516": 2,
+              "7a816f85b65a5f7ba6ed": 3,
+              "bb27ba23db99eea37921": 4,
+              "f6954bb37ff3ac8ab2ed": 5,
+              "786481a27e80195a7422": 6,
+              "6273e9fb96cf7d8a1e34": 7,
+              "0fb43e7cc7f6cfb7c056": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "786481a27e80195a7422",
+            "packet": "d680150ca3873974",
+            "elapsed_s": 1.1942,
+            "status": "body-read",
+            "tokens": 2259,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "0153cc3416f42ebda237",
+            "packet": "3ae82132640f7a25",
+            "elapsed_s": 1.4283,
+            "status": "body-read",
+            "tokens": 2971,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.2306
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 2.5682,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0153cc3416f42ebda237": 1,
+              "7a816f85b65a5f7ba6ed": 2,
+              "20296a463699b5e9c516": 3,
+              "bb27ba23db99eea37921": 4,
+              "f6954bb37ff3ac8ab2ed": 5,
+              "786481a27e80195a7422": 6,
+              "6273e9fb96cf7d8a1e34": 7,
+              "46c0e23ff981c7f89374": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "지하철 환승 엘리베이터 이동 후기",
+            "elapsed_s": 1.3408,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4f277e8acfcffc5a6841": 1,
+              "7cfff4dcbeab38207253": 2,
+              "9634b3ebeba0afdd7574": 3,
+              "15b4aff2af7e380fa2bb": 4,
+              "6205ad60e3b66bd422af": 5,
+              "3c45f921228b632b33e5": 6,
+              "0345b724b6e33c1cd8ba": 7,
+              "4a62e8b28f092c97c713": 8,
+              "1edb8eed3faeb2f201c4": 9,
+              "8528feecb12f2dd2cdfb": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0153cc3416f42ebda237",
+            "packet": "3ae82132640f7a25",
+            "elapsed_s": 1.3551,
+            "status": "body-read",
+            "tokens": 2971,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "7cfff4dcbeab38207253",
+            "packet": "7df536840d8965df",
+            "elapsed_s": 1.713,
+            "status": "body-read",
+            "tokens": 1698,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.977,
+        "context_chars": 6036,
+        "stop": "open-budget"
+      }
+    }
+  },
+  {
+    "id": "t13",
+    "arms": {
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공자전거 대여 반납 오류",
+            "elapsed_s": 1.492,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f0e9b60baf768c54712a": 1,
+              "de08338e59d9f9fcef55": 2,
+              "d2782ed64b6d12f2fb3c": 3,
+              "3d54a331922d2bc09da1": 4,
+              "f44694e53b3fe5d2956e": 5,
+              "745c0eba1eef16ea8869": 6,
+              "59ae9c996d19a6d2b17b": 7,
+              "9ceb7db9260603815e75": 8,
+              "50cf15bfb6145caba1c3": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.2737,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ef570cced15ea0187d30": 1,
+              "59ae9c996d19a6d2b17b": 2,
+              "2deb462ff7ae239ab25f": 3,
+              "35d09c5cd50fa9e5e39d": 4,
+              "8247c1332fbc21188847": 5,
+              "b02ddf520c1d9f8e10e8": 6,
+              "2b95af4c3d9cff8c4ef3": 7,
+              "3d54a331922d2bc09da1": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f0e9b60baf768c54712a",
+            "packet": null,
+            "elapsed_s": 1.3481,
+            "status": "blocked",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 4.1137
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.3505,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ef570cced15ea0187d30": 1,
+              "59ae9c996d19a6d2b17b": 2,
+              "8247c1332fbc21188847": 3,
+              "b02ddf520c1d9f8e10e8": 4,
+              "2b95af4c3d9cff8c4ef3": 5,
+              "35d09c5cd50fa9e5e39d": 6,
+              "2deb462ff7ae239ab25f": 7,
+              "3d54a331922d2bc09da1": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.0662,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "49a82acc8b61c4367a13": 1,
+              "11d886a694de946f698f": 2,
+              "a734230a34e7dd0d9364": 3,
+              "6045060a5a88eb3f6267": 4,
+              "2193d0137daf67379d95": 5,
+              "94bed04d675f0fce856b": 6,
+              "d0a6d5cab888fb16de68": 7,
+              "8379acad926a3af308eb": 8,
+              "fcc1c9c60083396984c7": 9,
+              "2ceb1a0ab3b002909c21": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ef570cced15ea0187d30",
+            "packet": "7b1849c9e7cf2dc4",
+            "elapsed_s": 1.4718,
+            "status": "body-read",
+            "tokens": 2174,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "49a82acc8b61c4367a13",
+            "packet": "1df2cae2c252b361",
+            "elapsed_s": 2.052,
+            "status": "body-read",
+            "tokens": 1676,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.9405,
+        "context_chars": 4963,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "공공자전거 대여 반납 오류",
+            "elapsed_s": 1.0948,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "99b78d99caed07c71a8a": 1,
+              "463649f3b3be38a9f46f": 2,
+              "230d02809c922398b59d": 3,
+              "8c10f3bf45665e9aa8e0": 4,
+              "14d3373f01470e9c2d82": 5,
+              "45e1d0e62dc686d94e89": 6,
+              "0d21649cdf16aae434e6": 7,
+              "3919ab5e29111d39145d": 8,
+              "bcd1ff945a7928b8ad72": 9,
+              "f98f8c6336b339795f6f": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.0154,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "99b78d99caed07c71a8a": 1,
+              "8acf002bbc8dc8631c73": 2,
+              "47c3714ea4f3573118b0": 3,
+              "4717a9ebf78d82e82aae": 4,
+              "831148e09423e249c25f": 5,
+              "c326317a12e329e30483": 6,
+              "b02ddf520c1d9f8e10e8": 7,
+              "463649f3b3be38a9f46f": 8,
+              "729150c786a1a34bb17a": 9,
+              "2a1e08cf7b914cad9a89": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "99b78d99caed07c71a8a",
+            "packet": "58318f2de41b892b",
+            "elapsed_s": 2.876,
+            "status": "body-read",
+            "tokens": 2664,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "8acf002bbc8dc8631c73",
+            "packet": "3e0e350b62c72778",
+            "elapsed_s": 2.7118,
+            "status": "body-read",
+            "tokens": 2076,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 7.698
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공자전거 대여 반납 오류",
+            "elapsed_s": 1.2941,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3f12d9bfaef466539e92": 1,
+              "de08338e59d9f9fcef55": 2,
+              "6fa905915a2551316c9d": 3,
+              "3d54a331922d2bc09da1": 4,
+              "f44694e53b3fe5d2956e": 5,
+              "745c0eba1eef16ea8869": 6,
+              "9ceb7db9260603815e75": 7,
+              "59ae9c996d19a6d2b17b": 8,
+              "50cf15bfb6145caba1c3": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.1142,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ef570cced15ea0187d30": 1,
+              "59ae9c996d19a6d2b17b": 2,
+              "2deb462ff7ae239ab25f": 3,
+              "35d09c5cd50fa9e5e39d": 4,
+              "8247c1332fbc21188847": 5,
+              "b02ddf520c1d9f8e10e8": 6,
+              "2b95af4c3d9cff8c4ef3": 7,
+              "3d54a331922d2bc09da1": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3f12d9bfaef466539e92",
+            "packet": null,
+            "elapsed_s": 1.0962,
+            "status": "blocked",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 3.5044
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "공공자전거 대여 반납 오류",
+            "elapsed_s": 1.3249,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "901b9af47caf3aac5b77": 1,
+              "9cd3ea698761e5477ae3": 2,
+              "710c61990d1385bbc110": 3,
+              "8a94cc24c7f7baba93af": 4,
+              "45fac461a09e8fbfb54e": 5,
+              "02528b842dab22d3bb9d": 6,
+              "8f0d45e65ae2ae851f9a": 7,
+              "4e8d1387462609bc94f7": 8,
+              "8dc5e699335347aa929f": 9,
+              "e7f0456ea397779af12f": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "공공자전거 대여 반납 오류 후기",
+            "elapsed_s": 1.0309,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "9cd3ea698761e5477ae3": 1,
+              "710c61990d1385bbc110": 2,
+              "a734230a34e7dd0d9364": 3,
+              "8f2c8b0a5725ffb6a7d4": 4,
+              "abade89cc50d8f1f4754": 5,
+              "237e14a4b0cc56a32a9d": 6,
+              "fb8d2210dce31177f325": 7,
+              "cac290831d52089cad64": 8,
+              "8484a69a8fb6602bdca1": 9,
+              "dbf9f81d1c6434c25c4d": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "901b9af47caf3aac5b77",
+            "packet": null,
+            "elapsed_s": 5.1919,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "9cd3ea698761e5477ae3",
+            "packet": "9ff1942cdbd12246",
+            "elapsed_s": 1.9757,
+            "status": "body-read",
+            "tokens": 1805,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 9.5235
+      }
+    }
+  },
+  {
+    "id": "t14",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "레고 블록 변색 세척",
+            "elapsed_s": 1.8468,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f0826ce5cf68377db3cd": 1,
+              "688aa6ba58d653ad150f": 2,
+              "7f9020b6084b280fbdc0": 3,
+              "96ab663b06cee5db6dcd": 4,
+              "ae43e683f42d6cad5669": 5,
+              "32b00d1c46a76433df49": 6,
+              "070847d524589bda0525": 7,
+              "577bfc8a208778132256": 8,
+              "c9ef57d478310ad463af": 9,
+              "9f71b0033fc523f5ee9f": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.582,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "738c9c8c708505403d37": 1,
+              "bbcf14013094c7dfe007": 2,
+              "28258ebfe53d4654a59a": 3,
+              "96ab663b06cee5db6dcd": 4,
+              "32b00d1c46a76433df49": 5,
+              "6a4f5abc977f4c69b321": 6,
+              "577bfc8a208778132256": 7,
+              "f81a0ff9b37068850da5": 8,
+              "e77149a3f049301408d0": 9,
+              "a48f454bcbe43510e2f0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f0826ce5cf68377db3cd",
+            "packet": null,
+            "elapsed_s": 6.2634,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "738c9c8c708505403d37",
+            "packet": "4fc3b419bf18d8a2",
+            "elapsed_s": 4.1229,
+            "status": "body-read",
+            "tokens": 1874,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 13.8151
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "레고 블록 변색 세척",
+            "elapsed_s": 2.1279,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5a0a4cc06f523dbbd833": 1,
+              "87434f781448cd5024f9": 2,
+              "8908554ff294e4314d32": 3,
+              "2f68ff3c1d175557aab7": 4,
+              "ec86139b92792ee1d9c0": 5,
+              "d50bd6dac9a02c8a3da7": 6,
+              "68c8b055366d2d46f89b": 7,
+              "eea4d4168fb2419a5dbb": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.7654,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5a0a4cc06f523dbbd833": 1,
+              "8908554ff294e4314d32": 2,
+              "2f68ff3c1d175557aab7": 3,
+              "64178c9bb5226399a837": 4,
+              "5aaa739c2250e657fe97": 5,
+              "68c8b055366d2d46f89b": 6,
+              "263521e753f9fb464856": 7,
+              "f6a303d331250acaa7d0": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5a0a4cc06f523dbbd833",
+            "packet": "e53be2afefb80226",
+            "elapsed_s": 1.2254,
+            "status": "body-read",
+            "tokens": 48,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "8908554ff294e4314d32",
+            "packet": "071537315fd550fc",
+            "elapsed_s": 2.6238,
+            "status": "body-read",
+            "tokens": 3186,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 7.7425
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "레고 블록 변색 세척",
+            "elapsed_s": 1.1598,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "961bb26697346ac8c217": 1,
+              "74e9f949600e802f9b50": 2,
+              "00336c03148339e3a2f5": 3,
+              "f736c56baf059d21f608": 4,
+              "045c0a031c9e6e461110": 5,
+              "ae12a15e5ca103dc11a7": 6,
+              "2d8b93c71bf277735a71": 7,
+              "a4239f6ea36800743adf": 8,
+              "63bb6e5d88bccd24e9a4": 9,
+              "f88c584619ab8a16b6ea": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.0569,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "74e9f949600e802f9b50": 1,
+              "961bb26697346ac8c217": 2,
+              "f736c56baf059d21f608": 3,
+              "ab73b09348425aca7509": 4,
+              "ae12a15e5ca103dc11a7": 5,
+              "63bb6e5d88bccd24e9a4": 6,
+              "045c0a031c9e6e461110": 7,
+              "b5948d0effe81734af84": 8,
+              "a4239f6ea36800743adf": 9,
+              "cc5869b0a14c3382e5cf": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "961bb26697346ac8c217",
+            "packet": "081f078f7c0d1504",
+            "elapsed_s": 3.0464,
+            "status": "body-read",
+            "tokens": 394,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "74e9f949600e802f9b50",
+            "packet": "c8ba93a1683ea1a1",
+            "elapsed_s": 2.6503,
+            "status": "body-read",
+            "tokens": 374,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 7.9133
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.8721,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5a0a4cc06f523dbbd833": 1,
+              "8908554ff294e4314d32": 2,
+              "2f68ff3c1d175557aab7": 3,
+              "64178c9bb5226399a837": 4,
+              "5aaa739c2250e657fe97": 5,
+              "68c8b055366d2d46f89b": 6,
+              "263521e753f9fb464856": 7,
+              "f6a303d331250acaa7d0": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.0724,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "8f8e39574e6ba847d013": 1,
+              "bbcf14013094c7dfe007": 2,
+              "49c301ca8215b6899ca1": 3,
+              "33d86b92de3745ebe1b0": 4,
+              "6feabd3631da35520167": 5,
+              "95fe5d3942834f91716a": 6,
+              "7bf8d9c4384253322cae": 7,
+              "b64293faa1f927222494": 8,
+              "82e7119ad18c03465708": 9,
+              "452911d5b51f023ec976": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5a0a4cc06f523dbbd833",
+            "packet": "e53be2afefb80226",
+            "elapsed_s": 0.771,
+            "status": "body-read",
+            "tokens": 48,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "8f8e39574e6ba847d013",
+            "packet": "bbb5a9dd3f867c18",
+            "elapsed_s": 1.2791,
+            "status": "body-read",
+            "tokens": 1029,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 4.9945,
+        "context_chars": 1516,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "레고 블록 변색 세척",
+            "elapsed_s": 1.747,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5a0a4cc06f523dbbd833": 1,
+              "87434f781448cd5024f9": 2,
+              "8908554ff294e4314d32": 3,
+              "2f68ff3c1d175557aab7": 4,
+              "68c8b055366d2d46f89b": 5,
+              "ec86139b92792ee1d9c0": 6,
+              "d50bd6dac9a02c8a3da7": 7,
+              "eea4d4168fb2419a5dbb": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "레고 블록 변색 세척 후기",
+            "elapsed_s": 1.0163,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5a0a4cc06f523dbbd833": 1,
+              "8908554ff294e4314d32": 2,
+              "2f68ff3c1d175557aab7": 3,
+              "64178c9bb5226399a837": 4,
+              "5aaa739c2250e657fe97": 5,
+              "68c8b055366d2d46f89b": 6,
+              "263521e753f9fb464856": 7,
+              "f6a303d331250acaa7d0": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5a0a4cc06f523dbbd833",
+            "packet": "e53be2afefb80226",
+            "elapsed_s": 0.7314,
+            "status": "body-read",
+            "tokens": 48,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "8908554ff294e4314d32",
+            "packet": "071537315fd550fc",
+            "elapsed_s": 1.2939,
+            "status": "body-read",
+            "tokens": 3186,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 4.7886
+      }
+    }
+  },
+  {
+    "id": "t15",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "렌터카 인수 시간 변경",
+            "elapsed_s": 1.7674,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ffaaf78cb411d37ccf1e": 1,
+              "3e852e8e34d3a1315b4e": 2,
+              "c9e72a1559dcd556b1b7": 3,
+              "89be973c6575080644bd": 4,
+              "9d449c2573d06395c8dd": 5,
+              "460012784aaf2d5ee298": 6,
+              "cc6f5127a600fb443535": 7,
+              "37a831966dd00c62e1f4": 8,
+              "6ab2edd26d9db3edd519": 9,
+              "6bcf4314a1fe7bb92524": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 1.401,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f494fd8d516cca8cebf7": 1,
+              "6cc500cd698bd9875d22": 2,
+              "a468c771103cd5f7957d": 3,
+              "30182e7b96d2ce5d6a9e": 4,
+              "460012784aaf2d5ee298": 5,
+              "1b93b20c4888963f4043": 6,
+              "ff0d5beeccbd7c641c40": 7,
+              "dc031a494d9699e1f854": 8,
+              "c8318aedd9bdd152237f": 9,
+              "c03569b854a6dcd476b0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ffaaf78cb411d37ccf1e",
+            "packet": "da15b59ce6e35d3a",
+            "elapsed_s": 1.5759,
+            "status": "body-read",
+            "tokens": 3723,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "f494fd8d516cca8cebf7",
+            "packet": "1192f7dffd92ef0a",
+            "elapsed_s": 5.9996,
+            "status": "body-read",
+            "tokens": 799,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 10.7438
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "렌터카 인수 시간 변경",
+            "elapsed_s": 1.3281,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3af0e8f46e01e20afb39": 1,
+              "a468c771103cd5f7957d": 2,
+              "40a1125159c305e1f717": 3,
+              "f2c247b50eac2c86e977": 4,
+              "88532d0f74c07edc11b0": 5,
+              "93b4a5719e59bf9ce3c3": 6,
+              "fee1e6a13f1d6612c241": 7,
+              "f5f8f325920546ea305f": 8,
+              "b24cd926c1e6ee628456": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 1.0797,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4d7a85c19c301f713665": 1,
+              "82acd1e05e826978fb81": 2,
+              "a468c771103cd5f7957d": 3,
+              "b48998f657c89cfb6e2e": 4,
+              "783d3b3df3f36ef25756": 5,
+              "f439594c94ae09e1dee3": 6,
+              "35ae4edd3d467fc79a63": 7,
+              "b24cd926c1e6ee628456": 8,
+              "abf7cae96d0797cbaecf": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3af0e8f46e01e20afb39",
+            "packet": "a9d6eb327eff6a96",
+            "elapsed_s": 0.8253,
+            "status": "body-read",
+            "tokens": 1818,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "4d7a85c19c301f713665",
+            "packet": "f32c815e80295888",
+            "elapsed_s": 1.6265,
+            "status": "body-read",
+            "tokens": 1959,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.8596
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "렌터카 인수 시간 변경",
+            "elapsed_s": 1.0872,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3af0e8f46e01e20afb39": 1,
+              "a468c771103cd5f7957d": 2,
+              "40a1125159c305e1f717": 3,
+              "f2c247b50eac2c86e977": 4,
+              "88532d0f74c07edc11b0": 5,
+              "93b4a5719e59bf9ce3c3": 6,
+              "fee1e6a13f1d6612c241": 7,
+              "f5f8f325920546ea305f": 8,
+              "b24cd926c1e6ee628456": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 1.0267,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4d7a85c19c301f713665": 1,
+              "82acd1e05e826978fb81": 2,
+              "a468c771103cd5f7957d": 3,
+              "b48998f657c89cfb6e2e": 4,
+              "783d3b3df3f36ef25756": 5,
+              "f439594c94ae09e1dee3": 6,
+              "35ae4edd3d467fc79a63": 7,
+              "b24cd926c1e6ee628456": 8,
+              "abf7cae96d0797cbaecf": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3af0e8f46e01e20afb39",
+            "packet": "a9d6eb327eff6a96",
+            "elapsed_s": 0.7537,
+            "status": "body-read",
+            "tokens": 1818,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "4d7a85c19c301f713665",
+            "packet": "f32c815e80295888",
+            "elapsed_s": 1.3515,
+            "status": "body-read",
+            "tokens": 1959,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.2192
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "렌터카 인수 시간 변경",
+            "elapsed_s": 1.0525,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "f7836cbf0c8fa89444d7": 1,
+              "224baba1bc95b1180bbd": 2,
+              "a27963169f2b286bc534": 3,
+              "919b5a03a8a201a6f6b7": 4,
+              "bf3153887e78d67b395e": 5,
+              "a30355e99948b15299f3": 6,
+              "56ecf04d63a8a3d8e894": 7,
+              "22efbb7faab62ff84a6b": 8,
+              "a4c04bb3a86da1901a41": 9,
+              "e1ea26a9e99ab6a908e5": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 1.0541,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "e763da6028030c22b3c3": 1,
+              "f7836cbf0c8fa89444d7": 2,
+              "a4c04bb3a86da1901a41": 3,
+              "f63e04517d196d6b4fa8": 4,
+              "71392d53b3bfad7d87ec": 5,
+              "d1b559c44247d8960ab1": 6,
+              "bf3153887e78d67b395e": 7,
+              "162a3aae39c5e6225b27": 8,
+              "a1a75572a1dcdcd2656d": 9,
+              "21cc4a11c9eaf1194042": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f7836cbf0c8fa89444d7",
+            "packet": "f89605f5584a098a",
+            "elapsed_s": 1.1712,
+            "status": "body-read",
+            "tokens": 1430,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "e763da6028030c22b3c3",
+            "packet": "f9ba8fd4fd43eb1e",
+            "elapsed_s": 3.0263,
+            "status": "body-read",
+            "tokens": 3786,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.3041
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 1.1416,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4d7a85c19c301f713665": 1,
+              "82acd1e05e826978fb81": 2,
+              "a468c771103cd5f7957d": 3,
+              "b48998f657c89cfb6e2e": 4,
+              "783d3b3df3f36ef25756": 5,
+              "f439594c94ae09e1dee3": 6,
+              "35ae4edd3d467fc79a63": 7,
+              "b24cd926c1e6ee628456": 8,
+              "0df4ffff8f8c2bca7bbc": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "렌터카 인수 시간 변경 후기",
+            "elapsed_s": 0.9554,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e326326ceb44965cd3e8": 1,
+              "4304392ecdab3c71a3b8": 2,
+              "dbafc25e28f2f6bd1e17": 3,
+              "5f47e43259b8d46d87cf": 4,
+              "4b07dfe2e159bd00f048": 5,
+              "388ca0e1cff0c0e1c9bb": 6,
+              "73a9b84515cf63e25ac4": 7,
+              "0129c1c9708faee9dd36": 8,
+              "ddcec1a99bccee31900d": 9,
+              "de6a6b7b981d84905235": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4d7a85c19c301f713665",
+            "packet": "f32c815e80295888",
+            "elapsed_s": 1.3881,
+            "status": "body-read",
+            "tokens": 1959,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "e326326ceb44965cd3e8",
+            "packet": "4820cc280c9f6755",
+            "elapsed_s": 1.4217,
+            "status": "body-read",
+            "tokens": 2599,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.9068,
+        "context_chars": 6203,
+        "stop": "open-budget"
+      }
+    }
+  },
+  {
+    "id": "t16",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "전기포트 뚜껑 안 닫힘 수리",
+            "elapsed_s": 1.2864,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a17dd946d555d724e5b2": 1,
+              "cb8ce8fd19e722d524df": 2,
+              "df82ff2f0bb4d3749c60": 3,
+              "4d11f14d69a970823100": 4,
+              "08f7c64ad579a8a618cd": 5,
+              "46fe90d027f99025abf8": 6,
+              "47ff705744cd8ba4a6da": 7,
+              "8ded92e63598f8f35572": 8,
+              "ef13d419c9e758a5d465": 9,
+              "0bdcf1e2f53e95d56510": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 1.1703,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a17dd946d555d724e5b2": 1,
+              "cb8ce8fd19e722d524df": 2,
+              "df82ff2f0bb4d3749c60": 3,
+              "4d11f14d69a970823100": 4,
+              "ebb6fe13742ef2000bbb": 5,
+              "ce497bcdb8a61e747b26": 6,
+              "dafed57fc822da13ccab": 7,
+              "c0f86e87cdf5d3dc6fce": 8,
+              "4faa056253bf715856e5": 9,
+              "e05893f2a95b594242d2": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a17dd946d555d724e5b2",
+            "packet": "e98b42d4b57e57e4",
+            "elapsed_s": 1.2043,
+            "status": "body-read",
+            "tokens": 1489,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "cb8ce8fd19e722d524df",
+            "packet": "820a2f63d6fe0414",
+            "elapsed_s": 1.2366,
+            "status": "body-read",
+            "tokens": 1680,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 4.8976
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리",
+            "elapsed_s": 1.0613,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "11c80e091d755c675be1": 1,
+              "455139ca98327acbf681": 2,
+              "eb1fd2bdbb40abadfbf5": 3,
+              "3b28ac604218fa32fe7d": 4,
+              "aff2a4d254e4786e91e6": 5,
+              "a7f3d78e0cc5d589d69a": 6,
+              "208add6e3ed328e860f2": 7,
+              "f46b59df073d899c209c": 8,
+              "bd20a7fe78da82239bb9": 9,
+              "090d56349338ba16b1e2": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 0.9823,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "ae548d07f821a734f26e": 1,
+              "455139ca98327acbf681": 2,
+              "bd20a7fe78da82239bb9": 3,
+              "3a8b692f712ebba83f4d": 4,
+              "208add6e3ed328e860f2": 5,
+              "1ee5b14b571f47485a54": 6,
+              "eb1fd2bdbb40abadfbf5": 7,
+              "0cd6bda3f038f3961f6b": 8,
+              "3b28ac604218fa32fe7d": 9,
+              "48eced1301d070da2dd7": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "11c80e091d755c675be1",
+            "packet": "4624118ea7bf8b35",
+            "elapsed_s": 1.1772,
+            "status": "body-read",
+            "tokens": 51,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "ae548d07f821a734f26e",
+            "packet": "2dea926b6fec2716",
+            "elapsed_s": 3.4303,
+            "status": "body-read",
+            "tokens": 1809,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.651
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리",
+            "elapsed_s": 1.3906,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3254f291a8567770ae4a": 1,
+              "9b781d9d2d94cca1aeef": 2,
+              "bf457bb66470dcdf1d0c": 3,
+              "2280f55da6151a9c9639": 4,
+              "3c4056c9c15274e6ec98": 5,
+              "d773a596b8e21bb8ca98": 6,
+              "fc425b078f24e0a7145f": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 1.5122,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3254f291a8567770ae4a": 1,
+              "9a4a9b90a601752b2dbb": 2,
+              "bf457bb66470dcdf1d0c": 3,
+              "9b781d9d2d94cca1aeef": 4,
+              "44f9707c4b052b76ea17": 5,
+              "3c4056c9c15274e6ec98": 6,
+              "d773a596b8e21bb8ca98": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3254f291a8567770ae4a",
+            "packet": "b91142ae291a4ee1",
+            "elapsed_s": 2.112,
+            "status": "body-read",
+            "tokens": 3938,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "9a4a9b90a601752b2dbb",
+            "packet": "e7cf02969bd0849c",
+            "elapsed_s": 0.9981,
+            "status": "body-read",
+            "tokens": 708,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.0129
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 1.8809,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3254f291a8567770ae4a": 1,
+              "9a4a9b90a601752b2dbb": 2,
+              "bf457bb66470dcdf1d0c": 3,
+              "9b781d9d2d94cca1aeef": 4,
+              "44f9707c4b052b76ea17": 5,
+              "3c4056c9c15274e6ec98": 6,
+              "d773a596b8e21bb8ca98": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 0.953,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "dc4b2db620554e99668c": 1,
+              "0a4c5a942c006678e552": 2,
+              "f6407ef5717f94e106ef": 3,
+              "e4e9e2acaf68f6e1afbb": 4,
+              "5390e8169c99659c3ed4": 5,
+              "bc224601293091d90cb8": 6,
+              "a97a67a531f06226af96": 7,
+              "6a9d30ddf508d01d53b2": 8,
+              "eb72b6555f455023b2b0": 9,
+              "518267504910d9509684": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3254f291a8567770ae4a",
+            "packet": "b91142ae291a4ee1",
+            "elapsed_s": 1.0621,
+            "status": "body-read",
+            "tokens": 3938,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "518267504910d9509684",
+            "packet": "29d3c14ef854f4a3",
+            "elapsed_s": 1.4089,
+            "status": "body-read",
+            "tokens": 1619,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.3049,
+        "context_chars": 6052,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리",
+            "elapsed_s": 1.8489,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3254f291a8567770ae4a": 1,
+              "9b781d9d2d94cca1aeef": 2,
+              "bf457bb66470dcdf1d0c": 3,
+              "2280f55da6151a9c9639": 4,
+              "3c4056c9c15274e6ec98": 5,
+              "d773a596b8e21bb8ca98": 6,
+              "fc425b078f24e0a7145f": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "전기포트 뚜껑 안 닫힘 수리 후기",
+            "elapsed_s": 1.0095,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3254f291a8567770ae4a": 1,
+              "86aa339bd251ec3f8153": 2,
+              "bf457bb66470dcdf1d0c": 3,
+              "9b781d9d2d94cca1aeef": 4,
+              "44f9707c4b052b76ea17": 5,
+              "0d654eddae8d76c63632": 6,
+              "3c4056c9c15274e6ec98": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3254f291a8567770ae4a",
+            "packet": "b91142ae291a4ee1",
+            "elapsed_s": 1.0392,
+            "status": "body-read",
+            "tokens": 3938,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "9b781d9d2d94cca1aeef",
+            "packet": "f0bf0fb4979c2eec",
+            "elapsed_s": 1.602,
+            "status": "body-read",
+            "tokens": 870,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.4996
+      }
+    }
+  },
+  {
+    "id": "t17",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "공항 셔틀버스 정류장 찾기",
+            "elapsed_s": 1.0337,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "d70002b34ff7b91fa5ba": 1,
+              "5c2195c8c181d70dc28e": 2,
+              "79309dc7c32d7c4a3e6f": 3,
+              "4eb39612a859d2683401": 4,
+              "c5132f782066c7330ef0": 5,
+              "60acc11d9a054b0ef13c": 7,
+              "bd1e76135825f1b29fa9": 8,
+              "bc4f59e899e13d027ff3": 9,
+              "fde13d825cd48294dbc5": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 0.9729,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "4eb39612a859d2683401": 1,
+              "2d6b057645dda2ffbf1f": 3,
+              "413f333a60c404a9f1a3": 4,
+              "92f3be89ba122cbd8a34": 5,
+              "0fd42b7cb1c57f8d6ab5": 6,
+              "bc27ba788196c36eebd3": 7,
+              "79309dc7c32d7c4a3e6f": 8,
+              "c5132f782066c7330ef0": 9,
+              "ff8c96deea75f88f7384": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d70002b34ff7b91fa5ba",
+            "packet": null,
+            "elapsed_s": 0.5658,
+            "status": "navigation-or-render-error",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 2.5724
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 1.2146,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4eb39612a859d2683401": 1,
+              "d0df01a4d68a2ecfb392": 2,
+              "061164f5ce61e917c0f3": 3,
+              "3c30c4076e4620ce3a69": 4,
+              "42eb06a9758442187b70": 5,
+              "561a66f516afa2cdbc34": 6,
+              "286d10945b8d58c42284": 7,
+              "a8875e9eb25ab3492068": 8,
+              "c9ba928eb73ed0356807": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 1.0193,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5d44cdb7d9cf4b925f30": 1,
+              "671b61732117bff23f0f": 2,
+              "3a0a9070d1e2c5b2bd01": 3,
+              "4995f6a92741e2f30a55": 4,
+              "1177d742fb25101e8fba": 5,
+              "0ca071889e8e4d4f2b1a": 6,
+              "574d36904661b8fb0a8b": 7,
+              "10683792505390c50904": 8,
+              "85ecd5cb8b89ba58efad": 9,
+              "1ca7e560d77fad1eb538": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4eb39612a859d2683401",
+            "packet": "df1891207a56d8c5",
+            "elapsed_s": 0.8424,
+            "status": "body-read",
+            "tokens": 1984,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "574d36904661b8fb0a8b",
+            "packet": "9ef387283262963e",
+            "elapsed_s": 1.2953,
+            "status": "body-read",
+            "tokens": 1742,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.3717,
+        "context_chars": 4878,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항 셔틀버스 정류장 찾기",
+            "elapsed_s": 1.2395,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "951531f23f931020d50a": 1,
+              "45a998a4e12eaacfd6f0": 2,
+              "d2af692f67a96841c240": 3,
+              "4eb39612a859d2683401": 4,
+              "d6f4f2dd39a1f520cc91": 5,
+              "5047609bd750027920c6": 6,
+              "3b49f2fe78c43741c81e": 7,
+              "68cb3b3d3233244767e0": 8,
+              "ebbe75555a2a298ee3c8": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 1.0052,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4eb39612a859d2683401": 1,
+              "d0df01a4d68a2ecfb392": 2,
+              "061164f5ce61e917c0f3": 3,
+              "3c30c4076e4620ce3a69": 4,
+              "42eb06a9758442187b70": 5,
+              "561a66f516afa2cdbc34": 6,
+              "286d10945b8d58c42284": 7,
+              "a8875e9eb25ab3492068": 8,
+              "c9ba928eb73ed0356807": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4eb39612a859d2683401",
+            "packet": "df1891207a56d8c5",
+            "elapsed_s": 0.8819,
+            "status": "body-read",
+            "tokens": 1984,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "951531f23f931020d50a",
+            "packet": "e79731f54b17fe72",
+            "elapsed_s": 1.5156,
+            "status": "body-read",
+            "tokens": 131,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 4.6422
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "공항 셔틀버스 정류장 찾기",
+            "elapsed_s": 1.4863,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "835d546d704ee86a4e61": 1,
+              "d33e9b54cac745974d26": 2,
+              "7b6c2f8bf25e3b6394fd": 3,
+              "e19703f6b13cf1fcf6d0": 4,
+              "7e486aefec9fcc77af17": 5,
+              "31a311e3c47c95c8e5c3": 6,
+              "b2edebcd577490e6697c": 7,
+              "75b5257337cfd0eb3d3c": 8,
+              "2f6d62b3ff231a6377eb": 9,
+              "6d54fffcf30b56fb9554": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 1.2228,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "51d103c173e9a29e1ab4": 1,
+              "85ecd5cb8b89ba58efad": 2,
+              "58868f667a2e94b22bbc": 3,
+              "2f6d62b3ff231a6377eb": 4,
+              "909bb5c0732141dcecfb": 5,
+              "ca8e54b39dbd0b84b429": 6,
+              "3ea6cb73def47ffb9328": 7,
+              "5aca17558af49b58c7e0": 8,
+              "60e40ca2d186fbe78189": 9,
+              "e65512e66ad1ec6eec04": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "835d546d704ee86a4e61",
+            "packet": "82e6e6943f0dbed0",
+            "elapsed_s": 1.2422,
+            "status": "body-read",
+            "tokens": 528,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "51d103c173e9a29e1ab4",
+            "packet": "34d3a2fe1c9c3b09",
+            "elapsed_s": 4.3467,
+            "status": "body-read",
+            "tokens": 2796,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 8.2979
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공항 셔틀버스 정류장 찾기",
+            "elapsed_s": 1.27,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "951531f23f931020d50a": 1,
+              "d2af692f67a96841c240": 2,
+              "45a998a4e12eaacfd6f0": 3,
+              "d6f4f2dd39a1f520cc91": 4,
+              "5047609bd750027920c6": 5,
+              "4eb39612a859d2683401": 6,
+              "3b49f2fe78c43741c81e": 7,
+              "0e74f069b50f1c6a4078": 8,
+              "9a0e035df73a3bcbb52c": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공항 셔틀버스 정류장 찾기 후기",
+            "elapsed_s": 1.0006,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4eb39612a859d2683401": 1,
+              "d0df01a4d68a2ecfb392": 2,
+              "061164f5ce61e917c0f3": 3,
+              "3c30c4076e4620ce3a69": 4,
+              "5889ec4fe93ac6c1d900": 5,
+              "286d10945b8d58c42284": 6,
+              "561a66f516afa2cdbc34": 7,
+              "a8875e9eb25ab3492068": 8,
+              "35675c8571d80aa49282": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "951531f23f931020d50a",
+            "packet": "e79731f54b17fe72",
+            "elapsed_s": 1.069,
+            "status": "body-read",
+            "tokens": 131,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "4eb39612a859d2683401",
+            "packet": "df1891207a56d8c5",
+            "elapsed_s": 0.9131,
+            "status": "body-read",
+            "tokens": 1984,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.2526
+      }
+    }
+  },
+  {
+    "id": "t18",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 공구 대여 반납",
+            "elapsed_s": 1.3906,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "36f50ce24f6a7db28f36": 1,
+              "bfc06009befe9f0529f8": 2,
+              "64df984b6c6f0082e8ad": 3,
+              "eeba00f1651b7cb964ea": 4,
+              "34cea4c2cdd9fd160d60": 5,
+              "0439cc6da719f048579f": 6,
+              "fd87c1b25e161f0bc9b5": 7,
+              "793dd7c6cd7a5f2e8f10": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 1.4955,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "cf7d47dd0053898fe1e2": 1,
+              "aa51031ceee1341347e2": 2,
+              "fa0f67f4cf771a81092d": 3,
+              "7d634ed9a0e29b1fac3a": 4,
+              "927b4e74decadefb4405": 5,
+              "f11f23f103d76d72b345": 6,
+              "95d3df81b58c86bdf73d": 7,
+              "dc5a6f9895929ce33843": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "cf7d47dd0053898fe1e2",
+            "packet": "0ea3498e6b77c0f8",
+            "elapsed_s": 1.9833,
+            "status": "body-read",
+            "tokens": 965,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "36f50ce24f6a7db28f36",
+            "packet": "ebafb45b53dcefe3",
+            "elapsed_s": 1.347,
+            "status": "body-read",
+            "tokens": 88,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.2165
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 1.2209,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "cf7d47dd0053898fe1e2": 1,
+              "aa51031ceee1341347e2": 2,
+              "fa0f67f4cf771a81092d": 3,
+              "7d634ed9a0e29b1fac3a": 4,
+              "927b4e74decadefb4405": 5,
+              "f11f23f103d76d72b345": 6,
+              "95d3df81b58c86bdf73d": 7,
+              "afd6cf964deefa48a4c7": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 0.9603,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "eba990b165d5ec4098f5": 1,
+              "d5cdf466d133b90f61e6": 2,
+              "1d1cbe5a8fca232daab2": 3,
+              "19f101da037cfe17ea8f": 4,
+              "2df9f2b3537cfc0218a8": 5,
+              "f0c19e565b39ac7efb92": 6,
+              "bc155bbffa16639cedbd": 7,
+              "d4587bcb8ba17180e177": 8,
+              "25852dc9878a00bc067a": 9,
+              "4dd289e88014903b1424": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d5cdf466d133b90f61e6",
+            "packet": "3b77be7d8702e2d6",
+            "elapsed_s": 1.1339,
+            "status": "body-read",
+            "tokens": 1644,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "95d3df81b58c86bdf73d",
+            "packet": "2ff786e2e20fe128",
+            "elapsed_s": 0.7528,
+            "status": "body-read",
+            "tokens": 1745,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.0678,
+        "context_chars": 5193,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "주민센터 공구 대여 반납",
+            "elapsed_s": 0.9636,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "f41ccb3057945bab2d9b": 1,
+              "fd87c1b25e161f0bc9b5": 2,
+              "570c3a29e6226c1a864c": 3,
+              "793dd7c6cd7a5f2e8f10": 4,
+              "dc5a6f9895929ce33843": 5,
+              "e31ded87d3048125ff61": 6,
+              "bcc99e5b91678b2f9b2f": 7,
+              "a582e11b5cd9309f6625": 8,
+              "926ab1d4e87a1df5a213": 9,
+              "6e26d2838f52939e5c10": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 1.0511,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "6f6ef58b188bcf1bf7b4": 1,
+              "dc5a6f9895929ce33843": 2,
+              "beaccb1853fbbbacb0a2": 3,
+              "13f1879a06a66f6f79cc": 4,
+              "f701a25e24d571837ec1": 5,
+              "6d6ef59e6622288ac499": 6,
+              "74407775aa3948f871b4": 7,
+              "f41ccb3057945bab2d9b": 8,
+              "e31ded87d3048125ff61": 9,
+              "6e26d2838f52939e5c10": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f41ccb3057945bab2d9b",
+            "packet": "b6216d812a996cec",
+            "elapsed_s": 2.7936,
+            "status": "body-read",
+            "tokens": 653,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "6f6ef58b188bcf1bf7b4",
+            "packet": "4902fc5d27e80f42",
+            "elapsed_s": 1.3656,
+            "status": "body-read",
+            "tokens": 1397,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 6.1739
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 공구 대여 반납",
+            "elapsed_s": 1.2214,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "36f50ce24f6a7db28f36": 1,
+              "fbb1ec40a0a4381a8e2d": 2,
+              "64df984b6c6f0082e8ad": 3,
+              "eeba00f1651b7cb964ea": 4,
+              "34cea4c2cdd9fd160d60": 5,
+              "0439cc6da719f048579f": 6,
+              "fd87c1b25e161f0bc9b5": 7,
+              "793dd7c6cd7a5f2e8f10": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 1.0714,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "cf7d47dd0053898fe1e2": 1,
+              "aa51031ceee1341347e2": 2,
+              "fa0f67f4cf771a81092d": 3,
+              "7d634ed9a0e29b1fac3a": 4,
+              "927b4e74decadefb4405": 5,
+              "f11f23f103d76d72b345": 6,
+              "95d3df81b58c86bdf73d": 7,
+              "afd6cf964deefa48a4c7": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "36f50ce24f6a7db28f36",
+            "packet": "ebafb45b53dcefe3",
+            "elapsed_s": 0.9716,
+            "status": "body-read",
+            "tokens": 88,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "cf7d47dd0053898fe1e2",
+            "packet": "0ea3498e6b77c0f8",
+            "elapsed_s": 1.7698,
+            "status": "body-read",
+            "tokens": 965,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.0344
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "주민센터 공구 대여 반납",
+            "elapsed_s": 1.673,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "386be49e3ced71387fe8": 1,
+              "768f5c1747134e1c0ca9": 2,
+              "5f9d31206229895476b3": 3,
+              "55a836b3e063dfaa7d24": 4,
+              "85b3448d340061318320": 5,
+              "5388c6ad818264b7da31": 6,
+              "f3f48a7df4964a9488d6": 7,
+              "3cf56746bee9a36f1f70": 8,
+              "e824f2e9e18c17bb2dfb": 9,
+              "766c5b845228d83cea1f": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "주민센터 공구 대여 반납 후기",
+            "elapsed_s": 1.1428,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "eba990b165d5ec4098f5": 1,
+              "a4351ff1280fe9ac3b3d": 2,
+              "2df9f2b3537cfc0218a8": 3,
+              "9e1f76d534a040e9a8b3": 4,
+              "ddfeb92a723556b91f18": 5,
+              "5fb25646a963d8c74c7b": 6,
+              "5f9d31206229895476b3": 7,
+              "d5cdf466d133b90f61e6": 8,
+              "2d82bc1c159750013968": 9,
+              "1d1cbe5a8fca232daab2": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "386be49e3ced71387fe8",
+            "packet": "acca9676022a10c4",
+            "elapsed_s": 1.6091,
+            "status": "body-read",
+            "tokens": 1886,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "eba990b165d5ec4098f5",
+            "packet": "4ac627b3ef4d1f92",
+            "elapsed_s": 0.905,
+            "status": "body-read",
+            "tokens": 1530,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.3299
+      }
+    }
+  },
+  {
+    "id": "t19",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "십자수 도안 실 색 바꾸기",
+            "elapsed_s": 1.0573,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "653b9ef97e0a9606ec48": 1,
+              "5d6324db370b0889f15e": 2,
+              "6cc7df4ecda159a80036": 3,
+              "823c842d0f5b3f1881a4": 4,
+              "76e4a16b6ea7d58d2891": 5,
+              "9a3f3525faf6c500a9e2": 6,
+              "8fefdf6f690d40d7a82e": 7,
+              "8445a7f8eebf117b0337": 8,
+              "162da3bf92c2c76798a3": 9,
+              "00c87a4bfa542f9c1268": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 0.9804,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "8445a7f8eebf117b0337": 1,
+              "6cc7df4ecda159a80036": 2,
+              "5d6324db370b0889f15e": 3,
+              "9a3f3525faf6c500a9e2": 4,
+              "8ff9e60406134048f44d": 5,
+              "8fefdf6f690d40d7a82e": 6,
+              "00c87a4bfa542f9c1268": 7,
+              "86663f56b800b412c63e": 8,
+              "162da3bf92c2c76798a3": 9,
+              "f61c0111a1414acfde59": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "653b9ef97e0a9606ec48",
+            "packet": null,
+            "elapsed_s": 6.1656,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "8445a7f8eebf117b0337",
+            "packet": "1b5adc3c6130f0ef",
+            "elapsed_s": 1.3531,
+            "status": "body-read",
+            "tokens": 967,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 9.5564
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "십자수 도안 실 색 바꾸기",
+            "elapsed_s": 1.2749,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6748eda93d13b83815f2": 1,
+              "b9f8160ff6368a1855ca": 2,
+              "756a464a23ec76ac261b": 3,
+              "f2cf977007f174669afb": 4,
+              "0f75939bfbb37df27475": 5,
+              "2d554cfdb40261914f4b": 6,
+              "bd4dd107b412b3a056e6": 7,
+              "b954094df92e57d5558b": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 1.1197,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2d554cfdb40261914f4b": 1,
+              "879ee680ce771bdb1013": 2,
+              "241829a097e5472375e7": 3,
+              "33e2d29032ed0c8e5352": 4,
+              "e4640f5eb11e2f42786b": 5,
+              "2d7d7ec246071e15146a": 6,
+              "30a4243b2f28549972e4": 7,
+              "834b78aca32bb2599146": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2d554cfdb40261914f4b",
+            "packet": "ff18b257010c39bc",
+            "elapsed_s": 2.5548,
+            "status": "body-read",
+            "tokens": 3479,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "6748eda93d13b83815f2",
+            "packet": "5af916c7b9b0e540",
+            "elapsed_s": 6.0613,
+            "status": "body-read",
+            "tokens": 2856,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 11.0107
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "십자수 도안 실 색 바꾸기",
+            "elapsed_s": 1.5522,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ca948b376b5713a72f53": 1,
+              "b954094df92e57d5558b": 2,
+              "02b0eb620ca390bebb3e": 3,
+              "db084a2a5b37d75b89f7": 4,
+              "848dc797808fe0f596dd": 5,
+              "e523ccf638b0620898aa": 6,
+              "771c135179666fc1f40e": 7,
+              "80bdd2a94087a6d56b52": 8,
+              "c6e8edbde7ff47d5b865": 9,
+              "246252940d378d7acf4d": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 1.1573,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "524ed1ac7054f1cc8384": 1,
+              "2008c1c82508ba8eae21": 2,
+              "b954094df92e57d5558b": 3,
+              "4814ec53c5447b8d5942": 4,
+              "e81e93b59d2d283de9e3": 5,
+              "87ecd897e88204d52e22": 6,
+              "45c657513158516bdb67": 7,
+              "691a16c9ab866ccbb484": 8,
+              "25a3d3ea38e2b5e3a993": 9,
+              "e92c04b8480963cd63b0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ca948b376b5713a72f53",
+            "packet": "97bc6ca85af451c6",
+            "elapsed_s": 2.7798,
+            "status": "body-read",
+            "tokens": 634,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "524ed1ac7054f1cc8384",
+            "packet": "23a69d936a8ea09f",
+            "elapsed_s": 1.4434,
+            "status": "body-read",
+            "tokens": 438,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.9327
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "십자수 도안 실 색 바꾸기",
+            "elapsed_s": 1.125,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6748eda93d13b83815f2": 1,
+              "b9f8160ff6368a1855ca": 2,
+              "756a464a23ec76ac261b": 3,
+              "f2cf977007f174669afb": 4,
+              "0f75939bfbb37df27475": 5,
+              "2d554cfdb40261914f4b": 6,
+              "bd4dd107b412b3a056e6": 7,
+              "b954094df92e57d5558b": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 1.2029,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2d554cfdb40261914f4b": 1,
+              "879ee680ce771bdb1013": 2,
+              "241829a097e5472375e7": 3,
+              "33e2d29032ed0c8e5352": 4,
+              "e4640f5eb11e2f42786b": 5,
+              "2d7d7ec246071e15146a": 6,
+              "30a4243b2f28549972e4": 7,
+              "834b78aca32bb2599146": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6748eda93d13b83815f2",
+            "packet": "5af916c7b9b0e540",
+            "elapsed_s": 0.7325,
+            "status": "body-read",
+            "tokens": 2856,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "2d554cfdb40261914f4b",
+            "packet": "ff18b257010c39bc",
+            "elapsed_s": 1.8274,
+            "status": "body-read",
+            "tokens": 3479,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 4.8878
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 1.2143,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2d554cfdb40261914f4b": 1,
+              "879ee680ce771bdb1013": 2,
+              "241829a097e5472375e7": 3,
+              "33e2d29032ed0c8e5352": 4,
+              "e4640f5eb11e2f42786b": 5,
+              "2d7d7ec246071e15146a": 6,
+              "30a4243b2f28549972e4": 7,
+              "834b78aca32bb2599146": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "십자수 도안 실 색 바꾸기 후기",
+            "elapsed_s": 0.8869,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "494d7763e8271edb0033": 1,
+              "d028d7cbd0f3d3f7bd13": 2,
+              "0be594c8f7fa05a727a4": 3,
+              "40d16f53b43f09dbe13b": 4,
+              "8417c1222636bc7e01f0": 5,
+              "5ff300223078bc23fe89": 6,
+              "8ed870c609d06014a119": 7,
+              "ee0a59cd1e45d66fd6bd": 8,
+              "407f790a1d1a9da3b750": 9,
+              "15a543876b6c3a9cb6fd": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d028d7cbd0f3d3f7bd13",
+            "packet": "108244281cdf126c",
+            "elapsed_s": 1.3988,
+            "status": "body-read",
+            "tokens": 781,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "241829a097e5472375e7",
+            "packet": "04aef6c2badc23ff",
+            "elapsed_s": 0.783,
+            "status": "body-read",
+            "tokens": 315,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 4.283,
+        "context_chars": 1402,
+        "stop": "open-budget"
+      }
+    }
+  },
+  {
+    "id": "t20",
+    "arms": {
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "숙소 예약 객실 유형 변경",
+            "elapsed_s": 1.1493,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7732bbe01fc9da02e877": 1,
+              "11d8f499cb802bcdd864": 2,
+              "bb44eb3b23a6959470a5": 3,
+              "75632c09bcf92d6375f5": 4,
+              "5b223fc47ae750105b09": 6,
+              "562abceab9af92367e17": 7,
+              "551546d8133f82be555d": 8,
+              "c940bced6f0c9f4dd6b8": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.1146,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d56b9af5983ad4252a82": 1,
+              "f69d1c8ab41e8bde5e76": 2,
+              "e91286af66448ef23c69": 3,
+              "7eba605962b2c4ab7d61": 4,
+              "bb44eb3b23a6959470a5": 5,
+              "61bbe4546a466406153c": 6,
+              "3affc16559f0c8bf037c": 7,
+              "a1e98a52e34cc2a0cb69": 8,
+              "7c1fa131b7252512bc85": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7732bbe01fc9da02e877",
+            "packet": null,
+            "elapsed_s": 1.8839,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "d56b9af5983ad4252a82",
+            "packet": "976e619fc0be9c07",
+            "elapsed_s": 1.9084,
+            "status": "body-read",
+            "tokens": 3395,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 6.0562
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.2766,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d56b9af5983ad4252a82": 1,
+              "f69d1c8ab41e8bde5e76": 2,
+              "e91286af66448ef23c69": 3,
+              "7eba605962b2c4ab7d61": 4,
+              "bb44eb3b23a6959470a5": 5,
+              "61bbe4546a466406153c": 6,
+              "3affc16559f0c8bf037c": 7,
+              "a1e98a52e34cc2a0cb69": 8,
+              "7c1fa131b7252512bc85": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.183,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b00ce8620c9b05f9846e": 1,
+              "6d2b421b1681ca42c695": 2,
+              "e490ebaad6e484604281": 3,
+              "97bb99128000cccd40db": 4,
+              "b31dd0914231fae1b7a5": 5,
+              "960cf6de87df73434bd2": 6,
+              "86aecdd13d6dcb9acaa5": 7,
+              "94d562a5042bc311f042": 8,
+              "6204ca85e0149a3edb0d": 9,
+              "1e810ea16ddb3c05f669": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d56b9af5983ad4252a82",
+            "packet": "976e619fc0be9c07",
+            "elapsed_s": 1.5337,
+            "status": "body-read",
+            "tokens": 3395,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "b00ce8620c9b05f9846e",
+            "packet": "05fa55fe21d02e17",
+            "elapsed_s": 1.6468,
+            "status": "body-read",
+            "tokens": 1499,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 5.6402,
+        "context_chars": 5781,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "숙소 예약 객실 유형 변경",
+            "elapsed_s": 1.5195,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0ec72c5666bdccf59d98": 1,
+              "56d308e94651e253f6c9": 2,
+              "4f54f259b60abefb1b21": 3,
+              "d52420e6cc8027383379": 4,
+              "f49324583a386f325a72": 5,
+              "52e00ca95554de110f3c": 6,
+              "bed57ccdf1df1b6e5d0f": 7,
+              "2a3b6b6d5ccf9c22f1b7": 8,
+              "8e45210ccc2288f47ecb": 9,
+              "86f8fc92fb98a3596d9b": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.1501,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bf58b7e79540c4526fe1": 1,
+              "155a270412b6a3b155a3": 2,
+              "bed57ccdf1df1b6e5d0f": 3,
+              "86f8fc92fb98a3596d9b": 4,
+              "d52420e6cc8027383379": 5,
+              "f49324583a386f325a72": 6,
+              "a5dea78756e457856bb4": 7,
+              "d370da07a4d3ba495427": 8,
+              "09ec535813098b81816f": 9,
+              "2ffcc0b26906f1edc7a6": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0ec72c5666bdccf59d98",
+            "packet": "b5dfa77e880fc638",
+            "elapsed_s": 1.6289,
+            "status": "body-read",
+            "tokens": 2267,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "bf58b7e79540c4526fe1",
+            "packet": "cf646c3f284c606e",
+            "elapsed_s": 1.5582,
+            "status": "body-read",
+            "tokens": 3587,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 5.8567
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "숙소 예약 객실 유형 변경",
+            "elapsed_s": 1.3002,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7732bbe01fc9da02e877": 1,
+              "11d8f499cb802bcdd864": 2,
+              "bb44eb3b23a6959470a5": 3,
+              "75632c09bcf92d6375f5": 4,
+              "5b223fc47ae750105b09": 6,
+              "562abceab9af92367e17": 7,
+              "551546d8133f82be555d": 8,
+              "c940bced6f0c9f4dd6b8": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.1742,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d56b9af5983ad4252a82": 1,
+              "f69d1c8ab41e8bde5e76": 2,
+              "e91286af66448ef23c69": 3,
+              "7eba605962b2c4ab7d61": 4,
+              "bb44eb3b23a6959470a5": 5,
+              "61bbe4546a466406153c": 6,
+              "3affc16559f0c8bf037c": 7,
+              "a1e98a52e34cc2a0cb69": 8,
+              "7c1fa131b7252512bc85": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7732bbe01fc9da02e877",
+            "packet": null,
+            "elapsed_s": 1.1873,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "d56b9af5983ad4252a82",
+            "packet": "976e619fc0be9c07",
+            "elapsed_s": 2.1604,
+            "status": "body-read",
+            "tokens": 3395,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 5.8221
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "숙소 예약 객실 유형 변경",
+            "elapsed_s": 1.1488,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "2a3b6b6d5ccf9c22f1b7": 1,
+              "23c77fbbd0fb9ff7edeb": 2,
+              "8032c0a147f52f50d815": 3,
+              "d4228548c478696c3e4a": 4,
+              "4c8a157ee71ce7e1d34d": 5,
+              "91e44b7f65ee95e88d31": 6,
+              "d0372092fdcd8886a8a8": 7,
+              "ff6e92cbbeef5296b024": 8,
+              "37d34a9cfbda73fc72db": 9,
+              "930e20d253ad6fdc2a82": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "숙소 예약 객실 유형 변경 후기",
+            "elapsed_s": 1.2004,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "9701356d2b0c7cd5431d": 1,
+              "c71018f9dad9c54e34fd": 2,
+              "37d34a9cfbda73fc72db": 3,
+              "4c8a157ee71ce7e1d34d": 4,
+              "d4228548c478696c3e4a": 5,
+              "406a190cce617add4a46": 6,
+              "f3ed3b67ca2c75ea0762": 7,
+              "8069897be46c0a0d75bd": 8,
+              "2b71b501992cef2e2afc": 9,
+              "f3305a6c2d8d3dbbb1ff": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2a3b6b6d5ccf9c22f1b7",
+            "packet": "bf0f76aa3b066393",
+            "elapsed_s": 1.9928,
+            "status": "body-read",
+            "tokens": 860,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "9701356d2b0c7cd5431d",
+            "packet": null,
+            "elapsed_s": 5.9049,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 10.2469
+      }
+    }
+  }
+]

@@ -1,0 +1,5967 @@
+[
+  {
+    "id": "r01",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "자전거 헬멧 끈 버클 교체",
+            "elapsed_s": 1.9547,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c31d0a91f5f2ba849e50": 1,
+              "a725cd803b2c5c480c11": 2,
+              "05e5b708c5e5b1be8d86": 3,
+              "347d6c85781b1d92a9a8": 4,
+              "35b11331b70969f5debf": 5,
+              "da765968d8100dac26d5": 6,
+              "d837b76edcde3f216d6c": 7,
+              "f010cf3e27bda6fe4832": 8,
+              "0ef6b4fcba7d18ddf73f": 9,
+              "49ac3084e385dede46c9": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 1.3376,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "70563be1afbd017ebe2f": 1,
+              "54cb669c17f1457db383": 2,
+              "6055f9460edcd2d63f42": 3,
+              "c502c882602bb1ed3963": 4,
+              "3d1bfd5969dc58667984": 5,
+              "05e5b708c5e5b1be8d86": 6,
+              "347d6c85781b1d92a9a8": 7,
+              "35b11331b70969f5debf": 8,
+              "cff951d7d3f71b8bfd44": 9,
+              "d837b76edcde3f216d6c": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c31d0a91f5f2ba849e50",
+            "packet": "aff0a0fea221fc8c",
+            "elapsed_s": 2.5374,
+            "status": "body-read",
+            "tokens": 1018,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "70563be1afbd017ebe2f",
+            "packet": "2fe8dc4c563ae1f6",
+            "elapsed_s": 2.2674,
+            "status": "body-read",
+            "tokens": 1963,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 8.0971
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "자전거 헬멧 끈 버클 교체",
+            "elapsed_s": 0.9461,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "d3e9ca6e92e35e800671": 1,
+              "95fdb8a74d72eb6952ab": 2,
+              "f7d3f895b87be461b6f7": 3,
+              "66c6e155cc7a5b03c7b3": 4,
+              "5bf9de42263f91a70fee": 5,
+              "1fcff118b430b626929e": 6,
+              "c80fcb5c62d637bcb48c": 7,
+              "1398af89de951a8f0c41": 8,
+              "971c43844bbe2152c488": 9,
+              "f6076971c111273c6d05": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 0.969,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "e328aa565ec4b680690f": 1,
+              "66c6e155cc7a5b03c7b3": 2,
+              "b2de049af6540854368e": 3,
+              "3e2ee963ba6fa5ffb609": 4,
+              "d3e9ca6e92e35e800671": 5,
+              "f6076971c111273c6d05": 6,
+              "1398af89de951a8f0c41": 7,
+              "971c43844bbe2152c488": 8,
+              "c80fcb5c62d637bcb48c": 9,
+              "c998af3ab1c3925e52bb": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "d3e9ca6e92e35e800671",
+            "packet": "0b39d59772f09337",
+            "elapsed_s": 4.7589,
+            "status": "body-read",
+            "tokens": 4148,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "e328aa565ec4b680690f",
+            "packet": "477bad21f23459ab",
+            "elapsed_s": 1.652,
+            "status": "body-read",
+            "tokens": 693,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 8.3259
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "자전거 헬멧 끈 버클 교체",
+            "elapsed_s": 3.4931,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "34fe10d606e775968313": 1,
+              "069d391caeaa4523e787": 2,
+              "30e433c1cee71d1d63f7": 3,
+              "1e4f9c77ce6a9bf96bd7": 4,
+              "a0a91ce86f42bc587764": 5,
+              "b001c261a0f736643fd8": 6,
+              "9706df625abf644f35f9": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 1.8817,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "34fe10d606e775968313": 1,
+              "9706df625abf644f35f9": 2,
+              "1c1a637fd45b3f0b2c99": 3,
+              "65140ded9e8c8d4dde47": 4,
+              "069d391caeaa4523e787": 5,
+              "a75a7597310e44614201": 6,
+              "30e433c1cee71d1d63f7": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "34fe10d606e775968313",
+            "packet": "01b0751789394502",
+            "elapsed_s": 1.3405,
+            "status": "body-read",
+            "tokens": 555,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "9706df625abf644f35f9",
+            "packet": "ebf9c5f806a8a1a3",
+            "elapsed_s": 3.864,
+            "status": "body-read",
+            "tokens": 296,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 10.5793
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 1.8817,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "34fe10d606e775968313": 1,
+              "9706df625abf644f35f9": 2,
+              "1c1a637fd45b3f0b2c99": 3,
+              "65140ded9e8c8d4dde47": 4,
+              "069d391caeaa4523e787": 5,
+              "a75a7597310e44614201": 6,
+              "30e433c1cee71d1d63f7": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 1.1858,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "8a22c0d3a119748066a8": 1,
+              "da6e697b4545d2660adc": 2,
+              "8182a783d32bf61bfe7e": 3,
+              "34fe10d606e775968313": 4,
+              "eb11311ed94a4d701bcb": 5,
+              "c450d36fdd8079341c18": 6,
+              "63666fc46e4c1d0da3d2": 7,
+              "3cf14e523d81146399d4": 8,
+              "4b6bb6bf95b2cfc9c2f8": 9,
+              "229f9c13eaef12a6849b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "34fe10d606e775968313",
+            "packet": "01b0751789394502",
+            "elapsed_s": 0.9931,
+            "status": "body-read",
+            "tokens": 555,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "1c1a637fd45b3f0b2c99",
+            "packet": "ec1078ca51de3eb5",
+            "elapsed_s": 1.899,
+            "status": "body-read",
+            "tokens": 726,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.9596,
+        "context_chars": 1822,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "자전거 헬멧 끈 버클 교체",
+            "elapsed_s": 3.4931,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "34fe10d606e775968313": 1,
+              "069d391caeaa4523e787": 2,
+              "30e433c1cee71d1d63f7": 3,
+              "1e4f9c77ce6a9bf96bd7": 4,
+              "a0a91ce86f42bc587764": 5,
+              "b001c261a0f736643fd8": 6,
+              "9706df625abf644f35f9": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "자전거 헬멧 끈 버클 교체 후기",
+            "elapsed_s": 1.8817,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "34fe10d606e775968313": 1,
+              "9706df625abf644f35f9": 2,
+              "1c1a637fd45b3f0b2c99": 3,
+              "65140ded9e8c8d4dde47": 4,
+              "069d391caeaa4523e787": 5,
+              "a75a7597310e44614201": 6,
+              "30e433c1cee71d1d63f7": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "34fe10d606e775968313",
+            "packet": "01b0751789394502",
+            "elapsed_s": 1.3405,
+            "status": "body-read",
+            "tokens": 555,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "069d391caeaa4523e787",
+            "packet": "2372ea6afff89aa7",
+            "elapsed_s": 1.479,
+            "status": "body-read",
+            "tokens": 111,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 8.1943
+      }
+    }
+  },
+  {
+    "id": "r02",
+    "arms": {
+      "google": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0
+      },
+      "naver": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0
+      },
+      "tavily": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0
+      },
+      "previous": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0
+      },
+      "engine": {
+        "searches": [],
+        "opens": [],
+        "elapsed_s": 0,
+        "context_chars": 0,
+        "stop": "user-control"
+      }
+    }
+  },
+  {
+    "id": "r03",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 1.3914,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1b7a05f8ac9e5055776d": 1,
+              "8f15958fe43d3a14523a": 2,
+              "8f4a3bcf566c5e568c71": 3,
+              "535bb617222f45feae32": 4,
+              "88400784078b1628a83b": 5,
+              "f21bb17a2ae0bc048782": 6,
+              "3fb8e020e159bec24c89": 7,
+              "08139878d9383aa1ae1c": 8,
+              "c127a1bb6f20dbd5a5ec": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 1.0676,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "32fa58f777db5e9efdbf": 1,
+              "c44aec91e8fc21ae87f9": 2,
+              "f87e271c8d51182f2e62": 3,
+              "f05f290a7345b2f7dc7c": 4,
+              "df66f19d441ed539737e": 5,
+              "07a953a86265d1a5bae8": 6,
+              "7b74a2d48fc6fed89b26": 7,
+              "ec1c41cfecf092b9eec5": 8,
+              "e4d8abdb53411e83eeaa": 9,
+              "82c7e6cd0421c4996173": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7b74a2d48fc6fed89b26",
+            "packet": "ecd44ad45e7a90d7",
+            "elapsed_s": 1.4106,
+            "status": "body-read",
+            "tokens": 2002,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "8f15958fe43d3a14523a",
+            "packet": "8634f366cd5ad300",
+            "elapsed_s": 1.5331,
+            "status": "body-read",
+            "tokens": 1852,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 5.4028,
+        "context_chars": 5586,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "우체국 국제소포 반송 수령",
+            "elapsed_s": 1.81,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "9aa7b5987938271ff467": 1,
+              "4676cfa00eb559384f13": 2,
+              "e2914b4468ede32fbf8b": 3,
+              "428a21a047010e860c32": 4,
+              "b40f9c52b63ea2bc621b": 5,
+              "f87e271c8d51182f2e62": 6,
+              "a1a94746df76e8ac7547": 7,
+              "df66f19d441ed539737e": 8,
+              "6b8b4e0c604ce78fd8cb": 9,
+              "4a446e2bbff3f293f303": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 1.1626,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d0134cc313ada3b75d33": 1,
+              "7e8e1faa523249f79aa0": 2,
+              "6b8b4e0c604ce78fd8cb": 3,
+              "9ad87d86bae48025d674": 4,
+              "07a953a86265d1a5bae8": 5,
+              "9aa7b5987938271ff467": 6,
+              "7b74a2d48fc6fed89b26": 7,
+              "a0b574caaea620c1aee7": 8,
+              "4da22eaeea1a104c06b5": 9,
+              "70a141cf0f41ec5ea168": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "9aa7b5987938271ff467",
+            "packet": "7b0fc2a6c464cb4e",
+            "elapsed_s": 1.7449,
+            "status": "body-read",
+            "tokens": 939,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "d0134cc313ada3b75d33",
+            "packet": "11c112af7685ec1b",
+            "elapsed_s": 1.1295,
+            "status": "body-read",
+            "tokens": 1246,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.847
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "우체국 국제소포 반송 수령",
+            "elapsed_s": 1.8185,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fdc5dc8ff251f06eb751": 1,
+              "8ebc8136977005221ef4": 2,
+              "c2c86c392a6da0968fd8": 3,
+              "20c05157f42c5bfe5834": 4,
+              "f21bb17a2ae0bc048782": 5,
+              "1400bfc86125614a4bb9": 6,
+              "3977ab9f9ea16110e209": 7,
+              "1b7a05f8ac9e5055776d": 8,
+              "8c172efb5f7e85703916": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 1.3914,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1b7a05f8ac9e5055776d": 1,
+              "8f15958fe43d3a14523a": 2,
+              "8f4a3bcf566c5e568c71": 3,
+              "535bb617222f45feae32": 4,
+              "88400784078b1628a83b": 5,
+              "f21bb17a2ae0bc048782": 6,
+              "3fb8e020e159bec24c89": 7,
+              "08139878d9383aa1ae1c": 8,
+              "c127a1bb6f20dbd5a5ec": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "1b7a05f8ac9e5055776d",
+            "packet": "918b35b998fd7946",
+            "elapsed_s": 6.656,
+            "status": "body-read",
+            "tokens": 145,
+            "label": "other",
+            "code": "question"
+          },
+          {
+            "doc": "fdc5dc8ff251f06eb751",
+            "packet": "013811331997b4fa",
+            "elapsed_s": 1.1166,
+            "status": "body-read",
+            "tokens": 208,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 10.9825
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "우체국 국제소포 반송 수령",
+            "elapsed_s": 1.8185,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fdc5dc8ff251f06eb751": 1,
+              "8ebc8136977005221ef4": 2,
+              "c2c86c392a6da0968fd8": 3,
+              "20c05157f42c5bfe5834": 4,
+              "f21bb17a2ae0bc048782": 5,
+              "1400bfc86125614a4bb9": 6,
+              "3977ab9f9ea16110e209": 7,
+              "1b7a05f8ac9e5055776d": 8,
+              "8c172efb5f7e85703916": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 1.3914,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1b7a05f8ac9e5055776d": 1,
+              "8f15958fe43d3a14523a": 2,
+              "8f4a3bcf566c5e568c71": 3,
+              "535bb617222f45feae32": 4,
+              "88400784078b1628a83b": 5,
+              "f21bb17a2ae0bc048782": 6,
+              "3fb8e020e159bec24c89": 7,
+              "08139878d9383aa1ae1c": 8,
+              "c127a1bb6f20dbd5a5ec": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fdc5dc8ff251f06eb751",
+            "packet": "013811331997b4fa",
+            "elapsed_s": 1.1166,
+            "status": "body-read",
+            "tokens": 208,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "1b7a05f8ac9e5055776d",
+            "packet": "918b35b998fd7946",
+            "elapsed_s": 6.656,
+            "status": "body-read",
+            "tokens": 145,
+            "label": "other",
+            "code": "question"
+          }
+        ],
+        "elapsed_s": 10.9825
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "우체국 국제소포 반송 수령",
+            "elapsed_s": 0.8074,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "27c24b7233d305b97f3f": 1,
+              "a7d89aa91e90dd6ef3aa": 2,
+              "a0b574caaea620c1aee7": 3,
+              "a038aa8938423e503c1b": 4,
+              "eb3928153d1dcc6b1b15": 5,
+              "2f82e5ac66654b357d86": 6,
+              "8132af9e3b0f80c7a587": 7,
+              "7a7f97d2cf913402a41e": 8,
+              "9a12c2316060d5585d56": 9,
+              "bbeb7c1873561d39e7a5": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "우체국 국제소포 반송 수령 후기",
+            "elapsed_s": 0.8305,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "48193ee3cdf4b2e32b31": 1,
+              "a0b574caaea620c1aee7": 2,
+              "bf27336460523d986eb9": 3,
+              "d55394063d9a90a2e99a": 4,
+              "8a1ec9b6b921f2365a1e": 5,
+              "27c24b7233d305b97f3f": 6,
+              "a7d89aa91e90dd6ef3aa": 7,
+              "6ea4c8d04925f9e039c3": 8,
+              "a64d23f629a186d3e670": 9,
+              "bbeb7c1873561d39e7a5": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "27c24b7233d305b97f3f",
+            "packet": null,
+            "elapsed_s": 0.8918,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "48193ee3cdf4b2e32b31",
+            "packet": "015c23be758d8851",
+            "elapsed_s": 6.9981,
+            "status": "body-read",
+            "tokens": 1078,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 9.5279
+      }
+    }
+  },
+  {
+    "id": "r04",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 1.6819,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bed2058bb79742613d0e": 1,
+              "c31dc98f8fa0e6208198": 2,
+              "98752b7048410252c78b": 3,
+              "3264b4628423596bbb1c": 4,
+              "200339410c89400d1b79": 5,
+              "83e34fb66bc238c27d30": 6,
+              "587d55d085fc164b79fb": 7,
+              "0da1082a4205667c52cb": 8,
+              "2ab3f018b65c372d80ea": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 1.1,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "670317ad41b54f51f96f": 1,
+              "3f59808df9abbf10a2a9": 2,
+              "915335cb9b45768290a8": 3,
+              "dddbcbf0f0571757a927": 4,
+              "e8d1d81c633dbe5c0ef3": 5,
+              "7909cfa52ee81d3495d2": 6,
+              "847a5a65938fff282ef1": 7,
+              "02e878d13fd37d6aebcd": 8,
+              "90e80bb2adb7b66550e1": 9,
+              "90e4e392e5bec6d2bbc2": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "670317ad41b54f51f96f",
+            "packet": "eb0aafacf6807b0e",
+            "elapsed_s": 1.8055,
+            "status": "body-read",
+            "tokens": 1426,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "bed2058bb79742613d0e",
+            "packet": "80d92f538d4e6d0b",
+            "elapsed_s": 1.3071,
+            "status": "body-read",
+            "tokens": 1762,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.8945,
+        "context_chars": 4433,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "시외버스 모바일 승차권 취소 환불",
+            "elapsed_s": 3.4204,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b4728f328f5a565911bf": 1,
+              "851cd1fdf80334f31712": 2,
+              "c65e5b5515e1ab386382": 3,
+              "c31dc98f8fa0e6208198": 4,
+              "4831e32d07b71bb05f6a": 5,
+              "83e34fb66bc238c27d30": 6,
+              "ccab9d1e427cb6ec1126": 7,
+              "53c516adfc14146cc6e8": 8,
+              "709267f4574f71b9e140": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 1.6819,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bed2058bb79742613d0e": 1,
+              "c31dc98f8fa0e6208198": 2,
+              "98752b7048410252c78b": 3,
+              "3264b4628423596bbb1c": 4,
+              "200339410c89400d1b79": 5,
+              "83e34fb66bc238c27d30": 6,
+              "587d55d085fc164b79fb": 7,
+              "0da1082a4205667c52cb": 8,
+              "2ab3f018b65c372d80ea": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b4728f328f5a565911bf",
+            "packet": "934fa0ec951b390b",
+            "elapsed_s": 1.1973,
+            "status": "body-read",
+            "tokens": 362,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "bed2058bb79742613d0e",
+            "packet": "80d92f538d4e6d0b",
+            "elapsed_s": 1.3071,
+            "status": "body-read",
+            "tokens": 1762,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.6067
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "시외버스 모바일 승차권 취소 환불",
+            "elapsed_s": 1.3663,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3922157cf2285bc52939": 1,
+              "07e67c58b5207249fed7": 2,
+              "2e94c3b59303cd7bac05": 3,
+              "e5fa24e82923aac0368a": 4,
+              "6b3a2bee608e9a09ac0b": 5,
+              "70d40a40b9412201c54b": 6,
+              "3de0878a258c358225a9": 7,
+              "5030104d04bd90ded800": 8,
+              "49a88ca6e304c57c3bb9": 9,
+              "a19981ff123502ddc76a": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 1.1922,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3922157cf2285bc52939": 1,
+              "42455389e4ce2e507ba1": 2,
+              "70d40a40b9412201c54b": 3,
+              "e2526259e4bb606dd28c": 4,
+              "8b96c86327df656a150f": 5,
+              "16248b4deba0efb49d0d": 6,
+              "8a1b35b3960f184f9304": 7,
+              "c9c71076d11ae8b429af": 8,
+              "ba4790b92283b36bc1d4": 9,
+              "9a6a49a7cdf788826acd": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3922157cf2285bc52939",
+            "packet": "77034589c2bda457",
+            "elapsed_s": 0.5791,
+            "status": "body-read",
+            "tokens": 165,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "42455389e4ce2e507ba1",
+            "packet": "7ef4119c90c481b1",
+            "elapsed_s": 5.3364,
+            "status": "body-read",
+            "tokens": 3992,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 8.474
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "시외버스 모바일 승차권 취소 환불",
+            "elapsed_s": 0.7379,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "69031db7010c8da33abd": 1,
+              "5966b5288d2685f11135": 2,
+              "c1bfc0e5ada4f46d8f8b": 3,
+              "587cf25d6ac8d00b6475": 4,
+              "442fa5199984a8f66a70": 5,
+              "851cd1fdf80334f31712": 6,
+              "8ecfad1f55a38ee36d86": 7,
+              "bc4f67a644ad33f971e3": 8,
+              "8f6561b0314a9c6a5ace": 9,
+              "e13e40c327f0d911e181": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 0.7614,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "851cd1fdf80334f31712": 1,
+              "5966b5288d2685f11135": 2,
+              "69031db7010c8da33abd": 3,
+              "8f6561b0314a9c6a5ace": 4,
+              "c1bfc0e5ada4f46d8f8b": 5,
+              "6f98d19bd5ba04d1ec5e": 6,
+              "faa453d33a5572743117": 7,
+              "b4539930c4ab2ec2fc47": 8,
+              "989d0fa38b15a26b7f16": 9,
+              "200339410c89400d1b79": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "69031db7010c8da33abd",
+            "packet": "957b773e1f4fd309",
+            "elapsed_s": 2.6964,
+            "status": "body-read",
+            "tokens": 4007,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "851cd1fdf80334f31712",
+            "packet": "a465a54347a02c9d",
+            "elapsed_s": 1.3004,
+            "status": "body-read",
+            "tokens": 863,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 5.4961
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "시외버스 모바일 승차권 취소 환불",
+            "elapsed_s": 3.4204,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b4728f328f5a565911bf": 1,
+              "851cd1fdf80334f31712": 2,
+              "c65e5b5515e1ab386382": 3,
+              "c31dc98f8fa0e6208198": 4,
+              "4831e32d07b71bb05f6a": 5,
+              "83e34fb66bc238c27d30": 6,
+              "ccab9d1e427cb6ec1126": 7,
+              "53c516adfc14146cc6e8": 8,
+              "709267f4574f71b9e140": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "시외버스 모바일 승차권 취소 환불 후기",
+            "elapsed_s": 1.6819,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bed2058bb79742613d0e": 1,
+              "c31dc98f8fa0e6208198": 2,
+              "98752b7048410252c78b": 3,
+              "3264b4628423596bbb1c": 4,
+              "200339410c89400d1b79": 5,
+              "83e34fb66bc238c27d30": 6,
+              "587d55d085fc164b79fb": 7,
+              "0da1082a4205667c52cb": 8,
+              "2ab3f018b65c372d80ea": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b4728f328f5a565911bf",
+            "packet": "934fa0ec951b390b",
+            "elapsed_s": 1.1973,
+            "status": "body-read",
+            "tokens": 362,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "bed2058bb79742613d0e",
+            "packet": "80d92f538d4e6d0b",
+            "elapsed_s": 1.3071,
+            "status": "body-read",
+            "tokens": 1762,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.6067
+      }
+    }
+  },
+  {
+    "id": "r05",
+    "arms": {
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도서관 회원증 분실 재발급",
+            "elapsed_s": 2.1542,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bf857087718b0a490733": 1,
+              "1d8f9f093259df1a2b18": 2,
+              "baed4e756b100009778b": 3,
+              "a2da85d583286e52e38d": 4,
+              "36bc193ee3f66e3fa04c": 5,
+              "f66dc4d710e037053a66": 6,
+              "b7a3133257ad39376a2a": 7,
+              "02862cfc6b795d456ddb": 8,
+              "397c58835cd31e683806": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 1.1801,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "baed4e756b100009778b": 1,
+              "1297fd36b5a72f93ecd5": 2,
+              "d38eb69d1e6b936ec3af": 3,
+              "202eb5f791fb2a21ed3d": 4,
+              "b7a3133257ad39376a2a": 5,
+              "0dd0e2603c4b8c48f4a4": 6,
+              "bf857087718b0a490733": 7,
+              "421f3369bdd9b2b5a988": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "bf857087718b0a490733",
+            "packet": null,
+            "elapsed_s": 6.2154,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "baed4e756b100009778b",
+            "packet": "2b0c40170df3a34f",
+            "elapsed_s": 1.6363,
+            "status": "body-read",
+            "tokens": 1631,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 11.1861
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도서관 회원증 분실 재발급",
+            "elapsed_s": 2.1542,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bf857087718b0a490733": 1,
+              "1d8f9f093259df1a2b18": 2,
+              "baed4e756b100009778b": 3,
+              "a2da85d583286e52e38d": 4,
+              "36bc193ee3f66e3fa04c": 5,
+              "f66dc4d710e037053a66": 6,
+              "b7a3133257ad39376a2a": 7,
+              "02862cfc6b795d456ddb": 8,
+              "397c58835cd31e683806": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 1.1801,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "baed4e756b100009778b": 1,
+              "1297fd36b5a72f93ecd5": 2,
+              "d38eb69d1e6b936ec3af": 3,
+              "202eb5f791fb2a21ed3d": 4,
+              "b7a3133257ad39376a2a": 5,
+              "0dd0e2603c4b8c48f4a4": 6,
+              "bf857087718b0a490733": 7,
+              "421f3369bdd9b2b5a988": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "baed4e756b100009778b",
+            "packet": "2b0c40170df3a34f",
+            "elapsed_s": 1.6363,
+            "status": "body-read",
+            "tokens": 1631,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "bf857087718b0a490733",
+            "packet": null,
+            "elapsed_s": 6.2154,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 11.1861
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "도서관 회원증 분실 재발급",
+            "elapsed_s": 1.5616,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e9ecb9ea359f7bf00e85": 1,
+              "1de326392d7d92a18d26": 2,
+              "59d46b844c4bdb66fb4e": 3,
+              "91b1b59dedea98a0958b": 4,
+              "e7fbc5443ab2098e2ce5": 5,
+              "ff1cdcde421e405517a5": 6,
+              "862e9ca85a95c98b67ab": 7,
+              "0bba0c498e6d21297879": 8,
+              "b8405fd6ec841bf7d4a9": 9,
+              "967858dfbdc5fb04c039": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 1.3805,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "59d46b844c4bdb66fb4e": 1,
+              "91b1b59dedea98a0958b": 2,
+              "0bba0c498e6d21297879": 3,
+              "34ce61681a796d5061fd": 4,
+              "f5d6654ba5f61bd8e604": 5,
+              "c45ed1f89802e2a97019": 6,
+              "20058422e8e1df2530fc": 7,
+              "c0481fb9d9bd83ece72c": 8,
+              "cc1c826956a8a997f3bc": 9,
+              "efb4ce927e0f8c326e02": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "e9ecb9ea359f7bf00e85",
+            "packet": "9594054ded2d654c",
+            "elapsed_s": 2.6488,
+            "status": "body-read",
+            "tokens": 666,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "59d46b844c4bdb66fb4e",
+            "packet": "1129273fa4890178",
+            "elapsed_s": 1.8102,
+            "status": "body-read",
+            "tokens": 1195,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 7.4012
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 1.1801,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "baed4e756b100009778b": 1,
+              "1297fd36b5a72f93ecd5": 2,
+              "d38eb69d1e6b936ec3af": 3,
+              "202eb5f791fb2a21ed3d": 4,
+              "b7a3133257ad39376a2a": 5,
+              "0dd0e2603c4b8c48f4a4": 6,
+              "bf857087718b0a490733": 7,
+              "421f3369bdd9b2b5a988": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 1.0641,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e4895232ead98d59cfed": 1,
+              "a230d1501e039bc65812": 2,
+              "59d46b844c4bdb66fb4e": 3,
+              "ffcb8d91c8185d1a88bd": 4,
+              "1e7438d623271fd690d6": 5,
+              "e47b70bb9b0a4698c1b9": 6,
+              "bdab30ae36a1fe007c91": 7,
+              "34ce61681a796d5061fd": 8,
+              "abacf775748e220ad2a1": 9,
+              "db13d17a825107643ced": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a230d1501e039bc65812",
+            "packet": "e362ed4d992d4788",
+            "elapsed_s": 1.6322,
+            "status": "body-read",
+            "tokens": 446,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "1297fd36b5a72f93ecd5",
+            "packet": "2157db57f97e8297",
+            "elapsed_s": 1.6013,
+            "status": "body-read",
+            "tokens": 1887,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.4777,
+        "context_chars": 3378,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "도서관 회원증 분실 재발급",
+            "elapsed_s": 0.7604,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "4f5544337961f13ca52f": 1,
+              "43ec4661306fa22db602": 2,
+              "202eb5f791fb2a21ed3d": 3,
+              "545c35fc72bd880f6587": 4,
+              "e75fe775ed963f6a8410": 5,
+              "c9c240fa01eb97de63c6": 6,
+              "80dea0472fdedef31891": 7,
+              "e70b1c60931e3b3a719e": 8,
+              "5f8da03941260e4b635a": 9,
+              "f13a39b6cf5cc5d39401": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "도서관 회원증 분실 재발급 후기",
+            "elapsed_s": 0.7113,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "78fbbedb8a82c166f0da": 1,
+              "545c35fc72bd880f6587": 2,
+              "43ec4661306fa22db602": 3,
+              "3c748b6338eb78d96dde": 4,
+              "4f5544337961f13ca52f": 5,
+              "202eb5f791fb2a21ed3d": 6,
+              "c9c240fa01eb97de63c6": 7,
+              "68955cdab15aedb36621": 8,
+              "811a92694b0bee4e32f9": 9,
+              "5f8da03941260e4b635a": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4f5544337961f13ca52f",
+            "packet": "4f6b6b77a9f803fb",
+            "elapsed_s": 1.8395,
+            "status": "body-read",
+            "tokens": 1157,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "78fbbedb8a82c166f0da",
+            "packet": "8587e3e5605cb350",
+            "elapsed_s": 1.3682,
+            "status": "body-read",
+            "tokens": 2064,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 4.6794
+      }
+    }
+  },
+  {
+    "id": "r06",
+    "arms": {
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 종량제 봉투 교환",
+            "elapsed_s": 2.3686,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2a8e6f2dee1359bba5a7": 1,
+              "4325d4484ca70d475c61": 2,
+              "37ae97eecef0266acdfd": 3,
+              "65a99dbf09d83a4b87ca": 4,
+              "7d565b0eee85b4dbc3e0": 5,
+              "7c5c59e0954f65075fb1": 6,
+              "598268ec8195826d4ade": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 1.6893,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0fb407c85d9136dc18a0": 1,
+              "6104ff53c0059b821eab": 2,
+              "3658093214a7e8a52d33": 3,
+              "7f9dc50285626b1167f0": 4,
+              "b71efc74651ab5d98f79": 5,
+              "36c3589abb40e2cabff4": 6,
+              "24ceb91cfc5be499e091": 7,
+              "2dd266484179320f2877": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2a8e6f2dee1359bba5a7",
+            "packet": "2538d28c62365a40",
+            "elapsed_s": 1.7463,
+            "status": "body-read",
+            "tokens": 1018,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "0fb407c85d9136dc18a0",
+            "packet": "9a20f1b69f064220",
+            "elapsed_s": 0.8863,
+            "status": "body-read",
+            "tokens": 733,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.6905
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 종량제 봉투 교환",
+            "elapsed_s": 2.3686,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2a8e6f2dee1359bba5a7": 1,
+              "4325d4484ca70d475c61": 2,
+              "37ae97eecef0266acdfd": 3,
+              "65a99dbf09d83a4b87ca": 4,
+              "7d565b0eee85b4dbc3e0": 5,
+              "7c5c59e0954f65075fb1": 6,
+              "598268ec8195826d4ade": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 1.6893,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0fb407c85d9136dc18a0": 1,
+              "6104ff53c0059b821eab": 2,
+              "3658093214a7e8a52d33": 3,
+              "7f9dc50285626b1167f0": 4,
+              "b71efc74651ab5d98f79": 5,
+              "36c3589abb40e2cabff4": 6,
+              "24ceb91cfc5be499e091": 7,
+              "2dd266484179320f2877": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2a8e6f2dee1359bba5a7",
+            "packet": "2538d28c62365a40",
+            "elapsed_s": 1.7463,
+            "status": "body-read",
+            "tokens": 1018,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "0fb407c85d9136dc18a0",
+            "packet": "9a20f1b69f064220",
+            "elapsed_s": 0.8863,
+            "status": "body-read",
+            "tokens": 733,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.6905
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "주민센터 종량제 봉투 교환",
+            "elapsed_s": 1.5517,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e81ebf553c932fa678b8": 1,
+              "01c4dc5b977cbdc6d7e9": 2,
+              "260ba5e0489cf3803363": 3,
+              "acd4ef07ac1a94c5a6b4": 4,
+              "f0e58bc1ae0faeadda30": 5,
+              "0abf3fa39c806191d413": 6,
+              "088921ffa5391d5386f6": 7,
+              "88e1667cb1d1bacea89d": 8,
+              "9c18952375c9d81285df": 9,
+              "5b9df3d21fff9666422b": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 1.5224,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e81ebf553c932fa678b8": 1,
+              "c3f835616fdff904fd4d": 2,
+              "45e1c843c648284c8c1f": 3,
+              "c1b3c0b7c72a79751a7b": 4,
+              "915951f89d7353ac92df": 5,
+              "880aa48671edec6384d0": 6,
+              "1f7c51a4eb1e62e89d29": 7,
+              "71131431b6659ed21132": 8,
+              "3090187d0c512e45b2d5": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "e81ebf553c932fa678b8",
+            "packet": "09148a7612bd83d1",
+            "elapsed_s": 2.4348,
+            "status": "body-read",
+            "tokens": 286,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "c3f835616fdff904fd4d",
+            "packet": "e1700afffb670bb8",
+            "elapsed_s": 2.1337,
+            "status": "body-read",
+            "tokens": 1139,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 7.6425
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 1.6893,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0fb407c85d9136dc18a0": 1,
+              "6104ff53c0059b821eab": 2,
+              "3658093214a7e8a52d33": 3,
+              "7f9dc50285626b1167f0": 4,
+              "b71efc74651ab5d98f79": 5,
+              "36c3589abb40e2cabff4": 6,
+              "24ceb91cfc5be499e091": 7,
+              "2dd266484179320f2877": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 1.0737,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "880aa48671edec6384d0": 1,
+              "0f8cc1413526cfe43561": 2,
+              "c7e47ab75f942b78af89": 3,
+              "9519dd6c3cf86a2e1734": 4,
+              "915951f89d7353ac92df": 5,
+              "cbd5604f91aca6cbe25f": 6,
+              "6104ff53c0059b821eab": 7,
+              "1f7c51a4eb1e62e89d29": 8,
+              "7a8f72c6d10900ca4901": 9,
+              "4fe474ae900712017255": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "880aa48671edec6384d0",
+            "packet": "07f8140dee73db8b",
+            "elapsed_s": 1.4659,
+            "status": "body-read",
+            "tokens": 932,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "b71efc74651ab5d98f79",
+            "packet": "81d20eaa199c6313",
+            "elapsed_s": 3.6017,
+            "status": "body-read",
+            "tokens": 690,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 7.8306,
+        "context_chars": 2424,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "주민센터 종량제 봉투 교환",
+            "elapsed_s": 0.7753,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "053a39cdf7d5418cf3ef": 1,
+              "e81ebf553c932fa678b8": 2,
+              "8a7e75b3be8bc49213e5": 3,
+              "385b23b3fa64ffd51b79": 4,
+              "d24f0657d233641471ee": 5,
+              "7fe44b3d4b579c0525a3": 6,
+              "8d74420be54eb59a903c": 7,
+              "e11e1433b5c26f2b111b": 8,
+              "2453f24c65f594219996": 9,
+              "f5eeddf2cd13bf048919": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "주민센터 종량제 봉투 교환 후기",
+            "elapsed_s": 0.7801,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "3658093214a7e8a52d33": 1,
+              "f5eeddf2cd13bf048919": 2,
+              "d24f0657d233641471ee": 3,
+              "8d74420be54eb59a903c": 4,
+              "7fe44b3d4b579c0525a3": 5,
+              "bc78887be343ba5d291d": 6,
+              "30a13780f88a376c37e5": 7,
+              "a076b462f0d474c95eb2": 8,
+              "e81ebf553c932fa678b8": 9,
+              "053a39cdf7d5418cf3ef": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "053a39cdf7d5418cf3ef",
+            "packet": null,
+            "elapsed_s": 5.4096,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "3658093214a7e8a52d33",
+            "packet": "ee657048e37c0e29",
+            "elapsed_s": 5.5318,
+            "status": "body-read",
+            "tokens": 66,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 12.4968
+      }
+    }
+  },
+  {
+    "id": "r07",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "공방 유리컵 만들기 작품 수령",
+            "elapsed_s": 2.1488,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c807b47e76646d89015c": 1,
+              "7a3f33aa7a3a58f65a02": 2,
+              "ce6ab467c593db68b769": 3,
+              "ce51a98305aac4792b9f": 4,
+              "626a1ca43ebac2af739e": 5,
+              "c61ab85b48961b7b1d65": 6,
+              "67b8e9dc123c4a2a941b": 7,
+              "0cb4116f60e4a6594e99": 8,
+              "7e3d13b2b5983775f1d9": 9,
+              "56b76373e69c9ae54fc2": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 1.3051,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c807b47e76646d89015c": 1,
+              "7a3f33aa7a3a58f65a02": 2,
+              "626a1ca43ebac2af739e": 3,
+              "e70188d3c204068f3ab0": 4,
+              "ce51a98305aac4792b9f": 5,
+              "56b76373e69c9ae54fc2": 6,
+              "b57d2eab2ede5c9b2301": 7,
+              "abf301482c11ef843d60": 8,
+              "b4d357fc43444722b6d8": 9,
+              "aa29a2ebe8cb92fba36b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c807b47e76646d89015c",
+            "packet": "f8a0391b9d3dfcac",
+            "elapsed_s": 1.9894,
+            "status": "body-read",
+            "tokens": 1399,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "7a3f33aa7a3a58f65a02",
+            "packet": "73abffd20e0e5a82",
+            "elapsed_s": 2.7227,
+            "status": "body-read",
+            "tokens": 1897,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 8.166
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 1.6021,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b435d9b7adcdbe048fa0": 1,
+              "7064ec1df0c118e0f782": 2,
+              "fd37a52cf592bbaedcbf": 3,
+              "e6ca70f67ccee1404041": 4,
+              "63a128fe796e6e448e2a": 5,
+              "3c3c0570013b332b579d": 6,
+              "d6b12918616f0c5224bb": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 1.9233,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c807b47e76646d89015c": 1,
+              "7a3f33aa7a3a58f65a02": 2,
+              "ce51a98305aac4792b9f": 3,
+              "06f3f5011488ef3c907d": 4,
+              "ee7ebdebe1ab8227bf4b": 5,
+              "6b4990266ab59ad7d39a": 6,
+              "41b5e4105d9019af15d3": 7,
+              "bc0d58599a3b9eb4d664": 8,
+              "ccc7d3b7446bfb7949e6": 9,
+              "08ccac424160c20a6d35": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b435d9b7adcdbe048fa0",
+            "packet": "292b709b0de43de8",
+            "elapsed_s": 2.0321,
+            "status": "body-read",
+            "tokens": 1054,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "ce51a98305aac4792b9f",
+            "packet": "87596ab394a8c492",
+            "elapsed_s": 1.6082,
+            "status": "body-read",
+            "tokens": 1346,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 7.1657,
+        "context_chars": 3598,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "공방 유리컵 만들기 작품 수령",
+            "elapsed_s": 0.872,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "0f1d67c96c10279ef14f": 1,
+              "9e367d2cbd5594e40711": 2,
+              "48408f452ee14a4957b5": 3,
+              "1ed27e0daf2d69656df8": 4,
+              "385ab70be7fca4591aa8": 5,
+              "5985e09cd013ea1b5e47": 6,
+              "64a9eaff5df871a97d6a": 7,
+              "bc918b1fe041a22b23e3": 8,
+              "f71561383e43c5dc618d": 9,
+              "d35d1154dcd1addde130": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 0.7447,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "1e434057da9e2bef8b10": 1,
+              "a430bb083cd417c2fa43": 2,
+              "7fe80cd67bfb7809fe6f": 3,
+              "1ed27e0daf2d69656df8": 4,
+              "f71561383e43c5dc618d": 5,
+              "bf9eb707993611bb811f": 6,
+              "9e367d2cbd5594e40711": 7,
+              "b35023dba5243fa7a697": 8,
+              "9981cf8e44919fa8b483": 9,
+              "08888d8a1ce01d3bd1c7": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "0f1d67c96c10279ef14f",
+            "packet": "ba24fa4273758c68",
+            "elapsed_s": 2.4995,
+            "status": "body-read",
+            "tokens": 1996,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "1e434057da9e2bef8b10",
+            "packet": "166c3962b388ddce",
+            "elapsed_s": 3.2943,
+            "status": "body-read",
+            "tokens": 1514,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 7.4104
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공방 유리컵 만들기 작품 수령",
+            "elapsed_s": 1.6047,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "cbfb6bcb8ef0885c24e2": 1,
+              "f4621e3d351fdf7af0ab": 2,
+              "a415961fd1d8239a3ba7": 3,
+              "85810fabc39a4b673ec9": 4,
+              "5e75816c54dc43ba9c36": 5,
+              "caabd986a5f1c488164a": 6,
+              "696361e67fa305a201a2": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 1.6021,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b435d9b7adcdbe048fa0": 1,
+              "7064ec1df0c118e0f782": 2,
+              "fd37a52cf592bbaedcbf": 3,
+              "e6ca70f67ccee1404041": 4,
+              "63a128fe796e6e448e2a": 5,
+              "3c3c0570013b332b579d": 6,
+              "d6b12918616f0c5224bb": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "cbfb6bcb8ef0885c24e2",
+            "packet": "e5439daaff65389f",
+            "elapsed_s": 1.686,
+            "status": "body-read",
+            "tokens": 798,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "b435d9b7adcdbe048fa0",
+            "packet": "292b709b0de43de8",
+            "elapsed_s": 2.0321,
+            "status": "body-read",
+            "tokens": 1054,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.9248
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공방 유리컵 만들기 작품 수령",
+            "elapsed_s": 1.6047,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "cbfb6bcb8ef0885c24e2": 1,
+              "f4621e3d351fdf7af0ab": 2,
+              "a415961fd1d8239a3ba7": 3,
+              "85810fabc39a4b673ec9": 4,
+              "5e75816c54dc43ba9c36": 5,
+              "caabd986a5f1c488164a": 6,
+              "696361e67fa305a201a2": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공방 유리컵 만들기 작품 수령 후기",
+            "elapsed_s": 1.6021,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b435d9b7adcdbe048fa0": 1,
+              "7064ec1df0c118e0f782": 2,
+              "fd37a52cf592bbaedcbf": 3,
+              "e6ca70f67ccee1404041": 4,
+              "63a128fe796e6e448e2a": 5,
+              "3c3c0570013b332b579d": 6,
+              "d6b12918616f0c5224bb": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "cbfb6bcb8ef0885c24e2",
+            "packet": "e5439daaff65389f",
+            "elapsed_s": 1.686,
+            "status": "body-read",
+            "tokens": 798,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "b435d9b7adcdbe048fa0",
+            "packet": "292b709b0de43de8",
+            "elapsed_s": 2.0321,
+            "status": "body-read",
+            "tokens": 1054,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.9248
+      }
+    }
+  },
+  {
+    "id": "r08",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "뜨개 양말 코 빠짐 수선",
+            "elapsed_s": 0.7567,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "459037bf4f3124410bc6": 1,
+              "85f55e87402aba1ac753": 2,
+              "47611778d716e079df7f": 3,
+              "b9465e0ae2355c0ddc51": 4,
+              "7b1ffff480c2fa846bca": 5,
+              "017c65bac1091b65b28b": 6,
+              "e6c3d1e755be4138e3af": 7,
+              "bc692eff01e24c7890eb": 8,
+              "4d2ac16d0114df11c88f": 9,
+              "3690ae0ab563b6ee8a72": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 0.8339,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "459037bf4f3124410bc6": 1,
+              "85f55e87402aba1ac753": 2,
+              "c5d5db7cf4128f8b3e15": 3,
+              "a0c3b7b39639f538b6ba": 4,
+              "e6c3d1e755be4138e3af": 5,
+              "569d83957af6f598dc26": 6,
+              "e6b32a8e95e68d77f9b6": 7,
+              "ebaa2ae64a2eba5f4a7e": 8,
+              "7b1ffff480c2fa846bca": 9,
+              "cf9db978a1f0d18ceffb": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "459037bf4f3124410bc6",
+            "packet": "532b9eceb482dda9",
+            "elapsed_s": 3.1909,
+            "status": "body-read",
+            "tokens": 1364,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "85f55e87402aba1ac753",
+            "packet": "4ae8ff9244e2a8ad",
+            "elapsed_s": 1.2939,
+            "status": "body-read",
+            "tokens": 2418,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.0753
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 1.8754,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "787c03be2b3de7b8c017": 1,
+              "4eb833c3e1dcbfd2af9e": 2,
+              "12f1c106830a63ce8560": 3,
+              "ea771a05fed98e87fbbb": 4,
+              "c18b05645e78b294eacf": 5,
+              "99d97d18565262987ef8": 6,
+              "b961ffeb5c19e4fd92e2": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 1.3166,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6134c2bf57a5d6e01201": 1,
+              "695a289349e26b7b44a0": 2,
+              "f26cc3de8b8d4b0a570e": 3,
+              "b25282aaac729d8a3d23": 4,
+              "f293b8b41fb2d1124799": 5,
+              "ffadfb02cf81572e66c5": 6,
+              "ccae5b259d4b3eedad33": 7,
+              "a6e6809676be8f05dd6c": 8,
+              "101972c0d1632ddd55d1": 9,
+              "035828d7ac4b4a6b5c80": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "787c03be2b3de7b8c017",
+            "packet": "fe3ccb664012e0bc",
+            "elapsed_s": 1.1288,
+            "status": "body-read",
+            "tokens": 54,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "ffadfb02cf81572e66c5",
+            "packet": "9c9e39b92a840ae9",
+            "elapsed_s": 2.054,
+            "status": "body-read",
+            "tokens": 1688,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.3748,
+        "context_chars": 2260,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "뜨개 양말 코 빠짐 수선",
+            "elapsed_s": 1.8147,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "12f1c106830a63ce8560": 1,
+              "ea771a05fed98e87fbbb": 2,
+              "38e31421c5dd791f686e": 3,
+              "5f6bb6cba2b4aa1bb177": 4,
+              "4eb833c3e1dcbfd2af9e": 5,
+              "c55ebd9f5c82cd96502d": 6,
+              "b8cfa0b40eb29669311c": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 1.8754,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "787c03be2b3de7b8c017": 1,
+              "4eb833c3e1dcbfd2af9e": 2,
+              "12f1c106830a63ce8560": 3,
+              "ea771a05fed98e87fbbb": 4,
+              "c18b05645e78b294eacf": 5,
+              "99d97d18565262987ef8": 6,
+              "b961ffeb5c19e4fd92e2": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "12f1c106830a63ce8560",
+            "packet": "3fde26eed44cb006",
+            "elapsed_s": 1.1539,
+            "status": "body-read",
+            "tokens": 1030,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "787c03be2b3de7b8c017",
+            "packet": "fe3ccb664012e0bc",
+            "elapsed_s": 1.1288,
+            "status": "body-read",
+            "tokens": 54,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 5.9728
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "뜨개 양말 코 빠짐 수선",
+            "elapsed_s": 1.3924,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "504445e18362a9aad193": 1,
+              "8601830b4a1d19887234": 2,
+              "1c7607d6c347df3faa65": 3,
+              "52bb0818ef4273223ed3": 4,
+              "e6cc0cef89b9fd6560af": 5,
+              "0116616e7ccce2b6b99c": 6,
+              "c098d4478e049c359de4": 7,
+              "d18d7f814db83722be4f": 8,
+              "8d8e26246a5d18f6f352": 9,
+              "a30529575402f36e88a5": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 1.2192,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "795454dcae4586ebbb47": 1,
+              "53cf13567756d1aeb46a": 2,
+              "9303d2125e090fe91eaa": 3,
+              "3323a13f60cfa0c97f6f": 4,
+              "50a8359a6b7ce1251396": 5,
+              "6134c2bf57a5d6e01201": 6,
+              "6ac42eed4e8f78bc00ef": 7,
+              "ea2f07e2c7c599c59a4f": 8,
+              "d1db5611eddc2eaf6ea5": 9,
+              "ba6a3d350e3f20a8567d": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "504445e18362a9aad193",
+            "packet": "369fd0f3f96256a6",
+            "elapsed_s": 3.9913,
+            "status": "body-read",
+            "tokens": 680,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "795454dcae4586ebbb47",
+            "packet": null,
+            "elapsed_s": 5.853,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 12.4559
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "뜨개 양말 코 빠짐 수선",
+            "elapsed_s": 1.8147,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "12f1c106830a63ce8560": 1,
+              "ea771a05fed98e87fbbb": 2,
+              "38e31421c5dd791f686e": 3,
+              "5f6bb6cba2b4aa1bb177": 4,
+              "4eb833c3e1dcbfd2af9e": 5,
+              "c55ebd9f5c82cd96502d": 6,
+              "b8cfa0b40eb29669311c": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "뜨개 양말 코 빠짐 수선 후기",
+            "elapsed_s": 1.8754,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "787c03be2b3de7b8c017": 1,
+              "4eb833c3e1dcbfd2af9e": 2,
+              "12f1c106830a63ce8560": 3,
+              "ea771a05fed98e87fbbb": 4,
+              "c18b05645e78b294eacf": 5,
+              "99d97d18565262987ef8": 6,
+              "b961ffeb5c19e4fd92e2": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "12f1c106830a63ce8560",
+            "packet": "3fde26eed44cb006",
+            "elapsed_s": 1.1539,
+            "status": "body-read",
+            "tokens": 1030,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "787c03be2b3de7b8c017",
+            "packet": "fe3ccb664012e0bc",
+            "elapsed_s": 1.1288,
+            "status": "body-read",
+            "tokens": 54,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 5.9728
+      }
+    }
+  },
+  {
+    "id": "r09",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "온라인 과일 주문 누락 재배송",
+            "elapsed_s": 1.4934,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "b77651013d1f6b997088": 1,
+              "bb9f42c6888401296924": 2,
+              "87a58eff95ff384fe5c5": 3,
+              "7355a05cf0ab4cf4f53a": 4,
+              "e4b4d68f29a3cb9d7c6b": 5,
+              "917e35ddab00be779e3e": 6,
+              "f305e0ceccafbb238846": 7,
+              "1700ec4939dc4116383d": 8,
+              "8753dbabf06f81e50b37": 9,
+              "9b3688ca8909072e7c58": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 1.1998,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "320fe7a7cff4e7e63e07": 1,
+              "8d15530b2c7ca88b4ff1": 2,
+              "2b67486758d4feb07dcc": 3,
+              "e60e1675694724cec3dd": 4,
+              "667cc85ffd90e7fd2d67": 5,
+              "3f0ef645ef986f940f51": 6,
+              "5c967bfd74aaa6917e69": 7,
+              "96b50a63f1da076eb946": 8,
+              "c7c57b3ea4784463fc89": 9,
+              "00e9d110d35e1aaf2dd6": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b77651013d1f6b997088",
+            "packet": "633be20296d83e0a",
+            "elapsed_s": 2.1196,
+            "status": "body-read",
+            "tokens": 1099,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "320fe7a7cff4e7e63e07",
+            "packet": null,
+            "elapsed_s": 5.8253,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 10.6381
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "온라인 과일 주문 누락 재배송",
+            "elapsed_s": 0.9964,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c409d975bed7096c1b59": 1,
+              "c913ea6938a826431a70": 2,
+              "c06f6ba54e29cccbd6fb": 3,
+              "d1e6200b2520bd5129e2": 4,
+              "069e7c85c53193579b1f": 5,
+              "6527ee5d110d8ee5fe95": 6,
+              "c1d97e6f1a0db983b576": 7,
+              "09faeb8b2cc56414aff6": 8,
+              "4c5f9e765acd3ab71eef": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 1.0655,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7f27c70fa0cde53fbf37": 1,
+              "c28ba1843a33bcab4c1c": 2,
+              "4c5f9e765acd3ab71eef": 3,
+              "43749c74b038bb8ef588": 4,
+              "7c64e4a0557eaf49ed84": 5,
+              "2060b769ded98d41323c": 6,
+              "ceaaefee70675f09bae9": 7,
+              "0a0642f2a4746644c4fd": 8,
+              "7c518401bcbdf43eb0d2": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c409d975bed7096c1b59",
+            "packet": "a7b7c224cfcee4a1",
+            "elapsed_s": 1.2735,
+            "status": "body-read",
+            "tokens": 303,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "7f27c70fa0cde53fbf37",
+            "packet": "9bd201e824591abb",
+            "elapsed_s": 1.1786,
+            "status": "body-read",
+            "tokens": 3277,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 4.5141
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "온라인 과일 주문 누락 재배송",
+            "elapsed_s": 0.7915,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "750f3e7c4de512219ebc": 1,
+              "b2201c083921e7bbef44": 2,
+              "8201c1651e8c450ff29f": 3,
+              "861b0c8e66fe3d2ca2c5": 4,
+              "35c6b3f00aac58c37ba2": 5,
+              "867d4fc4c46cc88d7ab3": 6,
+              "a41e5ae8fb39333415ad": 7,
+              "03fe2da6c47fdfd22a0f": 8,
+              "64b737913cedefd5e4d1": 9,
+              "07f4280274e74d8738c1": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 0.8511,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "b2201c083921e7bbef44": 1,
+              "750f3e7c4de512219ebc": 2,
+              "861b0c8e66fe3d2ca2c5": 3,
+              "03b3063950d4d88f1b81": 4,
+              "cd5db207c74918ec5fbe": 5,
+              "35c6b3f00aac58c37ba2": 6,
+              "65974f9db2cb80f9b9a0": 7,
+              "8c2b0a2827c0a2cacb00": 8,
+              "07f4280274e74d8738c1": 9,
+              "baf1b630bc8f3f7d2150": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "750f3e7c4de512219ebc",
+            "packet": "6fa6102cc11eb0c9",
+            "elapsed_s": 3.3834,
+            "status": "body-read",
+            "tokens": 948,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "b2201c083921e7bbef44",
+            "packet": "91a899aac30577d7",
+            "elapsed_s": 6.0213,
+            "status": "body-read",
+            "tokens": 1134,
+            "label": "other",
+            "code": "other-author"
+          }
+        ],
+        "elapsed_s": 11.0472
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "온라인 과일 주문 누락 재배송",
+            "elapsed_s": 0.9964,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "c409d975bed7096c1b59": 1,
+              "c913ea6938a826431a70": 2,
+              "c06f6ba54e29cccbd6fb": 3,
+              "d1e6200b2520bd5129e2": 4,
+              "069e7c85c53193579b1f": 5,
+              "6527ee5d110d8ee5fe95": 6,
+              "c1d97e6f1a0db983b576": 7,
+              "09faeb8b2cc56414aff6": 8,
+              "4c5f9e765acd3ab71eef": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 1.0655,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7f27c70fa0cde53fbf37": 1,
+              "c28ba1843a33bcab4c1c": 2,
+              "4c5f9e765acd3ab71eef": 3,
+              "43749c74b038bb8ef588": 4,
+              "7c64e4a0557eaf49ed84": 5,
+              "2060b769ded98d41323c": 6,
+              "ceaaefee70675f09bae9": 7,
+              "0a0642f2a4746644c4fd": 8,
+              "7c518401bcbdf43eb0d2": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "c409d975bed7096c1b59",
+            "packet": "a7b7c224cfcee4a1",
+            "elapsed_s": 1.2735,
+            "status": "body-read",
+            "tokens": 303,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "7f27c70fa0cde53fbf37",
+            "packet": "9bd201e824591abb",
+            "elapsed_s": 1.1786,
+            "status": "body-read",
+            "tokens": 3277,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 4.5141
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 1.0655,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7f27c70fa0cde53fbf37": 1,
+              "c28ba1843a33bcab4c1c": 2,
+              "4c5f9e765acd3ab71eef": 3,
+              "43749c74b038bb8ef588": 4,
+              "7c64e4a0557eaf49ed84": 5,
+              "2060b769ded98d41323c": 6,
+              "ceaaefee70675f09bae9": 7,
+              "0a0642f2a4746644c4fd": 8,
+              "7c518401bcbdf43eb0d2": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "온라인 과일 주문 누락 재배송 후기",
+            "elapsed_s": 1.8798,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "94f4284bc077070d7d81": 1,
+              "4ee5ef7f42b108bc396d": 2,
+              "047e4ef2b584d38706cf": 3,
+              "1ed770c78bf3826ea414": 4,
+              "b9c04a77d7d2e40079c7": 5,
+              "4eed43e030c85129cfd3": 6,
+              "55921aa9409951b722ff": 7,
+              "2a3996db78306398e4f9": 8,
+              "d81bba46029d125e5541": 9,
+              "3e8e6a5eb6fa50b10aeb": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "047e4ef2b584d38706cf",
+            "packet": "04a97398891286cd",
+            "elapsed_s": 1.8698,
+            "status": "body-read",
+            "tokens": 4358,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "c28ba1843a33bcab4c1c",
+            "packet": null,
+            "elapsed_s": 6.7054,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 11.5205,
+        "context_chars": 3600,
+        "stop": "open-budget"
+      }
+    }
+  },
+  {
+    "id": "r10",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수",
+            "elapsed_s": 0.8586,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "705dcc81dba478a702ab": 1,
+              "37706e549e8604ddc64d": 2,
+              "2d5c3f9f9713112e219e": 3,
+              "cb0841ce6254937f4ee4": 4,
+              "fb0b215c109d11366ed2": 5,
+              "765310cf5e29723c88d6": 6,
+              "d5ecfc46620696f09452": 7,
+              "1558c5cacbaa06a113e3": 8,
+              "2ba4d30ecf0dd8251fdd": 9,
+              "7cf9c580650bc240710f": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 0.7899,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "fb0b215c109d11366ed2": 1,
+              "ebb3824fb9f6ebdf0d03": 2,
+              "705dcc81dba478a702ab": 3,
+              "cb0841ce6254937f4ee4": 4,
+              "2ba4d30ecf0dd8251fdd": 5,
+              "113a546b85b7bbfcf30e": 6,
+              "ac8ac44fc681bcc5edac": 7,
+              "eabae607a1058e8258b2": 8,
+              "4af62d9fa42de4f5a9c3": 9,
+              "d2ea8fa50913658d582f": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "705dcc81dba478a702ab",
+            "packet": "4d2d96e9b4733548",
+            "elapsed_s": 2.4992,
+            "status": "body-read",
+            "tokens": 1339,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "fb0b215c109d11366ed2",
+            "packet": "3cd417f723346166",
+            "elapsed_s": 1.9648,
+            "status": "body-read",
+            "tokens": 2721,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.1125
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "운동복 인쇄 벗겨짐 교환 접수",
+            "elapsed_s": 1.2027,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "592a10164c9d422e732a": 1,
+              "389a4bcebd278435b9df": 2,
+              "29557e26fccddd124724": 3,
+              "a14219d40f4c07f6855b": 4,
+              "025982e9a71ac1b4f2d7": 5,
+              "6cd7acaf07c61a4c21a0": 6,
+              "2d9815d403dfbb931cd5": 7,
+              "c6b345bf289158a3cff9": 8,
+              "4b61f95ad6fec212e8ea": 9,
+              "7860c935263dc547a2b5": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 1.0903,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "592a10164c9d422e732a": 1,
+              "2d8c06843ff4de83f9b6": 2,
+              "c8b1dbdad0cc14afb58d": 3,
+              "7860c935263dc547a2b5": 4,
+              "9d85a87327f9008a80fb": 5,
+              "aad2c124350b77661d48": 6,
+              "3d2389aeb7b21c3d5b23": 7,
+              "621d4ffe7b2bc3aebec3": 8,
+              "1017a0f0ba652b9fa047": 9,
+              "146fbf9021a6d44d32d5": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "592a10164c9d422e732a",
+            "packet": "c0e127e59f2b58ac",
+            "elapsed_s": 3.3528,
+            "status": "body-read",
+            "tokens": 425,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "2d8c06843ff4de83f9b6",
+            "packet": "d9d4152571db14d5",
+            "elapsed_s": 15.3627,
+            "status": "body-read",
+            "tokens": 515,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 21.0085
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 1.0561,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3df947f1c329f783661d": 1,
+              "2a180b83f205e79fd156": 2,
+              "aef67c819262b05fefbd": 3,
+              "b14c68b4d546ef123935": 4,
+              "50ccc909206719c449f8": 5,
+              "46fe1f504bab7c2664fc": 6,
+              "9071f69c0563d26a31b8": 7,
+              "2e2a773c7009c0e0189b": 8,
+              "417b34898dcc07c43682": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 1.2015,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a912862633d007fcfe8d": 1,
+              "50a29932892a028a3f0e": 2,
+              "81266dd4d6cef7ef7790": 3,
+              "7860c935263dc547a2b5": 4,
+              "8d4ca65a260115c4f38a": 5,
+              "44d3117b67923ba31daf": 6,
+              "389a4bcebd278435b9df": 7,
+              "7a0255be111a17e736f6": 8,
+              "de2d8ce75aa76c36615a": 9,
+              "c2cfdf1efda2fbceed90": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7a0255be111a17e736f6",
+            "packet": "707c71a30f524b3f",
+            "elapsed_s": 3.0675,
+            "status": "body-read",
+            "tokens": 4570,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "a912862633d007fcfe8d",
+            "packet": "38bbda72fb004723",
+            "elapsed_s": 7.1403,
+            "status": "body-read",
+            "tokens": 14281,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 12.4654,
+        "context_chars": 7200,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수",
+            "elapsed_s": 1.6853,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fe5551b12115e05d3689": 1,
+              "9377d617903d23c6183c": 2,
+              "69e8b20a531a39f4e364": 3,
+              "1646c62d30cefb393c74": 4,
+              "f878da8534081e0c253a": 5,
+              "d6ac60e8e183ac578555": 6,
+              "6f1ef7851a662ef16db5": 7,
+              "d7e2a4ed61093a43ee18": 8,
+              "9073461372d4d7a2f366": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 1.0561,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3df947f1c329f783661d": 1,
+              "2a180b83f205e79fd156": 2,
+              "aef67c819262b05fefbd": 3,
+              "b14c68b4d546ef123935": 4,
+              "50ccc909206719c449f8": 5,
+              "46fe1f504bab7c2664fc": 6,
+              "9071f69c0563d26a31b8": 7,
+              "2e2a773c7009c0e0189b": 8,
+              "417b34898dcc07c43682": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fe5551b12115e05d3689",
+            "packet": null,
+            "elapsed_s": 5.1993,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "3df947f1c329f783661d",
+            "packet": "d84592974a4ca69a",
+            "elapsed_s": 1.6117,
+            "status": "body-read",
+            "tokens": 2285,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 9.5524
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수",
+            "elapsed_s": 1.6853,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "fe5551b12115e05d3689": 1,
+              "9377d617903d23c6183c": 2,
+              "69e8b20a531a39f4e364": 3,
+              "1646c62d30cefb393c74": 4,
+              "f878da8534081e0c253a": 5,
+              "d6ac60e8e183ac578555": 6,
+              "6f1ef7851a662ef16db5": 7,
+              "d7e2a4ed61093a43ee18": 8,
+              "9073461372d4d7a2f366": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "운동복 인쇄 벗겨짐 교환 접수 후기",
+            "elapsed_s": 1.0561,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3df947f1c329f783661d": 1,
+              "2a180b83f205e79fd156": 2,
+              "aef67c819262b05fefbd": 3,
+              "b14c68b4d546ef123935": 4,
+              "50ccc909206719c449f8": 5,
+              "46fe1f504bab7c2664fc": 6,
+              "9071f69c0563d26a31b8": 7,
+              "2e2a773c7009c0e0189b": 8,
+              "417b34898dcc07c43682": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "fe5551b12115e05d3689",
+            "packet": null,
+            "elapsed_s": 5.1993,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "3df947f1c329f783661d",
+            "packet": "d84592974a4ca69a",
+            "elapsed_s": 1.6117,
+            "status": "body-read",
+            "tokens": 2285,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 9.5524
+      }
+    }
+  },
+  {
+    "id": "r11",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 2.0896,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f51b335a52a6c47be3f7": 1,
+              "245c85e4d6f0c2667556": 2,
+              "74413fe4d2cdc22bd29c": 3,
+              "ff507931ccfde5991b28": 4,
+              "acba9f063169e4e17612": 5,
+              "90a98800f1a1aba6b594": 6,
+              "bbfe4a90d9a457d53205": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 1.182,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2fac3efc8b669b64429a": 1,
+              "7d4de743b83f459eebd0": 2,
+              "bb23afb0391a207fab30": 3,
+              "ed87f2a8dcba46c3fed9": 4,
+              "a22b10e0f49acc8697cc": 5,
+              "f3c62db72f4174db6320": 6,
+              "c01cd4cc3bd66c5a1c9a": 7,
+              "b033993d7d61288249e7": 8,
+              "2d33965354b0cd7347b5": 9,
+              "ce7cbc5db51a876266f0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f51b335a52a6c47be3f7",
+            "packet": "dccdaf6eb7526934",
+            "elapsed_s": 1.7743,
+            "status": "body-read",
+            "tokens": 64,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "7d4de743b83f459eebd0",
+            "packet": "ee993e1c17141305",
+            "elapsed_s": 1.4515,
+            "status": "body-read",
+            "tokens": 875,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 6.4975,
+        "context_chars": 1292,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "토스터 빵 부스러기 받침 청소",
+            "elapsed_s": 0.7529,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "b8f919e988fa7044261e": 1,
+              "ec86e7f02851062e9e12": 2,
+              "72b0f34509c55bf868b1": 3,
+              "5ad4e4e783c9e1a1d49a": 4,
+              "6c96bd7b53f721703360": 5,
+              "7441d94cd96f843f803d": 6,
+              "5cc2edaf0213cb9f9303": 7,
+              "85029c78bb62d0e9a951": 8,
+              "578b585dff780c2dce96": 9,
+              "ad39efded76d2e5dc714": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 0.8,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "b8f919e988fa7044261e": 1,
+              "ec86e7f02851062e9e12": 2,
+              "578b585dff780c2dce96": 3,
+              "e9b9e6f5c2b40c70240f": 4,
+              "85029c78bb62d0e9a951": 5,
+              "5ad4e4e783c9e1a1d49a": 6,
+              "6c96bd7b53f721703360": 7,
+              "a728ebc259ae00a1eb06": 8,
+              "fd88cab2dd89a4c787e6": 9,
+              "ad39efded76d2e5dc714": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b8f919e988fa7044261e",
+            "packet": "aff3eef8d3bc225f",
+            "elapsed_s": 3.2054,
+            "status": "body-read",
+            "tokens": 4612,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "ec86e7f02851062e9e12",
+            "packet": "c33971b79def5f4b",
+            "elapsed_s": 1.8243,
+            "status": "body-read",
+            "tokens": 1296,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.5825
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "토스터 빵 부스러기 받침 청소",
+            "elapsed_s": 1.5632,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "77d64a2048a0d35393b9": 1,
+              "f4ab7d909659300fe2c6": 2,
+              "84018ed5e5972733630c": 3,
+              "4d36c1076916f9bb4fed": 4,
+              "a00415f674231a693b63": 5,
+              "8701255f79bacd5f7632": 6,
+              "485d60480132c2c168cd": 7,
+              "80e4559556bdf70abf06": 8,
+              "f88f3f3a70c7134d31dd": 9,
+              "f39d5be438702a2bb4dd": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 1.1521,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5029571a3907952067b6": 1,
+              "77d64a2048a0d35393b9": 2,
+              "fd346ebe1d13b0f585ba": 3,
+              "6c31bdf408e05c146110": 4,
+              "dd815c3bc4764ba8e6df": 5,
+              "9ac2e768b98da86bddbd": 6,
+              "4f62c64764a858923ff8": 7,
+              "84018ed5e5972733630c": 8,
+              "bb23afb0391a207fab30": 9,
+              "168234cfa0817be7d6a7": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "77d64a2048a0d35393b9",
+            "packet": null,
+            "elapsed_s": 5.7193,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "5029571a3907952067b6",
+            "packet": "ab232a3503f99b76",
+            "elapsed_s": 1.6504,
+            "status": "body-read",
+            "tokens": 975,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 10.085
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "토스터 빵 부스러기 받침 청소",
+            "elapsed_s": 1.9521,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ce52c92f5c40f544586b": 1,
+              "90a98800f1a1aba6b594": 2,
+              "3b023f7d0658cc4ddac5": 3,
+              "4cffa9cdbceab943b8dd": 4,
+              "f51b335a52a6c47be3f7": 5,
+              "6e39bfa5c6109f9d73bf": 6,
+              "d4445273325bc613b339": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 2.0896,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f51b335a52a6c47be3f7": 1,
+              "245c85e4d6f0c2667556": 2,
+              "74413fe4d2cdc22bd29c": 3,
+              "ff507931ccfde5991b28": 4,
+              "acba9f063169e4e17612": 5,
+              "90a98800f1a1aba6b594": 6,
+              "bbfe4a90d9a457d53205": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ce52c92f5c40f544586b",
+            "packet": "8d8c66cc8557fde7",
+            "elapsed_s": 1.2932,
+            "status": "body-read",
+            "tokens": 874,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "f51b335a52a6c47be3f7",
+            "packet": "dccdaf6eb7526934",
+            "elapsed_s": 1.7743,
+            "status": "body-read",
+            "tokens": 64,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 7.1091
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "토스터 빵 부스러기 받침 청소",
+            "elapsed_s": 1.9521,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ce52c92f5c40f544586b": 1,
+              "90a98800f1a1aba6b594": 2,
+              "3b023f7d0658cc4ddac5": 3,
+              "4cffa9cdbceab943b8dd": 4,
+              "f51b335a52a6c47be3f7": 5,
+              "6e39bfa5c6109f9d73bf": 6,
+              "d4445273325bc613b339": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "토스터 빵 부스러기 받침 청소 후기",
+            "elapsed_s": 2.0896,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "f51b335a52a6c47be3f7": 1,
+              "245c85e4d6f0c2667556": 2,
+              "74413fe4d2cdc22bd29c": 3,
+              "ff507931ccfde5991b28": 4,
+              "acba9f063169e4e17612": 5,
+              "90a98800f1a1aba6b594": 6,
+              "bbfe4a90d9a457d53205": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "f51b335a52a6c47be3f7",
+            "packet": "dccdaf6eb7526934",
+            "elapsed_s": 1.7743,
+            "status": "body-read",
+            "tokens": 64,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "ce52c92f5c40f544586b",
+            "packet": "8d8c66cc8557fde7",
+            "elapsed_s": 1.2932,
+            "status": "body-read",
+            "tokens": 874,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 7.1091
+      }
+    }
+  },
+  {
+    "id": "r12",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 2.0678,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "08b7ead8406250b4926b": 1,
+              "9729694f709ad0566b30": 2,
+              "8ff15b2bc7a9634743eb": 3,
+              "63099519736ae2cfece4": 4,
+              "d6be9b65eb619a53bccd": 5,
+              "5d88e0f1bae103951f36": 6,
+              "c85ee160e0f4c15c2b06": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 1.1643,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "95b0f36aff4a8d478840": 1,
+              "5b438ed6815961419728": 2,
+              "93a1680f0c005c6f751d": 3,
+              "21c4f9a762e355caee13": 4,
+              "7f87a5f78390a8f5ced3": 5,
+              "5873d2d483585b10813e": 6,
+              "1065b01759c50d07c9f4": 7,
+              "16fb1653ceea7a48c2be": 8,
+              "f7f66a65c403b94c6971": 9,
+              "7b5fee1d80e621d27157": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5b438ed6815961419728",
+            "packet": "0bf5d622d5db07f1",
+            "elapsed_s": 2.7574,
+            "status": "body-read",
+            "tokens": 498,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "63099519736ae2cfece4",
+            "packet": "3de99b0b9d56ee59",
+            "elapsed_s": 2.4738,
+            "status": "body-read",
+            "tokens": 732,
+            "label": "other",
+            "code": "question"
+          }
+        ],
+        "elapsed_s": 8.4633,
+        "context_chars": 2064,
+        "stop": "open-budget"
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "블렌더 용기 깨짐 부품 교체",
+            "elapsed_s": 1.5214,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "39970f060f710884b0cf": 1,
+              "580702d46806b255c211": 2,
+              "74bda5699301401d7d3e": 3,
+              "0045f07231a70631a1d6": 4,
+              "37c7f865504241aacd11": 5,
+              "7c6b56528166a4fd1980": 6,
+              "8836abddbcd276416975": 7,
+              "457a1de11ca9bf59e2f4": 8,
+              "04fabaff28d2e4dad3c9": 9,
+              "2d11ad7b0fb862761bae": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 1.152,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "39970f060f710884b0cf": 1,
+              "7bb430fbc6d81f9869d9": 2,
+              "979ec82b575cb6d3c7a9": 3,
+              "8f221357599ef1e596fe": 4,
+              "44ef65d371d8b530639b": 5,
+              "ae379781c181f68273a9": 6,
+              "f7f990b8335f91ef9b50": 7,
+              "53ebce5916bb2200060d": 8,
+              "c90662763911ede395d9": 9,
+              "d478887e2ea71f5882d2": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "39970f060f710884b0cf",
+            "packet": "097e0d14b2df661e",
+            "elapsed_s": 4.6952,
+            "status": "body-read",
+            "tokens": 1323,
+            "label": "other",
+            "code": "other-author"
+          },
+          {
+            "doc": "7bb430fbc6d81f9869d9",
+            "packet": "3163a7430c3bbf7c",
+            "elapsed_s": 3.6494,
+            "status": "body-read",
+            "tokens": 1564,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 11.018
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "블렌더 용기 깨짐 부품 교체",
+            "elapsed_s": 2.0785,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6426cc734df65495e82f": 1,
+              "491d73cf7faf652338f7": 2,
+              "eeb28d73ad82ebbc89e8": 3,
+              "0f74cdfc2c28b8ee7772": 4,
+              "5fddee76bf4c7793dc36": 5,
+              "c85ee160e0f4c15c2b06": 6,
+              "55fd64c21c9339f2a602": 7,
+              "0e13978148dc6a9ccb84": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 2.0678,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "08b7ead8406250b4926b": 1,
+              "9729694f709ad0566b30": 2,
+              "8ff15b2bc7a9634743eb": 3,
+              "63099519736ae2cfece4": 4,
+              "d6be9b65eb619a53bccd": 5,
+              "5d88e0f1bae103951f36": 6,
+              "c85ee160e0f4c15c2b06": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6426cc734df65495e82f",
+            "packet": "17ceab888a856dee",
+            "elapsed_s": 1.9548,
+            "status": "body-read",
+            "tokens": 112,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "08b7ead8406250b4926b",
+            "packet": "7e97670759435ca7",
+            "elapsed_s": 1.4452,
+            "status": "body-read",
+            "tokens": 1145,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 7.5463
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "블렌더 용기 깨짐 부품 교체",
+            "elapsed_s": 2.0785,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "6426cc734df65495e82f": 1,
+              "491d73cf7faf652338f7": 2,
+              "eeb28d73ad82ebbc89e8": 3,
+              "0f74cdfc2c28b8ee7772": 4,
+              "5fddee76bf4c7793dc36": 5,
+              "c85ee160e0f4c15c2b06": 6,
+              "55fd64c21c9339f2a602": 7,
+              "0e13978148dc6a9ccb84": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 2.0678,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "08b7ead8406250b4926b": 1,
+              "9729694f709ad0566b30": 2,
+              "8ff15b2bc7a9634743eb": 3,
+              "63099519736ae2cfece4": 4,
+              "d6be9b65eb619a53bccd": 5,
+              "5d88e0f1bae103951f36": 6,
+              "c85ee160e0f4c15c2b06": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "6426cc734df65495e82f",
+            "packet": "17ceab888a856dee",
+            "elapsed_s": 1.9548,
+            "status": "body-read",
+            "tokens": 112,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "08b7ead8406250b4926b",
+            "packet": "7e97670759435ca7",
+            "elapsed_s": 1.4452,
+            "status": "body-read",
+            "tokens": 1145,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 7.5463
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "블렌더 용기 깨짐 부품 교체",
+            "elapsed_s": 0.8973,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "b020af2a299727c9b801": 1,
+              "74cc9a5b8d6e4ebf09e6": 2,
+              "0fc47504b67db0a82611": 3,
+              "3ac918f1eb684d52a649": 4,
+              "30f80ffac8402ec15beb": 5,
+              "2e26e7bfff718e77ce39": 6,
+              "a3133b2601aa0a7fd616": 7,
+              "a8bba5ad7baf632bee03": 8,
+              "92ad322cb6db945e541a": 9,
+              "17af2b7ba40ce4a2901f": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "블렌더 용기 깨짐 부품 교체 후기",
+            "elapsed_s": 0.7943,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "12c2a576cea6e26583ad": 1,
+              "74cc9a5b8d6e4ebf09e6": 2,
+              "b2ce848075402115c7dd": 3,
+              "61614ab33e7fd17849b0": 4,
+              "2e26e7bfff718e77ce39": 5,
+              "a7b704a4bf9d83953d72": 6,
+              "0fc47504b67db0a82611": 7,
+              "ccd21e3d6bc742e57adc": 8,
+              "a3133b2601aa0a7fd616": 9,
+              "17af2b7ba40ce4a2901f": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "b020af2a299727c9b801",
+            "packet": null,
+            "elapsed_s": 4.9908,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "12c2a576cea6e26583ad",
+            "packet": "277ab95cc0f3df4f",
+            "elapsed_s": 4.9713,
+            "status": "body-read",
+            "tokens": 415,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 11.6537
+      }
+    }
+  },
+  {
+    "id": "r13",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 1.7391,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "265fa68c91699c6d80ab": 1,
+              "029e5db240b9275de369": 2,
+              "0870f7136daab37985d8": 3,
+              "3db115db11e2297a8512": 4,
+              "4b8500146a8c0a57f939": 5,
+              "968b6dbe7d2344c37170": 6,
+              "6abb13f1f5d9edd82257": 7,
+              "0c0315490f08154aca63": 8,
+              "68075e5457f74ff03f1a": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 1.3716,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1338c34c5a38e00a6e7c": 1,
+              "2cdc591340b563082717": 2,
+              "3bfa2dfd88ceb28e4ccf": 3,
+              "dbd899bfd494ff15e80a": 4,
+              "b51b3880f0cbfb78faed": 5,
+              "d71c972aeff46947ced6": 6,
+              "8e0c511c1068f919975f": 7,
+              "f8cd5501d49893722f6a": 8,
+              "265fa68c91699c6d80ab": 9,
+              "385bb5cb2c307d103984": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "265fa68c91699c6d80ab",
+            "packet": "759210f3d2e0e605",
+            "elapsed_s": 1.9192,
+            "status": "body-read",
+            "tokens": 2226,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "1338c34c5a38e00a6e7c",
+            "packet": "80efeeb13a96e394",
+            "elapsed_s": 2.3061,
+            "status": "body-read",
+            "tokens": 1800,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 7.336,
+        "context_chars": 5390,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "고양이 화장실 모래 교체 적응",
+            "elapsed_s": 0.8658,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "5e1d991c444e4c2fb466": 1,
+              "36e99c8a8be1f19d3fbe": 2,
+              "42d0abd61f7c677b2f2c": 3,
+              "608fb102a670310990bd": 4,
+              "9eda16c45d09f2afc474": 5,
+              "b22444aa352ae0929d98": 6,
+              "347025739f1c191df015": 7,
+              "cdba19aac0a04b530cdc": 8,
+              "a16d1371f0be0db76597": 9,
+              "d8519172964d95d5db93": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 0.8737,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "ecb3fe8558bc123cef8f": 1,
+              "64ff48f5cb27b7cd723a": 2,
+              "e4f580f90f79341acec3": 3,
+              "d5858d9de39bf594994b": 4,
+              "1b2ca695806c97c62993": 5,
+              "00c51419685eefa915c3": 6,
+              "9eda16c45d09f2afc474": 7,
+              "be892028e7657ead4a38": 8,
+              "42d0abd61f7c677b2f2c": 9,
+              "36e99c8a8be1f19d3fbe": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5e1d991c444e4c2fb466",
+            "packet": null,
+            "elapsed_s": 1.2606,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "ecb3fe8558bc123cef8f",
+            "packet": "5c2750460acec988",
+            "elapsed_s": 3.6793,
+            "status": "body-read",
+            "tokens": 2164,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.6794
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "고양이 화장실 모래 교체 적응",
+            "elapsed_s": 1.8146,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "562434e9912eb7ef6b6a": 1,
+              "5d1b0134b8343052aafd": 2,
+              "6ae9d4e912c20df00ee2": 3,
+              "5c6f2174e5c7cd1324e5": 4,
+              "8eb12b12c67e7849728c": 5,
+              "324dfbef1c0d330bf51f": 6,
+              "febbd9c1e121fadee8ab": 7,
+              "a5c6f95e69b03ec5cdb9": 8,
+              "fe4d8c00211c60a8c3a1": 9,
+              "81eb67776590109dba45": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 1.6848,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "265fa68c91699c6d80ab": 1,
+              "1338c34c5a38e00a6e7c": 2,
+              "f1bd2fa40b79272b774c": 3,
+              "94e17e9c32c78df66354": 4,
+              "1bd4f45e0a526b4e6cd1": 5,
+              "d9ba3b5b016299626364": 6,
+              "f69785f6b7622e6497f9": 7,
+              "b51218aa5849d548ef2d": 8,
+              "8eb12b12c67e7849728c": 9,
+              "945da03d086d8338bd94": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "562434e9912eb7ef6b6a",
+            "packet": null,
+            "elapsed_s": 5.9904,
+            "status": "frame-identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "265fa68c91699c6d80ab",
+            "packet": "759210f3d2e0e605",
+            "elapsed_s": 1.9542,
+            "status": "body-read",
+            "tokens": 2226,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 11.4441
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "고양이 화장실 모래 교체 적응",
+            "elapsed_s": 1.2275,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25a159870181c5c375df": 1,
+              "0870f7136daab37985d8": 2,
+              "1b3ffc264b204377b168": 3,
+              "4b8500146a8c0a57f939": 4,
+              "e58cd9fc683847dd3197": 5,
+              "4ae668aec18de97858f6": 6,
+              "bb362634a3a110f22f00": 7,
+              "dd7f73562ed35dce6ad7": 8,
+              "153f8cff42ac3a095d46": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 1.7391,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "265fa68c91699c6d80ab": 1,
+              "029e5db240b9275de369": 2,
+              "0870f7136daab37985d8": 3,
+              "3db115db11e2297a8512": 4,
+              "4b8500146a8c0a57f939": 5,
+              "968b6dbe7d2344c37170": 6,
+              "6abb13f1f5d9edd82257": 7,
+              "0c0315490f08154aca63": 8,
+              "68075e5457f74ff03f1a": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25a159870181c5c375df",
+            "packet": "2703763d64210b50",
+            "elapsed_s": 1.0173,
+            "status": "body-read",
+            "tokens": 54,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "265fa68c91699c6d80ab",
+            "packet": "759210f3d2e0e605",
+            "elapsed_s": 1.9192,
+            "status": "body-read",
+            "tokens": 2226,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 5.9031
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "고양이 화장실 모래 교체 적응",
+            "elapsed_s": 1.2275,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "25a159870181c5c375df": 1,
+              "0870f7136daab37985d8": 2,
+              "1b3ffc264b204377b168": 3,
+              "4b8500146a8c0a57f939": 4,
+              "e58cd9fc683847dd3197": 5,
+              "4ae668aec18de97858f6": 6,
+              "bb362634a3a110f22f00": 7,
+              "dd7f73562ed35dce6ad7": 8,
+              "153f8cff42ac3a095d46": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "고양이 화장실 모래 교체 적응 후기",
+            "elapsed_s": 1.7391,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "265fa68c91699c6d80ab": 1,
+              "029e5db240b9275de369": 2,
+              "0870f7136daab37985d8": 3,
+              "3db115db11e2297a8512": 4,
+              "4b8500146a8c0a57f939": 5,
+              "968b6dbe7d2344c37170": 6,
+              "6abb13f1f5d9edd82257": 7,
+              "0c0315490f08154aca63": 8,
+              "68075e5457f74ff03f1a": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "25a159870181c5c375df",
+            "packet": "2703763d64210b50",
+            "elapsed_s": 1.0173,
+            "status": "body-read",
+            "tokens": 54,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "265fa68c91699c6d80ab",
+            "packet": "759210f3d2e0e605",
+            "elapsed_s": 1.9192,
+            "status": "body-read",
+            "tokens": 2226,
+            "label": "other",
+            "code": "promotion"
+          }
+        ],
+        "elapsed_s": 5.9031
+      }
+    }
+  },
+  {
+    "id": "r14",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 1.4961,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e07bc22471894c05b309": 1,
+              "56b9990831280da4435f": 2,
+              "2877db7c6cfc3cd8e7a7": 3,
+              "3af551ddf359a80db472": 4,
+              "37b7abd2d08f67328e65": 5,
+              "baed5478108e755ce47c": 6,
+              "1058b417e3272fb713ff": 7,
+              "4cad70bd54bfd3698997": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 1.3499,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5de00c08d1d87de90bfb": 1,
+              "14aac9cd31767fd1f3c9": 2,
+              "495440673cb1e9a1a789": 3,
+              "1fdcabc99d4911df2ba1": 4,
+              "5abac8a256aac0ead2ee": 5,
+              "70871d25a9d645990b8a": 6,
+              "86da78f7099a2d867029": 7,
+              "bf4de2b4f4dd2fabc4cb": 8,
+              "8201c4595d034755086c": 9,
+              "62f53912aca5e0e4c880": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "e07bc22471894c05b309",
+            "packet": "3323f121081bcbd4",
+            "elapsed_s": 1.2593,
+            "status": "body-read",
+            "tokens": 837,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "5de00c08d1d87de90bfb",
+            "packet": "f5200adb467fd0d7",
+            "elapsed_s": 1.6667,
+            "status": "body-read",
+            "tokens": 485,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 5.7719,
+        "context_chars": 1817,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "반려견 밥그릇 높이 조절 사용",
+            "elapsed_s": 0.7971,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "2482869fe6bb7f92a7b3": 1,
+              "3b6b8749707edf45ab4f": 2,
+              "d32ff0cbe09453d3dc85": 3,
+              "58005a7ca48f0355a66a": 4,
+              "a245a56676dbc7fc7c90": 5,
+              "6b82289802186b1f8741": 6,
+              "b710bef4369367286801": 7,
+              "f989671a9e2f5b027bb9": 8,
+              "64ae8a0486ad11832043": 9,
+              "3de194491fb9a21ac6ca": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 0.7629,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "58005a7ca48f0355a66a": 1,
+              "2482869fe6bb7f92a7b3": 2,
+              "f989671a9e2f5b027bb9": 3,
+              "397565ba2d3294955a1b": 4,
+              "64ae8a0486ad11832043": 5,
+              "a6accaee1476251c9988": 6,
+              "3b6b8749707edf45ab4f": 7,
+              "7214ad86dcf9af8b3473": 8,
+              "a245a56676dbc7fc7c90": 9,
+              "b710bef4369367286801": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2482869fe6bb7f92a7b3",
+            "packet": "034bea5fd4e72f65",
+            "elapsed_s": 2.8361,
+            "status": "body-read",
+            "tokens": 1687,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "58005a7ca48f0355a66a",
+            "packet": "a089115e6593d5d4",
+            "elapsed_s": 1.2351,
+            "status": "body-read",
+            "tokens": 1351,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.6311
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "반려견 밥그릇 높이 조절 사용",
+            "elapsed_s": 2.4943,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a6bff52e81f1cbad4932": 1,
+              "56b9990831280da4435f": 2,
+              "f93fb09ecfbaa973aaaa": 3,
+              "0f74477a0b45f085a057": 4,
+              "73e7b4aef8202bf0e386": 5,
+              "ec623b91a467f9cc694b": 6,
+              "02283065f295ab0ada4e": 7,
+              "fd706f70de9b52e7aeb9": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 1.4961,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e07bc22471894c05b309": 1,
+              "56b9990831280da4435f": 2,
+              "2877db7c6cfc3cd8e7a7": 3,
+              "3af551ddf359a80db472": 4,
+              "37b7abd2d08f67328e65": 5,
+              "baed5478108e755ce47c": 6,
+              "1058b417e3272fb713ff": 7,
+              "4cad70bd54bfd3698997": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a6bff52e81f1cbad4932",
+            "packet": "528cdce23ec4cf9f",
+            "elapsed_s": 1.3131,
+            "status": "body-read",
+            "tokens": 113,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "e07bc22471894c05b309",
+            "packet": "3323f121081bcbd4",
+            "elapsed_s": 1.2593,
+            "status": "body-read",
+            "tokens": 837,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 6.5627
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "반려견 밥그릇 높이 조절 사용",
+            "elapsed_s": 2.4943,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a6bff52e81f1cbad4932": 1,
+              "56b9990831280da4435f": 2,
+              "f93fb09ecfbaa973aaaa": 3,
+              "0f74477a0b45f085a057": 4,
+              "73e7b4aef8202bf0e386": 5,
+              "ec623b91a467f9cc694b": 6,
+              "02283065f295ab0ada4e": 7,
+              "fd706f70de9b52e7aeb9": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 1.4961,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "e07bc22471894c05b309": 1,
+              "56b9990831280da4435f": 2,
+              "2877db7c6cfc3cd8e7a7": 3,
+              "3af551ddf359a80db472": 4,
+              "37b7abd2d08f67328e65": 5,
+              "baed5478108e755ce47c": 6,
+              "1058b417e3272fb713ff": 7,
+              "4cad70bd54bfd3698997": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a6bff52e81f1cbad4932",
+            "packet": "528cdce23ec4cf9f",
+            "elapsed_s": 1.3131,
+            "status": "body-read",
+            "tokens": 113,
+            "label": "other",
+            "code": "unclear"
+          },
+          {
+            "doc": "e07bc22471894c05b309",
+            "packet": "3323f121081bcbd4",
+            "elapsed_s": 1.2593,
+            "status": "body-read",
+            "tokens": 837,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 6.5627
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "반려견 밥그릇 높이 조절 사용",
+            "elapsed_s": 1.646,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "7150c0c7b2f272ec5aa1": 1,
+              "70871d25a9d645990b8a": 2,
+              "86da78f7099a2d867029": 3,
+              "291192b55a255d4c7489": 4,
+              "83de0187658690565a7c": 5,
+              "70b02777b98a5ec542cc": 6,
+              "92174142bce5625bdd8c": 7,
+              "0b328cf3eb1d26230331": 8,
+              "819fea63f627b7fdffed": 9,
+              "3cfc470001ded637046d": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "반려견 밥그릇 높이 조절 사용 후기",
+            "elapsed_s": 1.4175,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "70b02777b98a5ec542cc": 1,
+              "92174142bce5625bdd8c": 2,
+              "39e6aaccac07c76f592e": 3,
+              "819fea63f627b7fdffed": 4,
+              "906bfac6f975a6cb2f65": 5,
+              "3c4e18852433077ac9de": 6,
+              "454615e0af7953cd4422": 7,
+              "3b18d2597203b7866587": 8,
+              "2ced5f6db3498200b2b3": 9,
+              "c5b52046df0f852dc910": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "7150c0c7b2f272ec5aa1",
+            "packet": "ee93792c46e11071",
+            "elapsed_s": 1.93,
+            "status": "body-read",
+            "tokens": 1252,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "70b02777b98a5ec542cc",
+            "packet": null,
+            "elapsed_s": 1.2964,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 6.2899
+      }
+    }
+  },
+  {
+    "id": "r15",
+    "arms": {
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 2.0512,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "525f59420a3d926f110c": 1,
+              "862cc90670bb94719a2b": 2,
+              "bdce6b07b1557b9490ef": 3,
+              "6c13cecd9070f25449ce": 4,
+              "2c3c7a5d7a58d41d35c1": 5,
+              "5370d5e37c67d9657ccb": 6,
+              "1cdf4186a2a9add00cdc": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 1.1156,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "8635240dc1f2bacea2fa": 1,
+              "03db66268674195bbc30": 2,
+              "3520be3cfa196bad4eb8": 3,
+              "a1046002e99c9bd92a41": 4,
+              "ccb87ca6cff48aa3fea6": 5,
+              "c984c7574f4ea354b5ba": 6,
+              "6742a15386d209879816": 7,
+              "4b30491425384530d812": 8,
+              "6d0dc0c51cf7cf69b1c8": 9,
+              "dad91fd21ab28a638612": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "525f59420a3d926f110c",
+            "packet": "554eaa65f01145ae",
+            "elapsed_s": 1.7107,
+            "status": "body-read",
+            "tokens": 1295,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "8635240dc1f2bacea2fa",
+            "packet": "f06239226f593346",
+            "elapsed_s": 1.364,
+            "status": "body-read",
+            "tokens": 390,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 6.2415,
+        "context_chars": 2122,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "허브 로즈마리 가지치기 새순",
+            "elapsed_s": 1.2664,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "64f1ae03b2dac9b63139": 1,
+              "6c13cecd9070f25449ce": 2,
+              "d243a4a62df769a40298": 3,
+              "2f03ebb9f6185538c111": 4,
+              "2c3c7a5d7a58d41d35c1": 5,
+              "bef97de7b793d215eac0": 6,
+              "f5f6610e4d7dfac1b730": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 2.0512,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "525f59420a3d926f110c": 1,
+              "862cc90670bb94719a2b": 2,
+              "bdce6b07b1557b9490ef": 3,
+              "6c13cecd9070f25449ce": 4,
+              "2c3c7a5d7a58d41d35c1": 5,
+              "5370d5e37c67d9657ccb": 6,
+              "1cdf4186a2a9add00cdc": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "64f1ae03b2dac9b63139",
+            "packet": "1afb5df227f4599e",
+            "elapsed_s": 2.2086,
+            "status": "body-read",
+            "tokens": 1550,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "525f59420a3d926f110c",
+            "packet": "554eaa65f01145ae",
+            "elapsed_s": 1.7107,
+            "status": "body-read",
+            "tokens": 1295,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.237
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "허브 로즈마리 가지치기 새순",
+            "elapsed_s": 0.8357,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "92f3518dc236d25608b2": 1,
+              "b70583d31ef16a92c3b8": 2,
+              "06c11d93ffe1f284b1fa": 3,
+              "b513b3c92ba49cbe0efa": 4,
+              "f01f384320331f1eb646": 5,
+              "5c7c0fe20774224f7971": 6,
+              "23d1a03d0cc5901b8c62": 7,
+              "4eaa96810879933aeeb9": 8,
+              "4d65cabbae16818ddf3d": 9,
+              "83cb5ce96e6b8734319a": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 0.7907,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "92f3518dc236d25608b2": 1,
+              "b98f0dcb4215de400da8": 2,
+              "b70583d31ef16a92c3b8": 3,
+              "ed7726fc194127da997f": 4,
+              "f000e05a4cc9fb53ac54": 5,
+              "f01f384320331f1eb646": 6,
+              "6aec0cb6c2ff8f4c8fe6": 7,
+              "a5bccfc4f0d9df607850": 8,
+              "a91cbcc13d6416926066": 9,
+              "83cb5ce96e6b8734319a": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "92f3518dc236d25608b2",
+            "packet": "aa384ddf5571fd7a",
+            "elapsed_s": 1.2193,
+            "status": "body-read",
+            "tokens": 1029,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "b98f0dcb4215de400da8",
+            "packet": "500e1e3f934691be",
+            "elapsed_s": 1.0934,
+            "status": "body-read",
+            "tokens": 3310,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 3.9391
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "허브 로즈마리 가지치기 새순",
+            "elapsed_s": 1.2664,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "64f1ae03b2dac9b63139": 1,
+              "6c13cecd9070f25449ce": 2,
+              "d243a4a62df769a40298": 3,
+              "2f03ebb9f6185538c111": 4,
+              "2c3c7a5d7a58d41d35c1": 5,
+              "bef97de7b793d215eac0": 6,
+              "f5f6610e4d7dfac1b730": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 2.0512,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "525f59420a3d926f110c": 1,
+              "862cc90670bb94719a2b": 2,
+              "bdce6b07b1557b9490ef": 3,
+              "6c13cecd9070f25449ce": 4,
+              "2c3c7a5d7a58d41d35c1": 5,
+              "5370d5e37c67d9657ccb": 6,
+              "1cdf4186a2a9add00cdc": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "64f1ae03b2dac9b63139",
+            "packet": "1afb5df227f4599e",
+            "elapsed_s": 2.2086,
+            "status": "body-read",
+            "tokens": 1550,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "525f59420a3d926f110c",
+            "packet": "554eaa65f01145ae",
+            "elapsed_s": 1.7107,
+            "status": "body-read",
+            "tokens": 1295,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.237
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "허브 로즈마리 가지치기 새순",
+            "elapsed_s": 1.4845,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "db6c3d77c449b87bf9f6": 1,
+              "c1e171d746b21bf496ef": 2,
+              "5335a9c54a8269a988fb": 3,
+              "63f4cc91c4d629bfaf7e": 4,
+              "909153134c8eee29d668": 5,
+              "35b6dc660385b07ff6a6": 6,
+              "813eee45305636454a23": 7,
+              "63b01902934102ed74ec": 8,
+              "1879523e86ab1bee6531": 9,
+              "486381d7f421ad18ad14": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "허브 로즈마리 가지치기 새순 후기",
+            "elapsed_s": 1.1778,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0838ccc1865ac73a6778": 1,
+              "47dce76d1997a72e4243": 2,
+              "a6a8ba93cb52588f7b46": 3,
+              "d27a443f6f2b329b503d": 4,
+              "7491860d2399c7e6f6fc": 5,
+              "2b43f09e711e1a30f971": 6,
+              "637a07ee1ab74afb0464": 7,
+              "c75f14981a3040dc8e5e": 8,
+              "7719cb88d44ea00a396d": 9,
+              "a0d8b28ecb85444e5d72": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "db6c3d77c449b87bf9f6",
+            "packet": "b654d80e001c98f1",
+            "elapsed_s": 1.5879,
+            "status": "body-read",
+            "tokens": 1481,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "0838ccc1865ac73a6778",
+            "packet": "0b3e9b116ef935d4",
+            "elapsed_s": 1.7528,
+            "status": "body-read",
+            "tokens": 1097,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.0031
+      }
+    }
+  },
+  {
+    "id": "r16",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "화분 분갈이 흙 배수 확인",
+            "elapsed_s": 0.7683,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "5dd519a996ac1638bfd0": 1,
+              "f7382e53f00eda27c5ec": 2,
+              "10eb52ccc6435d3b1d36": 4,
+              "d4e4275c3d27858599e2": 5,
+              "8865ce3f09cc16549af8": 6,
+              "bb8262dc52e559ba9f04": 7,
+              "7b50a5bf33280af32786": 8,
+              "555007b25621b73bf4cd": 9,
+              "b0fbbc3bf303b56cce5d": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 0.8177,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "5dd519a996ac1638bfd0": 1,
+              "58af70f3c79283d591e1": 2,
+              "1c7e2ec0f41eca19b8f2": 3,
+              "bb8262dc52e559ba9f04": 4,
+              "8865ce3f09cc16549af8": 5,
+              "f7382e53f00eda27c5ec": 6,
+              "555007b25621b73bf4cd": 7,
+              "a481765d3d5c47601179": 8,
+              "10eb52ccc6435d3b1d36": 9,
+              "75db5c313af9b89efdde": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5dd519a996ac1638bfd0",
+            "packet": "02130ff1f01ba9e0",
+            "elapsed_s": 1.6887,
+            "status": "body-read",
+            "tokens": 2332,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "58af70f3c79283d591e1",
+            "packet": "72250b9e73479192",
+            "elapsed_s": 1.5334,
+            "status": "body-read",
+            "tokens": 1694,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 4.8081
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 2.0672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5bbf13049d09284bef39": 1,
+              "4ea4dd50be2b80a844e2": 2,
+              "81c60f60650f82d68315": 3,
+              "5c159b33c818d5a26afb": 4,
+              "d1032fd01a4facf0593d": 5,
+              "26ebb5473655484a5f4d": 6,
+              "2caef53e8b9dc132304b": 7
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 1.4357,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "aa37c154cb16c3041daa": 1,
+              "fce6842bc5ee39370c57": 2,
+              "8f8ccb070964222c933d": 3,
+              "e93b229bf894db7e59a2": 4,
+              "4e76fb0110f260e24e2c": 5,
+              "18733003b37613376877": 6,
+              "747be32a0e58efa1d764": 7,
+              "681323e41433ac0d8bf0": 8,
+              "ed9bffa4b9f5f1c0db2b": 9,
+              "f58467666ef09d622e28": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5bbf13049d09284bef39",
+            "packet": "5dbc1036c9f956d9",
+            "elapsed_s": 2.3808,
+            "status": "body-read",
+            "tokens": 951,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "aa37c154cb16c3041daa",
+            "packet": "d9fec2b3911fb765",
+            "elapsed_s": 2.1711,
+            "status": "body-read",
+            "tokens": 1774,
+            "label": "other",
+            "code": "missing-outcome"
+          }
+        ],
+        "elapsed_s": 8.0547,
+        "context_chars": 3812,
+        "stop": "open-budget"
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "화분 분갈이 흙 배수 확인",
+            "elapsed_s": 2.1657,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a481765d3d5c47601179": 1,
+              "d1032fd01a4facf0593d": 2,
+              "615e1b33433557ce6854": 3,
+              "81c60f60650f82d68315": 4,
+              "18124a2744c13b25b464": 5,
+              "d7d05d9f921b298bc694": 6,
+              "c20689920687df9beb59": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 2.0672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5bbf13049d09284bef39": 1,
+              "4ea4dd50be2b80a844e2": 2,
+              "81c60f60650f82d68315": 3,
+              "5c159b33c818d5a26afb": 4,
+              "d1032fd01a4facf0593d": 5,
+              "26ebb5473655484a5f4d": 6,
+              "2caef53e8b9dc132304b": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a481765d3d5c47601179",
+            "packet": "db2e5a07bb09d05a",
+            "elapsed_s": 1.4397,
+            "status": "body-read",
+            "tokens": 1460,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "5bbf13049d09284bef39",
+            "packet": "5dbc1036c9f956d9",
+            "elapsed_s": 2.3808,
+            "status": "body-read",
+            "tokens": 951,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 8.0534
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "화분 분갈이 흙 배수 확인",
+            "elapsed_s": 2.1657,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "a481765d3d5c47601179": 1,
+              "d1032fd01a4facf0593d": 2,
+              "615e1b33433557ce6854": 3,
+              "81c60f60650f82d68315": 4,
+              "18124a2744c13b25b464": 5,
+              "d7d05d9f921b298bc694": 6,
+              "c20689920687df9beb59": 7
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 2.0672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5bbf13049d09284bef39": 1,
+              "4ea4dd50be2b80a844e2": 2,
+              "81c60f60650f82d68315": 3,
+              "5c159b33c818d5a26afb": 4,
+              "d1032fd01a4facf0593d": 5,
+              "26ebb5473655484a5f4d": 6,
+              "2caef53e8b9dc132304b": 7
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "a481765d3d5c47601179",
+            "packet": "db2e5a07bb09d05a",
+            "elapsed_s": 1.4397,
+            "status": "body-read",
+            "tokens": 1460,
+            "label": "other",
+            "code": "missing-outcome"
+          },
+          {
+            "doc": "5bbf13049d09284bef39",
+            "packet": "5dbc1036c9f956d9",
+            "elapsed_s": 2.3808,
+            "status": "body-read",
+            "tokens": 951,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 8.0534
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "화분 분갈이 흙 배수 확인",
+            "elapsed_s": 2.0871,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2ac7a9995643524354a2": 1,
+              "ef3a2575e2d7fb53fba7": 2,
+              "56074851173df661b4b7": 3,
+              "f9263d33dbb12da6fed2": 4,
+              "d777473a6da3117225b6": 5,
+              "fdd1e3e37b05bfcd450c": 6,
+              "7147c8f8e4b47d91e5c9": 7,
+              "fbb8bd86ddc312c7312b": 8,
+              "4c3d47f8ae3537416889": 9,
+              "a0b0ca9de27bab14dba9": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "화분 분갈이 흙 배수 확인 후기",
+            "elapsed_s": 1.7484,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5c159b33c818d5a26afb": 1,
+              "cac8122e4f9a5c1f9498": 2,
+              "1c0d517b6739725c82d7": 3,
+              "681323e41433ac0d8bf0": 4,
+              "0256efa2733473297f19": 5,
+              "fdd1e3e37b05bfcd450c": 6,
+              "032802054c8f94356bc9": 7,
+              "fbb8bd86ddc312c7312b": 8,
+              "4c3d47f8ae3537416889": 9,
+              "5aea150fd555fdd76d7d": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2ac7a9995643524354a2",
+            "packet": "6b1d3ed10d11af16",
+            "elapsed_s": 1.8157,
+            "status": "body-read",
+            "tokens": 2127,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "5c159b33c818d5a26afb",
+            "packet": "308d99ced7d1452a",
+            "elapsed_s": 1.957,
+            "status": "body-read",
+            "tokens": 647,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.6083
+      }
+    }
+  },
+  {
+    "id": "r17",
+    "arms": {
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "도자기 전시 예약 취소 환불",
+            "elapsed_s": 1.672,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "5b0bcd15e44770ca2de1": 1,
+              "2a9722cc79070336f12b": 2,
+              "c23f0ff4237b4a0e6082": 3,
+              "749f374e724b65e59324": 4,
+              "4214e6c8759c1c80ee6b": 5,
+              "4e5b1a754bb622974936": 6,
+              "bd699a198324f4ffc9a6": 7,
+              "c8b3581d4e818a5ebed1": 8,
+              "62279ca9f712c6075c47": 9,
+              "fe420caef0b1c194ea19": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 1.3717,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1da26d2188f5a371fe1b": 1,
+              "5b0bcd15e44770ca2de1": 2,
+              "baad1d50dbaedd1b3e24": 3,
+              "cf4db486f59b4f1bd9e8": 4,
+              "c23f0ff4237b4a0e6082": 5,
+              "93e387548a3756d9b8a2": 6,
+              "5f04df9d4ce0a3cdee85": 7,
+              "0a38f0989b9c73cf4f9e": 8,
+              "62279ca9f712c6075c47": 9,
+              "8bc24eb182d65fa83a1f": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "5b0bcd15e44770ca2de1",
+            "packet": "3e24ee04ede37928",
+            "elapsed_s": 1.5424,
+            "status": "body-read",
+            "tokens": 612,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "1da26d2188f5a371fe1b",
+            "packet": "0929344533212f2e",
+            "elapsed_s": 2.0076,
+            "status": "body-read",
+            "tokens": 1682,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.5937
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "도자기 전시 예약 취소 환불",
+            "elapsed_s": 0.7644,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "dd82f4588628b176c1b3": 1,
+              "cfd451da4dd5afe97efa": 2,
+              "3581ab5c196701c2094c": 3,
+              "c00c0b7aac1a1bf18ae4": 4,
+              "950e4bee1e2640c648ba": 5,
+              "c7627c4617fa9617f587": 6,
+              "5d100835d681971e22dc": 7,
+              "4bf22992f0c50cd6191a": 8,
+              "f8a62ce403780ec7a944": 9,
+              "8cea68982b6e8e74b47f": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 0.8078,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "cfd451da4dd5afe97efa": 1,
+              "3581ab5c196701c2094c": 2,
+              "4d2952edefd85af5eb00": 3,
+              "4bf22992f0c50cd6191a": 4,
+              "950e4bee1e2640c648ba": 5,
+              "bf483a19d1d73d83cdda": 6,
+              "f7085c8c0f631ae81145": 7,
+              "87a4394467ff480b7ad6": 8,
+              "7fd36d660c9e7c215912": 9,
+              "81f84dcc4fb3efa88281": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "dd82f4588628b176c1b3",
+            "packet": null,
+            "elapsed_s": 15.3378,
+            "status": "navigation-or-render-error",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "cfd451da4dd5afe97efa",
+            "packet": null,
+            "elapsed_s": 1.1518,
+            "status": "identity-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 18.0619
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 1.376,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c4e145f912a573930a4": 1,
+              "183419eb0233d66e2d26": 2,
+              "8336e89baa66c778ae9b": 3,
+              "6160eb1a5d556a840574": 4,
+              "8c9b1d5094bfbaae7636": 5,
+              "bf2526a58fa249435ae0": 6,
+              "4ef8a46b0381a0903663": 7,
+              "07f2a40c850947125261": 8
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 1.2055,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "d15688ca1f0caab94281": 1,
+              "5aea9e1835c4232f5f70": 2,
+              "49153ca873b4a2bdee86": 3,
+              "b28769c6d72d67419177": 4,
+              "e02bb9e142921b667da7": 5,
+              "fba34f12992d32b899df": 6,
+              "1da26d2188f5a371fe1b": 7,
+              "1dbc247d56f680a00560": 8,
+              "44b7a69386c875aef32b": 9,
+              "9a7505cb82ba5a87f7aa": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3c4e145f912a573930a4",
+            "packet": "b59fd7845ab4f2e5",
+            "elapsed_s": 1.0188,
+            "status": "body-read",
+            "tokens": 1600,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "d15688ca1f0caab94281",
+            "packet": "71cc9e18eba7a1a3",
+            "elapsed_s": 1.9008,
+            "status": "body-read",
+            "tokens": 1947,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 5.501,
+        "context_chars": 5193,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도자기 전시 예약 취소 환불",
+            "elapsed_s": 1.1428,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c4e145f912a573930a4": 1,
+              "63de951f5935ec65f544": 2,
+              "96190e2df5bd8dd3b894": 3,
+              "2a9722cc79070336f12b": 4,
+              "8c9b1d5094bfbaae7636": 5,
+              "fdbd83f66256d95cd2e3": 6,
+              "53ac3cbd5f8a70dd052a": 7,
+              "da9320ecd149d872448d": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 1.376,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c4e145f912a573930a4": 1,
+              "183419eb0233d66e2d26": 2,
+              "8336e89baa66c778ae9b": 3,
+              "6160eb1a5d556a840574": 4,
+              "8c9b1d5094bfbaae7636": 5,
+              "bf2526a58fa249435ae0": 6,
+              "4ef8a46b0381a0903663": 7,
+              "07f2a40c850947125261": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3c4e145f912a573930a4",
+            "packet": "b59fd7845ab4f2e5",
+            "elapsed_s": 1.0188,
+            "status": "body-read",
+            "tokens": 1600,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "183419eb0233d66e2d26",
+            "packet": null,
+            "elapsed_s": 6.7099,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 10.2475
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "도자기 전시 예약 취소 환불",
+            "elapsed_s": 1.1428,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c4e145f912a573930a4": 1,
+              "63de951f5935ec65f544": 2,
+              "96190e2df5bd8dd3b894": 3,
+              "2a9722cc79070336f12b": 4,
+              "8c9b1d5094bfbaae7636": 5,
+              "fdbd83f66256d95cd2e3": 6,
+              "53ac3cbd5f8a70dd052a": 7,
+              "da9320ecd149d872448d": 8
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "도자기 전시 예약 취소 환불 후기",
+            "elapsed_s": 1.376,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "3c4e145f912a573930a4": 1,
+              "183419eb0233d66e2d26": 2,
+              "8336e89baa66c778ae9b": 3,
+              "6160eb1a5d556a840574": 4,
+              "8c9b1d5094bfbaae7636": 5,
+              "bf2526a58fa249435ae0": 6,
+              "4ef8a46b0381a0903663": 7,
+              "07f2a40c850947125261": 8
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "3c4e145f912a573930a4",
+            "packet": "b59fd7845ab4f2e5",
+            "elapsed_s": 1.0188,
+            "status": "body-read",
+            "tokens": 1600,
+            "label": "other",
+            "code": "promotion"
+          },
+          {
+            "doc": "63de951f5935ec65f544",
+            "packet": "887c183ddb61d05b",
+            "elapsed_s": 5.3638,
+            "status": "body-read",
+            "tokens": 933,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 8.9014
+      }
+    }
+  },
+  {
+    "id": "r18",
+    "arms": {
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "야외 영화 상영 예약 입장",
+            "elapsed_s": 1.0126,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "da6174d532988051a30d": 1,
+              "e24e827c6ee8ec418850": 2,
+              "dfa6b64ed5cdc8226093": 3,
+              "c672ec7a403c9972fccc": 4,
+              "a4dbb4cefbef86d4500c": 5,
+              "54a23b72b542a70a21ed": 6,
+              "b909356b3b63a8b22ea9": 7,
+              "302cad560f9b8e6d5e75": 8,
+              "2046b7fdd6bb823b9cf0": 9,
+              "c965b8c1141ae247bf80": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 0.7186,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "c672ec7a403c9972fccc": 1,
+              "c0825ccfa0d3088f4ed3": 2,
+              "bb9012e91f3ef337d50c": 3,
+              "3637b232d500dc83335f": 4,
+              "23e0cf67f3d3de898049": 5,
+              "54a23b72b542a70a21ed": 6,
+              "b909356b3b63a8b22ea9": 7,
+              "dfa6b64ed5cdc8226093": 8,
+              "5d7c43f0826bfd993744": 9,
+              "d46b7e90c09e3fd717b0": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "da6174d532988051a30d",
+            "packet": "b50c2d5604484a43",
+            "elapsed_s": 13.5226,
+            "status": "body-read",
+            "tokens": 1215,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "c672ec7a403c9972fccc",
+            "packet": null,
+            "elapsed_s": 5.745,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          }
+        ],
+        "elapsed_s": 20.9988
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "야외 영화 상영 예약 입장",
+            "elapsed_s": 1.6968,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ae0f936be8f55eeae33d": 1,
+              "2d27306b2fdb66055c7c": 2,
+              "2246cbd3fbf02534e3c5": 3,
+              "e9524a8e29f4466df92f": 4,
+              "20f28908034d377f6424": 5,
+              "12f00703c3f2150f3b48": 6,
+              "a79531d07facf5d7f058": 7,
+              "26c5f2b7d36c587b6ac7": 8,
+              "0c19748455cb57970362": 9,
+              "334ed7c1d9a4e7dac339": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 1.5145,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "8944aa3c997fc017293e": 1,
+              "3a0a5b58c1d8c008973f": 2,
+              "e1de8022c9225be023ea": 3,
+              "ae0f936be8f55eeae33d": 4,
+              "2e19b7ccf8708e021969": 5,
+              "e9524a8e29f4466df92f": 6,
+              "a79531d07facf5d7f058": 7,
+              "23c1b438dec04f401fe0": 8,
+              "4786dabeca000012c2d9": 9,
+              "f7d559646455b3700e66": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ae0f936be8f55eeae33d",
+            "packet": "260a28ef7727fa7c",
+            "elapsed_s": 1.6426,
+            "status": "body-read",
+            "tokens": 1716,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "8944aa3c997fc017293e",
+            "packet": "3706820f182ee1d6",
+            "elapsed_s": 1.7736,
+            "status": "body-read",
+            "tokens": 1655,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 6.6275
+      },
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "야외 영화 상영 예약 입장",
+            "elapsed_s": 1.3967,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2d822cd907f0c16a27ba": 1,
+              "12f00703c3f2150f3b48": 2,
+              "0349920f3c1b4e0960c3": 3,
+              "64117e8b72fe87f7ea83": 4,
+              "d9f2bb369d9b55532b62": 5,
+              "9f5de5f65f4d59ca0d07": 6,
+              "e821758811058d4467f1": 7,
+              "dbaea3f247fab023893c": 8,
+              "b8b2b9c0cae6e146aa84": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 1.2888,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4cbcc2d0fdfad92c2d2d": 1,
+              "3e2433bef5cb0d149285": 2,
+              "46c51de3e03194b7eda2": 3,
+              "ceb020717e119a71072a": 4,
+              "c2b83fe13d34e2105514": 5,
+              "5b07ec9512b0fce911cf": 6,
+              "0349920f3c1b4e0960c3": 7,
+              "e9f4d0c8f4f0a3e7dce9": 8,
+              "485e65b89c2bb548b78e": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2d822cd907f0c16a27ba",
+            "packet": "85335929c9352c62",
+            "elapsed_s": 1.3608,
+            "status": "body-read",
+            "tokens": 1576,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "4cbcc2d0fdfad92c2d2d",
+            "packet": "8360d92f013d057b",
+            "elapsed_s": 1.0652,
+            "status": "body-read",
+            "tokens": 1332,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.1115
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 1.2888,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4cbcc2d0fdfad92c2d2d": 1,
+              "3e2433bef5cb0d149285": 2,
+              "46c51de3e03194b7eda2": 3,
+              "ceb020717e119a71072a": 4,
+              "c2b83fe13d34e2105514": 5,
+              "5b07ec9512b0fce911cf": 6,
+              "0349920f3c1b4e0960c3": 7,
+              "e9f4d0c8f4f0a3e7dce9": 8,
+              "485e65b89c2bb548b78e": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 1.3274,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "ae0f936be8f55eeae33d": 1,
+              "6e1c58d4e518d6511b00": 2,
+              "7dee08c798f9372e5021": 3,
+              "952220f08d814f38e072": 4,
+              "5de9eb79d25266cd0ddd": 5,
+              "e3fbad3a0274c532eaaa": 6,
+              "739f19c5e12317a8b6ea": 7,
+              "a3cdcf01648f54b19a37": 8,
+              "ce2ba6310b1966b6ea04": 9,
+              "2724f7405c5259e2dd08": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "ae0f936be8f55eeae33d",
+            "packet": "260a28ef7727fa7c",
+            "elapsed_s": 1.6426,
+            "status": "body-read",
+            "tokens": 1716,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "4cbcc2d0fdfad92c2d2d",
+            "packet": "8360d92f013d057b",
+            "elapsed_s": 1.0652,
+            "status": "body-read",
+            "tokens": 1332,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.324,
+        "context_chars": 4226,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "야외 영화 상영 예약 입장",
+            "elapsed_s": 1.3967,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2d822cd907f0c16a27ba": 1,
+              "12f00703c3f2150f3b48": 2,
+              "0349920f3c1b4e0960c3": 3,
+              "64117e8b72fe87f7ea83": 4,
+              "d9f2bb369d9b55532b62": 5,
+              "9f5de5f65f4d59ca0d07": 6,
+              "e821758811058d4467f1": 7,
+              "dbaea3f247fab023893c": 8,
+              "b8b2b9c0cae6e146aa84": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "야외 영화 상영 예약 입장 후기",
+            "elapsed_s": 1.2888,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4cbcc2d0fdfad92c2d2d": 1,
+              "3e2433bef5cb0d149285": 2,
+              "46c51de3e03194b7eda2": 3,
+              "ceb020717e119a71072a": 4,
+              "c2b83fe13d34e2105514": 5,
+              "5b07ec9512b0fce911cf": 6,
+              "0349920f3c1b4e0960c3": 7,
+              "e9f4d0c8f4f0a3e7dce9": 8,
+              "485e65b89c2bb548b78e": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2d822cd907f0c16a27ba",
+            "packet": "85335929c9352c62",
+            "elapsed_s": 1.3608,
+            "status": "body-read",
+            "tokens": 1576,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "4cbcc2d0fdfad92c2d2d",
+            "packet": "8360d92f013d057b",
+            "elapsed_s": 1.0652,
+            "status": "body-read",
+            "tokens": 1332,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 5.1115
+      }
+    }
+  },
+  {
+    "id": "r19",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "실내 암벽장 일일권 구매 이용",
+            "elapsed_s": 1.4717,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4b388a8e17f0ca73b581": 1,
+              "49effc470b7febe67d76": 2,
+              "39e5fd4014ae0816bc6d": 3,
+              "e01725bf668324be9c8d": 4,
+              "869cf89fe26910e953e4": 5,
+              "41bc474ed2adf8ba9e09": 6,
+              "bc47f0c040ed1a251c3d": 7,
+              "60b4e3608827ab44d72d": 8,
+              "9cb5837549540b5e2f11": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 1.9411,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1bfe87fe9e4818098c06": 1,
+              "a7ae2632fb06db51d42a": 2,
+              "fc43c47a6052370283dd": 3,
+              "2a4c97c5683d93187120": 4,
+              "45c4e46cc081c762164b": 5,
+              "689dc10587aa3109637a": 6,
+              "da7f69807b50cc46f763": 7,
+              "1b5ceae5c22242a23ebb": 8,
+              "fac520b396660a269fb1": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4b388a8e17f0ca73b581",
+            "packet": "fce034470cc9de5b",
+            "elapsed_s": 1.4045,
+            "status": "body-read",
+            "tokens": 2529,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "1bfe87fe9e4818098c06",
+            "packet": "968db81da4933a21",
+            "elapsed_s": 5.1119,
+            "status": "body-read",
+            "tokens": 1755,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 9.9293
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "실내 암벽장 일일권 구매 이용",
+            "elapsed_s": 1.4717,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "4b388a8e17f0ca73b581": 1,
+              "49effc470b7febe67d76": 2,
+              "39e5fd4014ae0816bc6d": 3,
+              "e01725bf668324be9c8d": 4,
+              "869cf89fe26910e953e4": 5,
+              "41bc474ed2adf8ba9e09": 6,
+              "bc47f0c040ed1a251c3d": 7,
+              "60b4e3608827ab44d72d": 8,
+              "9cb5837549540b5e2f11": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 1.9411,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1bfe87fe9e4818098c06": 1,
+              "a7ae2632fb06db51d42a": 2,
+              "fc43c47a6052370283dd": 3,
+              "2a4c97c5683d93187120": 4,
+              "45c4e46cc081c762164b": 5,
+              "689dc10587aa3109637a": 6,
+              "da7f69807b50cc46f763": 7,
+              "1b5ceae5c22242a23ebb": 8,
+              "fac520b396660a269fb1": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "4b388a8e17f0ca73b581",
+            "packet": "fce034470cc9de5b",
+            "elapsed_s": 1.4045,
+            "status": "body-read",
+            "tokens": 2529,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "1bfe87fe9e4818098c06",
+            "packet": "968db81da4933a21",
+            "elapsed_s": 5.1119,
+            "status": "body-read",
+            "tokens": 1755,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 9.9293
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 1.9411,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1bfe87fe9e4818098c06": 1,
+              "a7ae2632fb06db51d42a": 2,
+              "fc43c47a6052370283dd": 3,
+              "2a4c97c5683d93187120": 4,
+              "45c4e46cc081c762164b": 5,
+              "689dc10587aa3109637a": 6,
+              "da7f69807b50cc46f763": 7,
+              "1b5ceae5c22242a23ebb": 8,
+              "fac520b396660a269fb1": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 1.973,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "173752d10f1da6d54eec": 1,
+              "f55406af58babbcf162e": 2,
+              "23daf4cf2ecb098b7346": 3,
+              "dc1b1df731b8e3816c9a": 4,
+              "c2d301aa943618a678d9": 5,
+              "12cad3e46db156adc82a": 6,
+              "1e48bd96eb8ff8ee0fd8": 7,
+              "90b846d07a7d7ef0356a": 8,
+              "818fbf5a87ee258b9dfd": 9,
+              "d48d9c5d74fdcfd5e331": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "1bfe87fe9e4818098c06",
+            "packet": "968db81da4933a21",
+            "elapsed_s": 5.1119,
+            "status": "body-read",
+            "tokens": 1755,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "dc1b1df731b8e3816c9a",
+            "packet": "ce014d0d51918a6a",
+            "elapsed_s": 1.6597,
+            "status": "body-read",
+            "tokens": 1270,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 10.6857,
+        "context_chars": 4186,
+        "stop": "open-budget"
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "실내 암벽장 일일권 구매 이용",
+            "elapsed_s": 0.7699,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "68e1999c153dd73c5cd1": 1,
+              "30cd1d65235cd4c6151d": 2,
+              "7f5e98f6ec1cd2c8c8b2": 3,
+              "dd05ef7dce0f499af4a0": 4,
+              "a5b6a2011ffac200fc28": 5,
+              "fd2eb4a7520d9f01cce4": 6,
+              "81db75a661ab0c747d8d": 7,
+              "058f4a7d7586561a4fe0": 8,
+              "f64ce2b1290b113f4b82": 9,
+              "9c57cd04d2a710cd6308": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 0.7793,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "7f5e98f6ec1cd2c8c8b2": 1,
+              "fd2eb4a7520d9f01cce4": 2,
+              "49759f964047d3197c5d": 3,
+              "a5b6a2011ffac200fc28": 4,
+              "5eecb412907f49b3af8e": 5,
+              "a947dc3c8a01d76eda7a": 6,
+              "9c57cd04d2a710cd6308": 7,
+              "ef091d42b69afd4e50af": 8,
+              "1570e56f4fa0e494bfc6": 9,
+              "f64ce2b1290b113f4b82": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "68e1999c153dd73c5cd1",
+            "packet": null,
+            "elapsed_s": 6.0394,
+            "status": "body-unverified",
+            "tokens": 0,
+            "label": "unread",
+            "code": null
+          },
+          {
+            "doc": "7f5e98f6ec1cd2c8c8b2",
+            "packet": "83b824703d86b732",
+            "elapsed_s": 1.239,
+            "status": "body-read",
+            "tokens": 1160,
+            "label": "other",
+            "code": "off-topic"
+          }
+        ],
+        "elapsed_s": 8.8276
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "실내 암벽장 일일권 구매 이용",
+            "elapsed_s": 2.9651,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "2ed99945ec64258680b5": 1,
+              "ba672a710f3be34229f3": 2,
+              "1524f98a82bdad083355": 3,
+              "4c20c1a9b3e6473d1ad2": 4,
+              "cd2d702f9250ff4cbd4a": 5,
+              "9d7f36fa5948672e6306": 6,
+              "f21fd4d9e8662cd76b99": 7,
+              "c68d55e85173d59072b3": 8,
+              "eb7a3dc3703b3da4c693": 9,
+              "e55fcd5264c31be09722": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "실내 암벽장 일일권 구매 이용 후기",
+            "elapsed_s": 1.3356,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "1524f98a82bdad083355": 1,
+              "5bf95c8e6a4e8b5c1d2b": 2,
+              "eb7a3dc3703b3da4c693": 3,
+              "539b5e068d561adbfd49": 4,
+              "42c005ed7bea88bebdd0": 5,
+              "c4bc8246f893e59f4693": 6,
+              "1e48bd96eb8ff8ee0fd8": 7,
+              "0798824106724ab9dec8": 8,
+              "caa1e7b303f62a9ea3d2": 9,
+              "4b43f18d0d5452aca923": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "2ed99945ec64258680b5",
+            "packet": "2c982c8ea8e95819",
+            "elapsed_s": 4.6807,
+            "status": "body-read",
+            "tokens": 1646,
+            "label": "other",
+            "code": "off-topic"
+          },
+          {
+            "doc": "1524f98a82bdad083355",
+            "packet": "ea262bf1779aa0b2",
+            "elapsed_s": 2.1283,
+            "status": "body-read",
+            "tokens": 924,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 11.1097
+      }
+    }
+  },
+  {
+    "id": "r20",
+    "arms": {
+      "previous": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공 수영장 자유수영 입장권 이용",
+            "elapsed_s": 1.6154,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bf99bfa808e8fce4508f": 1,
+              "ed2470982d0232401003": 2,
+              "a0c83725cc47c0dd0fcc": 3,
+              "5c7cc6cbf6f5807fc1f0": 4,
+              "d5ddd3ef9f8d4054b327": 5,
+              "a31c1fea3902872c255f": 6,
+              "f6240d6980a09e53b5d5": 7,
+              "bf6534b97f269e997a68": 8,
+              "0166a02865edc55edd86": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 1.0936,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "84e76148df984255ebc4": 1,
+              "d8f92dfa2b0c5153ed6e": 2,
+              "bf6534b97f269e997a68": 3,
+              "da092ca1babc7684494c": 4,
+              "20dabd9699df63641cdb": 5,
+              "d4dc56247fcec08f2495": 6,
+              "da6bf7d16895a5b55820": 7,
+              "5851d809d40332a7f033": 8,
+              "abd8cd205a5d32b45d55": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "bf99bfa808e8fce4508f",
+            "packet": "ea4a1e1833a7bdd9",
+            "elapsed_s": 1.0238,
+            "status": "body-read",
+            "tokens": 1457,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "84e76148df984255ebc4",
+            "packet": "b759f3fe244b090b",
+            "elapsed_s": 2.7402,
+            "status": "body-read",
+            "tokens": 4447,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.4731
+      },
+      "naver": {
+        "searches": [
+          {
+            "route": "naver:integrated",
+            "query": "공공 수영장 자유수영 입장권 이용",
+            "elapsed_s": 1.411,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "af27db0da93e2614b719": 1,
+              "31129752109db6cca53c": 2,
+              "5332e228838377dace62": 3,
+              "721e83a25a7dfa531c4a": 4,
+              "3a9e0c8eb4a42912ac7e": 5,
+              "5d5770444c9c9e90110f": 6,
+              "a3fbe15ce3463d706975": 7,
+              "78dc0aa3c3a7710d876d": 8,
+              "0633f6cce2e7b49f6f56": 9,
+              "0a787c170cbf6e5939fe": 10
+            }
+          },
+          {
+            "route": "naver:integrated",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 1.4049,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0a787c170cbf6e5939fe": 1,
+              "af27db0da93e2614b719": 2,
+              "597a92fd9188e5f4d80c": 3,
+              "60e59de31cf6a541e4d8": 4,
+              "d180e324b05c0572fef3": 5,
+              "b8946e305ba3b7206233": 6,
+              "3669b70d2da685c0b1d7": 7,
+              "3cff1914001fbe44eb27": 8,
+              "96ac456e9d6364234f31": 9,
+              "c38bd83c5ef7c7e673ed": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "af27db0da93e2614b719",
+            "packet": "bfc5a4dd16b4be31",
+            "elapsed_s": 2.1452,
+            "status": "body-read",
+            "tokens": 736,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "0a787c170cbf6e5939fe",
+            "packet": "ae2ce51c8d9790f0",
+            "elapsed_s": 1.6418,
+            "status": "body-read",
+            "tokens": 2340,
+            "label": "other",
+            "code": "guide"
+          }
+        ],
+        "elapsed_s": 6.6029
+      },
+      "engine": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 1.0936,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "84e76148df984255ebc4": 1,
+              "d8f92dfa2b0c5153ed6e": 2,
+              "bf6534b97f269e997a68": 3,
+              "da092ca1babc7684494c": 4,
+              "20dabd9699df63641cdb": 5,
+              "d4dc56247fcec08f2495": 6,
+              "da6bf7d16895a5b55820": 7,
+              "5851d809d40332a7f033": 8,
+              "abd8cd205a5d32b45d55": 9
+            }
+          },
+          {
+            "route": "naver:blog",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 1.6798,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "0a787c170cbf6e5939fe": 1,
+              "3bbe5d7795d9b6e3fa58": 2,
+              "89fed54bada2f5531c41": 3,
+              "29bb74fca284f547477b": 4,
+              "597a92fd9188e5f4d80c": 5,
+              "a09f286a527ff00d720e": 6,
+              "5245b7b3b9f6046054bf": 7,
+              "226b5a3d816b6f0d48a8": 8,
+              "c9b195c395c7d87e4347": 9,
+              "a2c022bacf9b98379540": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "84e76148df984255ebc4",
+            "packet": "b759f3fe244b090b",
+            "elapsed_s": 2.7402,
+            "status": "body-read",
+            "tokens": 4447,
+            "label": "direct",
+            "code": "experience"
+          },
+          {
+            "doc": "89fed54bada2f5531c41",
+            "packet": "17188b77fe80c906",
+            "elapsed_s": 2.9106,
+            "status": "body-read",
+            "tokens": 2054,
+            "label": "other",
+            "code": "unclear"
+          }
+        ],
+        "elapsed_s": 8.4243,
+        "context_chars": 6694,
+        "stop": "open-budget"
+      },
+      "google": {
+        "searches": [
+          {
+            "route": "google:web",
+            "query": "공공 수영장 자유수영 입장권 이용",
+            "elapsed_s": 1.6154,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "bf99bfa808e8fce4508f": 1,
+              "ed2470982d0232401003": 2,
+              "a0c83725cc47c0dd0fcc": 3,
+              "5c7cc6cbf6f5807fc1f0": 4,
+              "d5ddd3ef9f8d4054b327": 5,
+              "a31c1fea3902872c255f": 6,
+              "f6240d6980a09e53b5d5": 7,
+              "bf6534b97f269e997a68": 8,
+              "0166a02865edc55edd86": 9
+            }
+          },
+          {
+            "route": "google:web",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 1.0936,
+            "status": "applied",
+            "credits": null,
+            "docs": {
+              "84e76148df984255ebc4": 1,
+              "d8f92dfa2b0c5153ed6e": 2,
+              "bf6534b97f269e997a68": 3,
+              "da092ca1babc7684494c": 4,
+              "20dabd9699df63641cdb": 5,
+              "d4dc56247fcec08f2495": 6,
+              "da6bf7d16895a5b55820": 7,
+              "5851d809d40332a7f033": 8,
+              "abd8cd205a5d32b45d55": 9
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "bf99bfa808e8fce4508f",
+            "packet": "ea4a1e1833a7bdd9",
+            "elapsed_s": 1.0238,
+            "status": "body-read",
+            "tokens": 1457,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "84e76148df984255ebc4",
+            "packet": "b759f3fe244b090b",
+            "elapsed_s": 2.7402,
+            "status": "body-read",
+            "tokens": 4447,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 6.4731
+      },
+      "tavily": {
+        "searches": [
+          {
+            "route": "tavily:web",
+            "query": "공공 수영장 자유수영 입장권 이용",
+            "elapsed_s": 0.7428,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "dd67913199d7529f1b2a": 1,
+              "a3ab0f6dcb63f54ea94a": 2,
+              "4f8e301362e17e12a969": 3,
+              "05c421e4ef99ec6e6d23": 4,
+              "e8bcde1d86f557addc31": 5,
+              "e0f94d1e168275f60a83": 6,
+              "449b1d3f8c1764a9d734": 7,
+              "6c897565dabb518e243d": 8,
+              "bcdee4c89504e131d15a": 9,
+              "af27db0da93e2614b719": 10
+            }
+          },
+          {
+            "route": "tavily:web",
+            "query": "공공 수영장 자유수영 입장권 이용 후기",
+            "elapsed_s": 0.8302,
+            "status": "applied",
+            "credits": 1,
+            "docs": {
+              "31d7cc30027a16224e39": 1,
+              "ac8d19f6f912b152b715": 2,
+              "3f68e5328eeba711579c": 3,
+              "22ceb717ccacc00bae92": 4,
+              "bb02ad4dd873d472c313": 5,
+              "a3ab0f6dcb63f54ea94a": 6,
+              "d42b966351e084167a54": 7,
+              "24f6869e8be521138c68": 8,
+              "fe7e60779b65d50d3217": 9,
+              "68af1c410e76f21f215b": 10
+            }
+          }
+        ],
+        "opens": [
+          {
+            "doc": "dd67913199d7529f1b2a",
+            "packet": "e9ffeed48b18e0ba",
+            "elapsed_s": 1.3732,
+            "status": "body-read",
+            "tokens": 1230,
+            "label": "other",
+            "code": "guide"
+          },
+          {
+            "doc": "31d7cc30027a16224e39",
+            "packet": "05fa7ea40ea5dc7a",
+            "elapsed_s": 4.2009,
+            "status": "body-read",
+            "tokens": 3911,
+            "label": "direct",
+            "code": "experience"
+          }
+        ],
+        "elapsed_s": 7.1471
+      }
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-12-18T15:39:08Z",
+  "sealed_utc": "2026-12-18T15:49:53Z",
+  "runtime": {
+    "engine.py": "a008831da7ea02edbffc0a346d26de87eb838a84a54b060901379c02ae562fab",
+    "engine_portals.mjs": "79f76d4c12cb3a484401982819f79e8c435a085432195a39d16f9fee3c76f18a",
+    "engine_sites.mjs": "81a10109cf8683036bc97b4dc95a616c5044ae7d3ad5ed449723e06cf12591b2",
+    "image_text.py": "7d5566b95da9ca82186d7c30a79070e068487337e4d63c83651afb3e4f589387",
+    "korean_portals.mjs": "7c54754dfab937ff9698332eb605ad1be9248f829587b86fac4310ff81b8b344",
+    "previous.py": "5d7ec3db95fc6ce442494c1464b05d8ee8c295248c3b8bbd76e977967f8ac1b2",
+    "read_article.py": "8a0fc3ab1634b3e2f4063f1f595348902d11bc47690e51e5964118bdbad92cb5",
+    "run.py": "cdfe9e7895992131197da0e2f9162d6de7de6b89b50dc57443a94f9516bf3451",
+    "search_quality.py": "eaa879f839424d300dea55d950dbce9088cb340ad13ac91f59df20b6119c6a9c",
+    "search_run.py": "16c42b6cd538aef17490497c67644a8e807b8c2000c61d67790a1fe608583dc5",
+    "tavily_search.py": "876df27e1617242bfee797e70fc0578a9e3d93c22de053e52f8a6d230f0f2309",
+    "windows_ocr.ps1": "32db7730e2338a95989ae5beeab7878657a8a5ce97cf7fac2e9096e567550fc8"
+  },
+  "protocol": "cd296769a7511d0d7f70475f8df15b4295ae0e3d06d305015358a13219e3c1e4",
+  "cases": "839fbeba4b3e66372d86aaafea2bf5691ae96eebff6cf90e0a7c1ec4171f4c50",
+  "selection": "8e1379751e76876e68b3b859971d1240076b6d80aab6d1916132fb36677ef863",
+  "seal": "a25de60666ba245a2273c20bff969befcb0f793fae67423c4f3a360b93c0c56e",
+  "labels": {
+    "001.json": "b96b780b0ab08b8106331c4285453a7181969de7adc7db77671206fb4e539b11",
+    "002.json": "33e43e389417ff246c4f80b58c49f52c2803a30b5bbcf9aaf32f48bd4f9c8afb",
+    "003.json": "3fea9c8f2c7c41aadb673ca2f799e1bb5d5fac6ec4dfd38cf70d9039c0149a75",
+    "004.json": "407d8fd69d9f00b1d93c7fe6bd10e539e1b4232ceb46ddc5679ac5b09455dad5",
+    "005.json": "e169294f71c9f23a44a8c5a39ca8fcb692e3cc6dfc52017ea243a58ffdf8be18",
+    "006.json": "1eddcdf180578f42b07f0e4ef064cdb422b22ab3431ba78bb2fc89809de35cb2",
+    "007.json": "853a56b1406201d30a8d4c418cc6434522dfdc98a0a5b2ad9b3a336f38b7b1b4"
+  },
+  "requests_after_sharing": {
+    "google": 40,
+    "naver": 60,
+    "open": 159,
+    "tavily": 40
+  },
+  "charged_credits": 40,
+  "unique_packets": 123,
+  "tokenizer": "tiktoken 0.12.0 o200k_base"
+}

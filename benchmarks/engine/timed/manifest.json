@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-12-19T02:29:42Z",
+  "sealed_utc": "2026-12-19T02:41:49Z",
+  "runtime": {
+    "engine.py": "406726edd6dc93cee714990ad0fe4f7821bfc18a96152dc955e7c195184f7e08",
+    "engine_audit.py": "03de319de2b2097292c45f538d9e0cabcedcad203f0fb3f32ac78dd3ce322d60",
+    "engine_comments.mjs": "c643fba49b7c4690bad8fe6da04cc8bfd7975bfea136ed2c4b8f95bc9c2856d9",
+    "engine_korea.mjs": "d95e57df5bca30603a303a1859806b1c693b0985e6df2cb31b4891b081d9f7a2",
+    "engine_portals.mjs": "5e570c5ee9b254fd5dc9eac57b96aa1a998ccd618eeb9033aece30659c22768b",
+    "engine_routes.py": "2b6da3760803486eb2dd8a0cfcf5cf078417c34ef823f8da7d62dfe425f3005e",
+    "engine_sites.mjs": "aa7ec443efb688863598aede2f7a64cfc4302a44b54d8a9a842c3a6a784a11a6",
+    "image_text.py": "7d5566b95da9ca82186d7c30a79070e068487337e4d63c83651afb3e4f589387",
+    "korean_portals.mjs": "4f4578aea1d059ada2dc9aabe80806bf6e56e778c23a531609319b9940fbe4e9",
+    "search_run.py": "16c42b6cd538aef17490497c67644a8e807b8c2000c61d67790a1fe608583dc5",
+    "read_article.py": "8a0fc3ab1634b3e2f4063f1f595348902d11bc47690e51e5964118bdbad92cb5",
+    "search_quality.py": "28b59419ee52840d2f88fa6f0729081de791f64bfeb91765900a5d4ef9d9af97",
+    "tavily_search.py": "876df27e1617242bfee797e70fc0578a9e3d93c22de053e52f8a6d230f0f2309",
+    "windows_ocr.ps1": "32db7730e2338a95989ae5beeab7878657a8a5ce97cf7fac2e9096e567550fc8",
+    "run.py": "0b3fec7c67be4a06a11f679c8d7daec52ad88a9fa80342dddc30ba432497efb3",
+    "score.py": "7a0bb792418e5cb16c53046e6681e07aa99c1ab152f62f6fde6f155caa0311f7",
+    "publish.py": "39ed19c36ca6610693479fa0b95bf91b090ce31efd5e452eb4f54d475c5cb265",
+    "timed.py": "0b0286ccc7bb66e5463830c116d3ac955dae99fc65df6b730b45916142a526a2",
+    "protocol.md": "cd296769a7511d0d7f70475f8df15b4295ae0e3d06d305015358a13219e3c1e4",
+    "previous.py": "5d7ec3db95fc6ce442494c1464b05d8ee8c295248c3b8bbd76e977967f8ac1b2"
+  },
+  "protocol": "cd296769a7511d0d7f70475f8df15b4295ae0e3d06d305015358a13219e3c1e4",
+  "cases": "2407162c1d52c8185806ddaefa34e6e23ebae900b2c2d334e7796d1b2312663a",
+  "selection": "830ab2aa2400990b3e02c216a05b9ef87de5cbd3ebe1e12a7a5d17383f2dea39",
+  "seal": "37db72f8bc93ff3da14cf8377067ba41fcbb1a6cb1c41ce1c052239baf5fd50d",
+  "labels": {
+    "001.json": "4054584e058523e1a2b3345eb276cfa3c6c227153c7dbae0f77ae3048d6b551b",
+    "002.json": "7a32f351de11c271ce5f52568d206cc5a182034cd82ec48432696268fcb2b3d7",
+    "003.json": "90ed6650f0ee9a4481933410d22cbf29cbd441624bb4a92e3f5b051a222c76b3",
+    "004.json": "5830e2b2767e9b5069c283131c3ae423a2dc19e4dc75f0c3c8b4c11c59b3831e",
+    "005.json": "345ba6993272f5c9c64b75f8cfd56c4a22c73b52cb0cd66fab648a0b3bec189e",
+    "006.json": "60a1b53795f479c52b3e4f37a59cc573a5ed3691f1ddaf4766d54d6bd72bcd0d",
+    "007.json": "95a1f510673f6927193ae6fc34ffcd1a98f8f66d54b11f2353ff7db02551f2ee"
+  },
+  "requests_after_sharing": {
+    "tavily": 40,
+    "open": 186,
+    "naver": 57,
+    "google": 97
+  },
+  "charged_credits": 40,
+  "unique_packets": 122,
+  "tokenizer": "tiktoken 0.12.0 o200k_base"
+}

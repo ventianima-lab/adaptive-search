@@ -1,0 +1,2 @@
+benchmarks/engine/*/questions.json -text
+benchmarks/engine/protocol.md text eol=lf

@@ -16,7 +16,8 @@ export function buildPortalSearchLinks(query) {
   };
   const daum = (scope) => {
     const url = new URL(DAUM_SEARCH);
-    url.searchParams.set("w", scope);
+    url.searchParams.set("w", "fusion");
+    url.searchParams.set("col", scope);
     url.searchParams.set("q", query);
     return url.href;
   };
@@ -45,8 +46,14 @@ export function inferActualScope(portal, finalUrl) {
     return "integrated";
   }
   if (portal === "daum") {
-    const scope = url.searchParams.get("w");
-    return scope === "web" || scope === "cafe" ? scope : "integrated";
+    if(url.origin!==new URL(DAUM_SEARCH).origin||url.username||url.password||!/^\/search\/?$/.test(url.pathname))return null;
+    const modes=url.searchParams.getAll("w"), cols=url.searchParams.getAll("col");
+    if(modes.length>1||cols.length>1)return null;
+    const [mode]=modes, [col]=cols;
+    if(mode==="tot"||(mode===undefined&&col===undefined))return "integrated";
+    if(mode==="fusion")return col==="web"||col==="cafe"?col:null;
+    if((mode==="web"||mode==="cafe")&&(col===undefined||mode===col))return mode;
+    return null;
   }
   throw new RangeError(`unsupported portal: ${portal}`);
 }
@@ -70,7 +77,7 @@ export function canonicalizeNaverCafePostUrl(input) {
   if (!/(^|\.)cafe\.naver\.com$/u.test(url.hostname)) {
     throw new TypeError("expected a Naver Cafe URL");
   }
-  const match = url.pathname.match(/^\/(?:f-e\/cafes\/|ca-fe\/web\/cafes\/)(\d+)\/articles\/(\d+)\/?$/u)
+  const match = url.pathname.match(/^\/(?:f-e\/|ca-fe\/(?:web\/)?)?cafes\/(\d+)\/articles\/(\d+)\/?$/u)
     ?? url.pathname.match(/^\/([^/]+)\/(\d+)\/?$/u);
   if (!match) throw new TypeError("URL does not identify a Cafe article");
   url.search = "";
